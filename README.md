@@ -4,7 +4,9 @@ Repositorio para llevar a cabo la traducción al español de Just Yuri en su ver
 
 ## Progreso
 <!-- PROGRESO_TRADUCCION_START -->
+**285 de 14049 líneas traducidas**
 
+**Progreso:** 2.03%
 <!-- PROGRESO_TRADUCCION_END -->
 
 ## Créditos
