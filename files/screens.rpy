@@ -368,7 +368,7 @@ translate spanish strings:
 
     # game/discord_rpc.rpy:36
     old "Spending time with %s %s"
-    new "Pasando tiempo con %s %s"
+    new "Pasando el tiempo con %s %s"
 
     # game/discord_rpc.rpy:36
     old "his"

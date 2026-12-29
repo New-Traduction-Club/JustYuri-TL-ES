@@ -16,7 +16,7 @@ translate spanish splashscreen_24d70c6b:
 translate spanish splashscreen_879729e5:
 
     # "It is designed to be played only after the official game has been completed, for age 13+ with caution given to their own mental health."
-    "Está pensado para jugarse solo tras completar el juego oficial, recomendado para mayores de 13 años y tomando precauciones con respecto a la propia salud mental."
+    "Está pensado para jugarse solo tras completar el juego oficial; es para mayores de 13 años, con precaución por la propia salud mental."
 
 # game/splash.rpy:204
 translate spanish splashscreen_94fb4daa:
@@ -76,7 +76,7 @@ translate spanish splashscreen_fb3390c4:
 translate spanish splashscreen_9d1f364a:
 
     # "That future is bright and we thank you again for helping us build this project with you."
-    "Ese futuro es prometedor, y te agradecemos una vez más que construyas este proyecto junto a nosotros."
+    "Ese futuro es prometedor, y te agradecemos una vez más que nos ayudes a construir este proyecto."
 
 # game/splash.rpy:222
 translate spanish splashscreen_eb3348bd:

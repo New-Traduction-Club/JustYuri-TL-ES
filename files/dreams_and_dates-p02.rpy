@@ -2487,7 +2487,7 @@ translate spanish tropical_date_b4966d04:
 translate spanish tropical_date_e2bbe7f1:
 
     # y "Even before, I wasn't confident enough to show my naked arms to anyone, not even you..."
-    y "Antes ni siquiera tenía el valor de enseñarle los brazos desnudos a nadie, ni siquiera a ti..."
+    y "Antes ni siquiera tenía el valor de enseñar los brazos desnudos a nadie, ni siquiera a ti..."
 
 # game/dreams_and_dates.rpy:3107
 translate spanish tropical_date_8b4a43ed:
@@ -2715,7 +2715,7 @@ translate spanish tropical_date_8ae2c51e:
 translate spanish tropical_date_bc3235f1:
 
     # y "Now, I need to stop rambling so much here, and get back to business."
-    y "En fin, tengo que dejar de enrollarme tanto y ponernos a lo que veníamos a hacer."
+    y "En fin, tengo que dejar de enrollarme tanto para que nos pongamos a lo que veníamos a hacer."
 
 # game/dreams_and_dates.rpy:3168
 translate spanish tropical_date_ff7f1851:
@@ -3021,7 +3021,7 @@ translate spanish tropical_date_f2f1ea15:
 translate spanish tropical_date_40d3bdc9:
 
     # y "However, I would like to think you are interested in my opinions about the activities in this mod too."
-    y "Aun así, me gusta pensar que también te interesan mis opiniones sobre las actividades de este mod."
+    y "Aun así, quiero pensar que también te interesan mis opiniones sobre las actividades de este mod."
 
 # game/dreams_and_dates.rpy:3261
 translate spanish tropical_date_73c60139:
@@ -3345,7 +3345,7 @@ translate spanish tropical_date_39c4aad6:
 translate spanish tropical_date_b4aa6a9b:
 
     # y "Maybe you should try one of those relaxing YouTube videos that are extended versions of recorded sounds of nature."
-    y "Seguro que conoces esos vídeos largos de YouTube con grabaciones de sonidos de la naturaleza."
+    y "Quizá deberías probar uno de esos vídeos largos de YouTube con grabaciones de sonidos de la naturaleza."
 
 # game/dreams_and_dates.rpy:3344
 translate spanish tropical_date_803a4260:

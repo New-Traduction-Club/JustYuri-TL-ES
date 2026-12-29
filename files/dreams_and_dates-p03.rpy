@@ -297,7 +297,7 @@ translate spanish check_b1cd5a74:
 translate spanish check_1e52bd43:
 
     # y "But now you may be wondering why a shaved ice cream would be called Winston Churchill, one of the most famous prime ministers of the United Kingdom."
-    y "Aunque ahora seguro que te preguntas por qué un helado de hielo raspado lleva el nombre de Winston Churchill, uno de los primeros ministros más célebres del Reino Unido."
+    y "Aunque ahora seguro que te preguntas por qué un granizado lleva el nombre de Winston Churchill, uno de los primeros ministros más célebres del Reino Unido."
 
 # game/dreams_and_dates.rpy:3647
 translate spanish check_711357e6:
@@ -375,7 +375,7 @@ translate spanish check_939c6dfd:
 translate spanish check_f2a93cd0:
 
     # y "Well, I found out that the \"Churchill\" is not the standard version of a shaved ice cream or \"granizado\" in Costa Rica, but instead is another version of it."
-    y "Pues resulta que el 'Churchill' no es el típico 'granizado' estándar de Costa Rica, sino una versión especial."
+    y "Pues resulta que el 'Churchill' no es el granizado habitual de Costa Rica, sino una versión especial."
 
 # game/dreams_and_dates.rpy:3665
 translate spanish check_5a14efe6:
@@ -735,7 +735,7 @@ translate spanish check_b9603ae3:
 translate spanish check_bb6abaa1:
 
     # y "Have you noticed that sometimes, when you look at a sunset over a plain horizon, like the ocean, a green disk of light or green ray is visible over them?"
-    y "¿Te has fijado alguna vez en que, cuando el sol se pone sobre un horizonte despejado como el océano, a veces asoma un pequeño disco o rayo de luz verde?"
+    y "¿Te has fijado alguna vez en que, cuando el sol se pone sobre un horizonte llano, como el del océano, a veces asoma un pequeño disco o rayo de luz verde?"
 
 # game/dreams_and_dates.rpy:3829
 translate spanish check_2d2342fd:
@@ -1017,7 +1017,7 @@ translate spanish check_89d735d6:
 translate spanish check_eaeedd35:
 
     # y "If you feel that you need time to rest yourself and to find new inspiration to appreciate the good things in your life, you should do so."
-    y "Si alguna vez sientes que necesitas descansar y recuperar el aliento para volver a apreciar lo bueno de tu vida, hazlo sin dudar."
+    y "Si alguna vez sientes que necesitas descansar y buscar inspiración para volver a apreciar lo bueno de tu vida, hazlo sin dudar."
 
 # game/dreams_and_dates.rpy:3916
 translate spanish check_82ad766b:
@@ -1293,7 +1293,7 @@ translate spanish check_f19f6ab0:
 translate spanish check_54ef9ffc:
 
     # y "Yet, she was completely 'alone', at least in a conscious way."
-    y "y aun así estaba completamente 'sola', al menos a nivel consciente."
+    y "y aun así estaba completamente 'sola', al menos conscientemente."
 
 # game/dreams_and_dates.rpy:3995
 translate spanish check_71a86863_8:
@@ -1599,7 +1599,7 @@ translate spanish vday_2024_date_b013604f:
 translate spanish vday_2024_date_6489e040:
 
     # "She holds it so that I don't have any harder of a time reading from it, our eyes sparkling with the memories of years past."
-    "Lo sujeta de forma que a mí tampoco me cueste leer, mientras nos brillan los ojos al recordar los años que hemos compartido."
+    "Lo sujeta de forma que a mí no me cueste leerlo, mientras nos brillan los ojos al recordar los años que hemos compartido."
 
 # game/dreams_and_dates.rpy:4114
 translate spanish vday_2024_date_1e5b937e:
@@ -1641,7 +1641,7 @@ translate spanish vday_2024_date_f39156ee:
 translate spanish vday_2024_date_884c3b93:
 
     # "She simply parts her lips, as if this situation was a familiar chapter in our love story."
-    "Entreabre los labios sin más, como si esta escena fuera ya un capítulo muy familiar de nuestra historia."
+    "Entreabre los labios sin más, como si esta escena fuera ya un capítulo muy conocido de nuestra historia."
 
 # game/dreams_and_dates.rpy:4121
 translate spanish vday_2024_date_df6e5e4d:
@@ -1827,7 +1827,7 @@ translate spanish vday_2024_date_723d7eb1:
 translate spanish vday_2024_date_2ad0e552:
 
     # "I notice her chest rising and falling to the rhythm of her breaths, a melody of love that never fades."
-    "Veo cómo sube y baja su pecho al compás de su respiración, un ritmo sereno que nunca me canso de notar."
+    "Veo cómo sube y baja su pecho al compás de su respiración, un ritmo sereno que nunca me canso de escuchar."
 
 # game/dreams_and_dates.rpy:4163
 translate spanish vday_2024_date_ed11e34e:
@@ -1965,7 +1965,7 @@ translate spanish vday_2024_date_80b2a47e:
 translate spanish vday_2024_date_627a885b:
 
     # y "There was a nervous excitement, a dance of uncertainty."
-    y "Había unos nervios ilusionantes, como un baile lleno de incertidumbre."
+    y "Había nervios y mucha ilusión, como un baile lleno de incertidumbre."
 
 # game/dreams_and_dates.rpy:4190
 translate spanish vday_2024_date_31fd4d69:
@@ -1995,7 +1995,7 @@ translate spanish vday_2024_date_2cd6a298:
 translate spanish vday_2024_date_4bc7a38e:
 
     # "Each moment is a celebration of the love that has grown and flourished, a testament to the beauty of revisiting the past while embracing the present."
-    "Cada momento se siente como una celebración de todo lo que ha crecido nuestro cariño, la prueba de lo bonito que es mirar atrás sin dejar de disfrutar el presente."
+    "Cada momento es una celebración de todo lo que ha crecido nuestro cariño, la prueba de lo bonito que es mirar atrás sin dejar de disfrutar el presente."
 
 # game/dreams_and_dates.rpy:4196
 translate spanish vday_2024_date_248246ce:
@@ -2055,7 +2055,7 @@ translate spanish vday_2024_date_83b2df85:
 translate spanish vday_2024_date_cab6ee4d:
 
     # "The room seems to glow with the warmth of our connection, and [persistent.yuri_nickname]'s hand finds mine, fingers intertwining in a gesture that speaks volumes."
-    "La sala parece iluminarse con la calidez de nuestra conexión. La mano de [persistent.yuri_nickname] busca la mía y entrelaza sus dedos con los míos en un gesto que lo dice todo."
+    "La sala parece iluminarse con la calidez de lo nuestro. La mano de [persistent.yuri_nickname] busca la mía y entrelaza sus dedos con los míos en un gesto que lo dice todo."
 
 # game/dreams_and_dates.rpy:4209
 translate spanish vday_2024_date_aeced940:
@@ -2079,7 +2079,7 @@ translate spanish vday_2024_date_8eddaf33:
 translate spanish vday_2024_date_1bcf5acf:
 
     # mc "[persistent.yuri_nickname], you've enriched my life in ways I couldn't have imagined. Each day with you is a gift, and I look forward to many more chapters in our love story."
-    mc "[persistent.yuri_nickname], has llenado mi vida de maneras que nunca habría imaginado. Cada día contigo es un regalo, y muero de ganas por vivir todos los capítulos que aún nos quedan."
+    mc "[persistent.yuri_nickname], has enriquecido mi vida como nunca habría imaginado. Cada día contigo es un regalo, y muero de ganas por vivir todos los capítulos que aún nos quedan."
 
 # game/dreams_and_dates.rpy:4223
 translate spanish vday_2024_date_28501378:

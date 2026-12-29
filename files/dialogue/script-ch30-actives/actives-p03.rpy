@@ -3795,7 +3795,7 @@ translate spanish saneconfession_a_b31c8896:
 translate spanish saneconfession_a_0f069024:
 
     # y "I can't possibly begin to describe how happy I am..."
-    y "Ni siquiera sé cómo describir lo feliz que soy..."
+    y "Ni siquiera sé cómo describir lo feliz que estoy..."
 
 # game/dialogue/script-ch30-actives.rpy:5057
 translate spanish saneconfession_a_3074d647:

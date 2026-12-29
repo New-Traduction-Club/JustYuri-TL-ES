@@ -185,7 +185,7 @@ translate spanish strings:
 
     # game/poems.rpy:1130
     old "Join us in the big food war,\nAccompanied by buns of steel,\nEradicate the cringe of the cupcakes,\nAnd pray Hot dogs show mercy to foes,\n\nCupsuki is unbased,\nDeserves to be cancelled,\nHot dogs are eternal,\nHot dogs will prevail,\n\nWear our uniform and win,\nEnsure you don't pick the wrong side,\nJoin us as brothers and sisters,\nTake up arms against the evil cupcake.\n"
-    new "Únete a nosotros en la gran guerra de la comida,\ncon panecillos de acero a tu lado,\nerradica el cringe de los cupcakes\ny reza para que los perritos calientes tengan piedad del enemigo.\n\nCupsuki no está basada,\nmerece ser cancelada,\nlos perritos calientes son eternos,\nlos perritos calientes prevalecerán.\n\nPonte nuestro uniforme y vence,\nno vayas a elegir el bando equivocado,\núnete a nosotros como hermanos y hermanas,\nalza las armas contra el malvado cupcake.\n"
+    new "Únete a nosotros en la gran guerra de la comida,\ncon panecillos de acero a tu lado,\nerradica la vergüenza ajena de los cupcakes\ny reza para que los perritos calientes tengan piedad del enemigo.\n\nCupsuki no está basada,\nmerece ser cancelada,\nlos perritos calientes son eternos,\nlos perritos calientes prevalecerán.\n\nPonte nuestro uniforme y vence,\nno vayas a elegir el bando equivocado,\núnete a nosotros como hermanos y hermanas,\nalza las armas contra el malvado cupcake.\n"
 
     # game/poems.rpy:1151
     old "Totally Legit Documentation"
