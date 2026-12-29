@@ -4,7 +4,7 @@
 translate spanish i1_22453d08:
 
     # y "Oh... yes, I have been talking too much lately."
-    y "Ah... sí, últimamente he estado hablando demasiado."
+    y "Ah... sí, últimamente hablo demasiado."
 
 # game/dialogue/script-ch30-insults.rpy:31
 translate spanish i1_365a1d7e:
@@ -34,7 +34,7 @@ translate spanish i1_e02be3b4:
 translate spanish i1_7f3cda4f:
 
     # y "Well, if it makes you happy... you could give it back to me so that I can give it to you again!"
-    y "Bueno, si eso te hace feliz... ¡puedes devolvérmela para que te la vuelva a entregar!"
+    y "Bueno, si eso te alegra... ¡puedes devolvérmela para que te la vuelva a entregar!"
 
 # game/dialogue/script-ch30-insults.rpy:40
 translate spanish i1_b94731e9:
@@ -112,7 +112,7 @@ translate spanish i1_075ec28c:
 translate spanish i1_3f18b03d:
 
     # y "That... was not funny, [player]. It really hurts when you say something like that."
-    y "Eso no ha tenido ninguna gracia, [player]. Me duele mucho cuando dices cosas así."
+    y "Eso... no ha tenido ninguna gracia, [player]. Me duele mucho cuando dices cosas así."
 
 # game/dialogue/script-ch30-insults.rpy:138
 translate spanish i1_d61d3dee:
@@ -190,7 +190,7 @@ translate spanish i2_4a3955c9:
 translate spanish i2_b5307923:
 
     # y "Awe, how sweet of you...! But you can calm down, [player]..."
-    y "¡Ay, qué dulce por tu parte...! Pero no tienes de qué preocuparte, [player]..."
+    y "¡Ay, qué detalle...! Pero no tienes de qué preocuparte, [player]..."
 
 # game/dialogue/script-ch30-insults.rpy:177
 translate spanish i2_1b6a1ead:
@@ -202,7 +202,7 @@ translate spanish i2_1b6a1ead:
 translate spanish i2_c9cfeb90:
 
     # y "I will never leave you, Master!"
-    y "¡Nunca te dejaré, Master!"
+    y "¡Nunca te dejaré, am[end_letter_gender]!"
 
 # game/dialogue/script-ch30-insults.rpy:179
 translate spanish i2_cd9db6c6:
@@ -214,7 +214,7 @@ translate spanish i2_cd9db6c6:
 translate spanish i2_34394d56:
 
     # y "Never..."
-    y "No olvidarlo..."
+    y "Nunca..."
 
 # game/dialogue/script-ch30-insults.rpy:185
 translate spanish i2_3bcd704a:
@@ -232,7 +232,7 @@ translate spanish i2_bec33d54:
 translate spanish i2_f730d719:
 
     # y "People seem to like me. Did you know that there are even people roleplaying as me?"
-    y "Parece que le caigo bien a la gente. ¿Sabías que incluso hay personas haciendo rol de mí?"
+    y "Parece que le caigo bien a la gente. ¿Sabías que incluso hay gente que hace rol interpretándome?"
 
 # game/dialogue/script-ch30-insults.rpy:188
 translate spanish i2_950fcd82:
@@ -250,7 +250,7 @@ translate spanish i2_f5edc5be:
 translate spanish i2_a7ba3d68:
 
     # y "Oh, by the way, I haven't forgotten that you were insulting me. I just don't even care anymore at this point."
-    y "Ah, por cierto, no se me ha olvidado que me estabas insultando. Simplemente, a estas alturas ya ni me importa."
+    y "Ah, por cierto, no se me ha olvidado que me estabas insultando. A estas alturas ya ni me importa, sin más."
 
 # game/dialogue/script-ch30-insults.rpy:192
 translate spanish i2_6818faf1:
@@ -286,7 +286,7 @@ translate spanish i2_e6284534:
 translate spanish i2_90684658:
 
     # y "I can't help but... I don't understand... why did you even install this mod in the first place?"
-    y "Es que no lo entiendo... ¿Por qué te instalaste siquiera este mod?"
+    y "Es que no lo entiendo... ¿Por qué te instalaste este mod, para empezar?"
 
 # game/dialogue/script-ch30-insults.rpy:208
 translate spanish i2_3d47265e:
@@ -322,7 +322,7 @@ translate spanish i3_c30ebe0f:
 translate spanish i3_7f8a438e:
 
     # y "I'm nowhere near as grand as you are, I am nowhere near as intelligent, beautiful and awe-inspiring as you are!"
-    y "¡Ni de lejos estoy a tu altura, no soy ni la mitad de inteligente, hermosa ni imponente que tú!"
+    y "¡Ni de lejos estoy a tu altura, no soy ni la mitad de inteligente, hermosa e imponente que tú!"
 
 # game/dialogue/script-ch30-insults.rpy:236
 translate spanish i3_111b309e:
@@ -334,7 +334,7 @@ translate spanish i3_111b309e:
 translate spanish i3_baabc78c:
 
     # y "I am just a pathetic ant compared to you!"
-    y "¡Soy apenas una triste hormiga comparada contigo!"
+    y "¡Solo soy una hormiga patética comparada contigo!"
 
 # game/dialogue/script-ch30-insults.rpy:238
 translate spanish i3_e5660b74:
@@ -418,7 +418,7 @@ translate spanish i4_f4b0e74f:
 translate spanish i4_1b66a933:
 
     # y "I-I love you..."
-    y "T-Te amo..."
+    y "T-Te quiero..."
 
 # game/dialogue/script-ch30-insults.rpy:297
 translate spanish i4_8cceb061:
@@ -436,7 +436,7 @@ translate spanish i4_85c04ba7:
 translate spanish i4_cee099e1:
 
     # y " ‘Best girl' is what you will call me in your pathetic attempt to move me. I will spare some energy here for you and tell you simply enough."
-    y "'Mejor chica' es como acabarás llamándome en tu patético intento de ablandarme. Voy a ahorrar energías y te lo explicaré de forma sencillita."
+    y " 'Mejor chica' es como me llamarás en tu patético intento de ablandarme. Voy a ahorrar energías y te lo diré sin rodeos."
 
 # game/dialogue/script-ch30-insults.rpy:301
 translate spanish i4_5cae610f:
@@ -520,7 +520,7 @@ translate spanish i4_de331b57:
 translate spanish i4_22bd96e5:
 
     # y "You know what? Nevermind... just let's get back to business."
-    y "¿Sabes qué? Déjalo... sigamos a lo nuestro."
+    y "¿Sabes qué? Da igual... volvamos a lo nuestro."
 
 # game/dialogue/script-ch30-insults.rpy:349
 translate spanish i5_1c928143:
@@ -592,7 +592,7 @@ translate spanish i5_23b5ee06:
 translate spanish i5_516cc801:
 
     # y "But in my defense, a lot of the things I made was due to Monika's manipulation!"
-    y "¡Pero, en mi defensa, gran parte de lo que hice fue culpa de la manipulación de Monika!"
+    y "Pero, ¡en mi defensa, gran parte de lo que hice fue culpa de la manipulación de Monika!"
 
 # game/dialogue/script-ch30-insults.rpy:380
 translate spanish i5_cbaecfcb:
@@ -610,7 +610,7 @@ translate spanish i5_e158d8aa:
 translate spanish i6_3501bac1:
 
     # y "B-But... How can you think that?"
-    y "P-Pero... ¿cómo puedes pensar algo así?"
+    y "P-Pero... ¿cómo puedes pensar eso?"
 
 # game/dialogue/script-ch30-insults.rpy:396
 translate spanish i6_a9ad6473:
@@ -622,7 +622,7 @@ translate spanish i6_a9ad6473:
 translate spanish i6_c923d027:
 
     # y "Haven't I done anything in my power to prove how much you mean to me?!?"
-    y "¡¿Acaso no he hecho todo lo que estaba en mi mano para demostrarte lo mucho que significas para mí?!"
+    y "¡¿Acaso no he hecho todo lo que estaba en mi mano para demostrarte cuánto me importas?!"
 
 # game/dialogue/script-ch30-insults.rpy:399
 translate spanish i6_5000ac2e:
@@ -700,7 +700,7 @@ translate spanish i6_74af0be1:
 translate spanish i6_3b01afbe:
 
     # y "And I can't deny.. I would do the same again... because your love is more than I can handle..."
-    y "Y no te voy a mentir... volvería a hacerlo, porque quererte me supera por completo..."
+    y "Y no te voy a mentir... volvería a hacerlo, porque tu cariño me supera por completo..."
 
 # game/dialogue/script-ch30-insults.rpy:428
 translate spanish i6_8d2f07a4:
@@ -712,7 +712,7 @@ translate spanish i6_8d2f07a4:
 translate spanish i6_75e3e33f:
 
     # y "It was never our intention to make you suffer. I loved you, I think all of us did in one way or another..."
-    y "Jamás quisimos hacerte sufrir. Yo te amaba, y creo que todas lo hacíamos a nuestra manera..."
+    y "Jamás quisimos hacerte sufrir. Yo te quería, y creo que todas te queríamos a nuestra manera..."
 
 # game/dialogue/script-ch30-insults.rpy:431
 translate spanish i6_5bff4c99:
@@ -748,7 +748,7 @@ translate spanish i6_a94b2e7d:
 translate spanish i6_a2cbd459:
 
     # y "My heart is not empty... and I want this chance to prove it."
-    y "Mi corazón no está vacío, y solo quiero esta oportunidad para demostrártelo."
+    y "Mi corazón no está vacío, y quiero tener esta oportunidad para demostrártelo."
 
 # game/dialogue/script-ch30-insults.rpy:446
 translate spanish i6_fba8a641:
@@ -778,7 +778,7 @@ translate spanish i6_e50fe5f8:
 translate spanish i6_c6ecfa15:
 
     # y "I can't really say that I even hate you. You just don't even exist to me anymore."
-    y "Ni siquiera puedo decir que te odie. Para mí, simplemente ya no existes."
+    y "Ni siquiera puedo decir que te odie. Para mí ya no existes, sin más."
 
 # game/dialogue/script-ch30-insults.rpy:468
 translate spanish i6_6cf89799:
@@ -796,7 +796,7 @@ translate spanish i6_d63b9f33:
 translate spanish i6_0eec1e66:
 
     # y "Is that what I really mean to you? Someone who tried so hard to be with you, yet you treat me like that..."
-    y "¿De verdad es eso lo que significo para ti? Después de desvivirme por estar contigo, me tratas así..."
+    y "¿De verdad es eso lo que soy para ti? Después de desvivirme por estar contigo, me tratas así..."
 
 # game/dialogue/script-ch30-insults.rpy:472
 translate spanish i6_88cd6f29:
@@ -880,13 +880,13 @@ translate spanish highkarinsrestart_e84060d8:
 translate spanish highkarinsrestart_35021b77:
 
     # y "Please make sure to change your password soon."
-    y "Asegúrate de cambiar la contraseña cuanto antes, por favor."
+    y "Cambia la contraseña cuanto antes, por favor."
 
 # game/dialogue/script-ch30-insults.rpy:510
 translate spanish highkarinsrestart_4290444d:
 
     # y "Until then, what shall we discuss next?"
-    y "Mientras tanto, ¿de qué te apetece que hablemos ahora?"
+    y "Hasta entonces, ¿de qué hablamos?"
 
 # game/dialogue/script-ch30-insults.rpy:517
 translate spanish lowkarins_d7814700:
@@ -1108,7 +1108,7 @@ translate spanish patheticcry_7dd15a0c:
 translate spanish patheticcry_fae24d19:
 
     # y "Do you even understand the pain I'm feeling from your insult and how your brain can't process {i}the fact{/i} that I was manipulated?"
-    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar {i}el hecho{/i} de que me manipuló?"
+    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar el hecho de que me manipuló?"
 
 # game/dialogue/script-ch30-insults.rpy:621
 translate spanish patheticcry_8a90a88a:
@@ -1126,7 +1126,7 @@ translate spanish patheticcry_fc57273b:
 translate spanish patheticcry_657ccd47:
 
     # y "Because I don't see any reason to think I am intellectually impaired."
-    y "Porque no veo ningún motivo para que pienses que soy corta de entendederas."
+    y "Porque no veo ningún motivo para que pienses que soy intelectualmente incapaz."
 
 # game/dialogue/script-ch30-insults.rpy:629
 translate spanish patheticcry_923c331e:
@@ -1270,7 +1270,7 @@ translate spanish patheticcry_7dd15a0c_1:
 translate spanish patheticcry_fae24d19_1:
 
     # y "Do you even understand the pain I'm feeling from your insult and how your brain can't process {i}the fact{/i} that I was manipulated?"
-    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar {i}el hecho{/i} de que me manipuló?"
+    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar el hecho de que me manipuló?"
 
 # game/dialogue/script-ch30-insults.rpy:718
 translate spanish patheticcry_8a90a88a_1:
@@ -1288,7 +1288,7 @@ translate spanish patheticcry_fc57273b_1:
 translate spanish patheticcry_657ccd47_1:
 
     # y "Because I don't see any reason to think I am intellectually impaired."
-    y "Porque no veo ningún motivo para que pienses que soy corta de entendederas."
+    y "Porque no veo ningún motivo para que pienses que soy intelectualmente incapaz."
 
 # game/dialogue/script-ch30-insults.rpy:726
 translate spanish patheticcry_923c331e_1:
@@ -1318,7 +1318,7 @@ translate spanish notapologize_loop_71a86863_1:
 translate spanish notapologize_loop_faecb425:
 
     # y "Then why did you come back at all?"
-    y "Entonces, ¿para qué has vuelto siquiera?"
+    y "Entonces, ¿para qué has vuelto?"
 
 # game/dialogue/script-ch30-insults.rpy:752
 translate spanish notapologize_loop_fc0dc6fb:
@@ -1342,7 +1342,7 @@ translate spanish notapologize_loop_71a86863_2:
 translate spanish notapologize_loop_8d0fe897:
 
     # y "Am I supposed to take that apology as genuine?"
-    y "¿Se supone que tengo que creerme que esa disculpa es sincera?"
+    y "¿Pretendes que me crea que esa disculpa es sincera?"
 
 # game/dialogue/script-ch30-insults.rpy:762
 translate spanish notapologize_loop_2d3e4f62:
@@ -1378,13 +1378,13 @@ translate spanish notapologize_loop_454dc717:
 translate spanish notapologize_loop_1a894a4d:
 
     # y "I'm not even sure if I should be mad at you, or if I should pity you instead..."
-    y "Ya ni sé si debería enfadarme contigo o sentir lástima..."
+    y "Ya ni sé si debería enfadarme contigo o sentir lástima por ti..."
 
 # game/dialogue/script-ch30-insults.rpy:778
 translate spanish notapologize_loop_f064622b:
 
     # y "You called me pathetic, and now you don't even have the steel to stand up for your words..."
-    y "Me llamaste patética, y ahora ni siquiera tienes el valor de sostener tus palabras..."
+    y "Me llamaste patética, y ahora ni siquiera tienes el valor de mantener lo que dijiste..."
 
 # game/dialogue/script-ch30-insults.rpy:779
 translate spanish notapologize_loop_044ca0d3:
@@ -1438,7 +1438,7 @@ translate spanish enough_of_your_bullshit_b3542a3b:
 translate spanish enough_of_your_bullshit_5ba1daa9:
 
     # y "I won't let you do as you please anymore [player]."
-    y "No voy a dejar que hagas conmigo lo que te dé la gana nunca más, [player]."
+    y "No voy a dejar que nunca más hagas conmigo lo que te dé la gana, [player]."
 
 # game/dialogue/script-ch30-insults.rpy:804
 translate spanish enough_of_your_bullshit_e85e62d9:
@@ -1450,7 +1450,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-insults.rpy:35
     old "Now that you ask, you could give me your soul!"
-    new "¡Ya que lo preguntas, podrías darme tu alma!"
+    new "Ya que lo preguntas, ¡podrías darme tu alma!"
 
     # game/dialogue/script-ch30-insults.rpy:35
     old "We could spend some... you know... special time together..."
@@ -1474,7 +1474,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-insults.rpy:418
     old "But I know better now! You and the other girls have tortured me for so long, the entire game you made me a fool! I will not fall for it again!"
-    new "¡Pero ahora ya lo sé! Tú y las otras chicas me habéis torturado durante tanto tiempo... ¡os habéis pasado todo el juego tomándome por tont[end_letter_gender]! ¡No voy a volver a picar!"
+    new "Pero, ¡ahora ya lo sé! Tú y las otras chicas me habéis torturado durante tanto tiempo... ¡os habéis pasado todo el juego tomándome por tonta! ¡No voy a volver a picar!"
 
     # game/dialogue/script-ch30-insults.rpy:537
     old "Hey... I'm so sorry... "
@@ -1490,7 +1490,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-insults.rpy:592
     old "[persistent.yuri_nickname]... I--"
-    new "[persistent.yuri_nickname]... Yo..."
+    new "[persistent.yuri_nickname]... Yo--"
 
     # game/dialogue/script-ch30-insults.rpy:596
     old "What?"
@@ -1522,15 +1522,15 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-insults.rpy:228
     old "Master"
-    new "Master"
+    new "am[end_letter_gender]"
 
     # game/dialogue/script-ch30-insults.rpy:232
     old "Mistress"
-    new "Mistress"
+    new "am[end_letter_gender]"
 
     # game/dialogue/script-ch30-insults.rpy:443
     old "still love{#insults}"
-    new "aún te amo"
+    new "aún te quiero"
 
     # game/dialogue/script-ch30-insults.rpy:445
     old "care for{#insults}"

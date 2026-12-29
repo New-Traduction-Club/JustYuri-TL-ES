@@ -111,7 +111,7 @@ translate spanish check_cdb2fcf9:
 translate spanish check_db301383:
 
     # y "From the creativity of the bartender Ramón Marrero, this drink was born in a hotel of that location, called {i}Caribe Hilton{/i} in 1954."
-    y "Al parecer surgió del ingenio del barman Ramón Marrero en 1954, en un hotel de allí llamado {i}Caribe Hilton{/i}."
+    y "Al parecer surgió del ingenio del barman Ramón Marrero en 1954, en un hotel de allí llamado Caribe Hilton."
 
 # game/dreams_and_dates.rpy:3600
 translate spanish check_a3a9408f:
@@ -141,7 +141,7 @@ translate spanish check_771022bc:
 translate spanish check_a39146fb:
 
     # y "Was a song of Rupert Holmes that you may already know, called {i}Escape{/i}, who mentions this drink in the song, along with other lines about a romantic tropical trip..."
-    y "fue una canción de Rupert Holmes que igual ya conoces, {i}Escape{/i}, donde la menciona junto a varios versos sobre una escapada tropical muy romántica..."
+    y "fue una canción de Rupert Holmes que igual ya conoces, Escape, donde la menciona junto a varios versos sobre una escapada tropical muy romántica..."
 
 # game/dreams_and_dates.rpy:3607
 translate spanish check_8299ccbf:
@@ -195,7 +195,7 @@ translate spanish check_5654239d:
 translate spanish check_3b47a2ba:
 
     # y "Now, I want to make it clear again that I don't like the implication of cheating, but the concept of discovering new things about the person you love."
-    y "Que conste que sigo detestando la idea de la infidelidad, claro, lo que me gusta es ese concepto de seguir descubriendo cosas nuevas sobre la persona a la que amas,"
+    y "Que conste que sigo detestando la idea de la infidelidad, claro, lo que me gusta es ese concepto de seguir descubriendo cosas nuevas sobre la persona a la que quieres,"
 
 # game/dreams_and_dates.rpy:3621
 translate spanish check_cc625ec9:
@@ -219,7 +219,7 @@ translate spanish check_379402ee:
 translate spanish check_dc6ca849:
 
     # y "Or just picking up new hobbies and things that can get you to spend more time with the person you love, so they would fall in love with you again."
-    y "O simplemente buscar aficiones nuevas y planes para pasar más tiempo con la persona que quieres, para que siga encontrándote motivos de los que enamorarse."
+    y "O buscar aficiones nuevas y planes para pasar más tiempo con la persona que quieres, para que siga encontrando en ti motivos para enamorarse."
 
 # game/dreams_and_dates.rpy:3627
 translate spanish check_34a48f05:
@@ -243,7 +243,7 @@ translate spanish check_2d2cb6fd:
 translate spanish check_bf0ecc16:
 
     # y "But don't worry, I love you enough, and I feel that we are not hiding things from each other."
-    y "Pero no te preocupes, te amo con locura y sé que entre nosotr[end_letter_gender]s no hay secretos."
+    y "Pero no te preocupes, te quiero con locura y sé que entre nosotr[end_letter_gender]s no hay secretos."
 
 # game/dreams_and_dates.rpy:3632
 translate spanish check_413c4fd2:
@@ -285,13 +285,13 @@ translate spanish check_1043da5c:
 translate spanish check_b1468767:
 
     # y "But this dessert even managed to exceed my own expectations!"
-    y "¡Pero este postre ha superado con creces todas mis expectativas!"
+    y "Pero, ¡este postre ha superado con creces todas mis expectativas!"
 
 # game/dreams_and_dates.rpy:3644
 translate spanish check_b1cd5a74:
 
     # y "I could say that it was worth trying this so-called {i}Churchill{/i} after all..."
-    y "Se puede decir que al final mereció la pena probar este famoso {i}Churchill{/i}..."
+    y "Se puede decir que al final mereció la pena probar este famoso Churchill..."
 
 # game/dreams_and_dates.rpy:3645
 translate spanish check_1e52bd43:
@@ -327,7 +327,7 @@ translate spanish check_77be99aa:
 translate spanish check_b6e58627:
 
     # y "In fact, shaved ice creams originated from Taiwan in the 7th century AD, and were imported to the American continent by Japanese immigrants."
-    y "De hecho, el hielo raspado nació en Taiwán allá por el siglo VII d. C., y llegó al continente americano de la mano de inmigrantes japoneses."
+    y "El hielo raspado nació en Taiwán allá por el siglo VII d. C., y llegó al continente americano de la mano de inmigrantes japoneses."
 
 # game/dreams_and_dates.rpy:3654
 translate spanish check_f8393986:
@@ -501,7 +501,7 @@ translate spanish check_59bed739:
 translate spanish check_c2338e5d:
 
     # y "Uhhh... I don't..."
-    y "Mmm... No sé..."
+    y "Mmm... no sé..."
 
 # game/dreams_and_dates.rpy:3738
 translate spanish check_7d408dbf:
@@ -519,7 +519,7 @@ translate spanish check_57b0b318:
 translate spanish check_5ca009f3:
 
     # y "B-but... I appreciate it a lot... It means a lot to me to be seen that way."
-    y "P-Pero... te lo agradezco en el alma. Significa muchísimo para mí que me veas así."
+    y "P-Pero... te lo agradezco en el alma. Me importa muchísimo que me veas así."
 
 # game/dreams_and_dates.rpy:3748
 translate spanish check_ad8b61bd:
@@ -633,7 +633,7 @@ translate spanish check_763fee7a:
 translate spanish check_c8717053:
 
     # y "I could control this entire world, I could be some kind of 'god' controlling everything to follow my desires."
-    y "Podría controlar todo este mundo, ser una especie de 'dios' que lo moldea todo a su antojo,"
+    y "Podría controlar todo este mundo, ser una especie de 'diosa' que lo moldea todo a su antojo,"
 
 # game/dreams_and_dates.rpy:3797
 translate spanish check_a177d7f1:
@@ -645,7 +645,7 @@ translate spanish check_a177d7f1:
 translate spanish check_4b6c5968:
 
     # y "When you think about it, it seems that being truly loved is much more important than having a lot of power."
-    y "Si lo piensas bien, ser amada de verdad vale infinitamente más que tener todo el poder del mundo."
+    y "Si lo piensas bien, ser querida de verdad vale infinitamente más que tener todo el poder del mundo."
 
 # game/dreams_and_dates.rpy:3799
 translate spanish check_184c9334:
@@ -687,7 +687,7 @@ translate spanish check_71a86863_4:
 translate spanish check_0674e8b1:
 
     # y "I am just... so glad that I can finally share this moment with the person I love most."
-    y "Estoy... tan feliz de poder compartir al fin este momento con la persona a la que más amo."
+    y "Me alegra... muchísimo poder compartir al fin este momento con la persona a la que más quiero."
 
 # game/dreams_and_dates.rpy:3819
 translate spanish check_71a86863_5:
@@ -777,7 +777,7 @@ translate spanish check_9959f179:
 translate spanish check_791bbfc2:
 
     # y "Heh..."
-    y "Je..."
+    y "Ju..."
 
 # game/dreams_and_dates.rpy:3838
 translate spanish check_1e4674d2:
@@ -831,7 +831,7 @@ translate spanish check_71a86863_6:
 translate spanish check_ce376099:
 
     # y "It is hard to say how much this means to me..."
-    y "Me cuesta poner en palabras todo lo que esto significa para mí..."
+    y "Me cuesta poner en palabras lo mucho que esto vale para mí..."
 
 # game/dreams_and_dates.rpy:3851
 translate spanish check_d2e65f95:
@@ -903,13 +903,13 @@ translate spanish check_81c14b10:
 translate spanish check_461c9e6a:
 
     # y "But I wrote a little poem myself, and I would love if you could check it out please. It really means a lot to me... your opinion means a lot to me..."
-    y "Aunque yo sí he escrito un pequeño poema, y me encantaría que le echaras un vistazo, por favor. Significa muchísimo para mí... tu opinión me importa muchísimo..."
+    y "Aunque yo sí he escrito un pequeño poema, y me encantaría que le echaras un vistazo, por favor. Es muy importante para mí... tu opinión me importa muchísimo..."
 
 # game/dreams_and_dates.rpy:3882
 translate spanish check_e9e1aece:
 
     # y "Because [player], [placeholder], {b}you{/b} mean a lot to me."
-    y "Porque, [player], [placeholder], {b}tú{/b} significas muchísimo para mí."
+    y "Porque, [player], [placeholder], {b}tú{/b} me importas muchísimo."
 
 # game/dreams_and_dates.rpy:3887
 translate spanish check_0e00517f:
@@ -1155,7 +1155,7 @@ translate spanish check_ee495699:
 translate spanish check_70efe883:
 
     # y "But all of this means a lot to me."
-    y "pero todo esto significa el mundo para mí."
+    y "pero todo esto es muchísimo para mí."
 
 # game/dreams_and_dates.rpy:3957
 translate spanish check_e95ab0af:
@@ -1209,7 +1209,7 @@ translate spanish check_345b762f:
 translate spanish check_30c5b7ef:
 
     # y " It will probably get cold, but don't worry about that. If we stay together, we are not going to feel any cold while being out here..."
-    y "Seguramente refrescará un poco, pero no te preocupes. Si nos quedamos junt[end_letter_gender]s, aquí fuera no pasaremos nada de frío..."
+    y " Seguramente refrescará un poco, pero no te preocupes. Si nos quedamos junt[end_letter_gender]s, aquí fuera no pasaremos nada de frío..."
 
 # game/dreams_and_dates.rpy:3969
 translate spanish check_6f60253c:
@@ -1233,7 +1233,7 @@ translate spanish check_b23d7d32:
 translate spanish check_1a4e76b7:
 
     # y "And I've got... one last thing to do with you..."
-    y "Y me queda... una última cosa que hacer contigo"
+    y "Y me queda... una última cosa que hacer contigo..."
 
 # game/dreams_and_dates.rpy:3980
 translate spanish check_910def68:
@@ -1293,7 +1293,7 @@ translate spanish check_f19f6ab0:
 translate spanish check_54ef9ffc:
 
     # y "Yet, she was completely 'alone', at least in a conscious way."
-    y "y, sin embargo, estaba completamente 'sola', al menos a nivel consciente."
+    y "y aun así estaba completamente 'sola', al menos a nivel consciente."
 
 # game/dreams_and_dates.rpy:3995
 translate spanish check_71a86863_8:
@@ -1311,7 +1311,7 @@ translate spanish check_f235cc5f:
 translate spanish check_64b2255c:
 
     # y "What I am trying to say is that you are the one giving meaning to all these dates, to all the effort I put into surprising you with new things."
-    y "Lo que quiero decir es que eres tú quien da sentido a todas estas citas y a cada esfuerzo que hago para sorprenderte."
+    y "Lo que intento decirte es que eres tú quien da sentido a todas estas citas y a cada esfuerzo que hago para sorprenderte."
 
 # game/dreams_and_dates.rpy:3999
 translate spanish check_2e7a8a70:
@@ -1383,7 +1383,7 @@ translate spanish check_1321b9b8:
 translate spanish check_d029fbf3:
 
     # y "I love you so much."
-    y "Te amo tantísimo."
+    y "Te quiero tantísimo."
 
 # game/dreams_and_dates.rpy:4019
 translate spanish check_37f0ccd6:
@@ -1455,7 +1455,7 @@ translate spanish check_71a86863_10:
 translate spanish check_ecf75894:
 
     # y "...Look at the stars in the sky... aren't they beautiful?"
-    y "... Mira las estrellas en el cielo... ¿No son preciosas?"
+    y "Mira... mira las estrellas en el cielo... ¿No son preciosas?"
 
 # game/dreams_and_dates.rpy:4039
 translate spanish check_0fc51643:
@@ -1539,7 +1539,7 @@ translate spanish vday_2024_revisit_c73083cf:
 translate spanish vday_2024_revisit_486db0e6:
 
     # y "Happy Valentines to you as well."
-    y "Feliz San Valentín para ti también."
+    y "Feliz San Valentín a ti también."
 
 # game/dreams_and_dates.rpy:4077
 translate spanish vday_2024_revisit_4008df59:
@@ -1641,13 +1641,13 @@ translate spanish vday_2024_date_f39156ee:
 translate spanish vday_2024_date_884c3b93:
 
     # "She simply parts her lips, as if this situation was a familiar chapter in our love story."
-    "Simplemente entreabre los labios, como si esta escena fuera ya un capítulo muy familiar de nuestra historia."
+    "Entreabre los labios sin más, como si esta escena fuera ya un capítulo muy familiar de nuestra historia."
 
 # game/dreams_and_dates.rpy:4121
 translate spanish vday_2024_date_df6e5e4d:
 
     # "But that means I can't stop here, not on this special day of love!"
-    "¡Pero eso quiere decir que no puedo echarme atrás ahora, menos aún en un día tan especial!"
+    "Pero, ¡eso quiere decir que no puedo echarme atrás ahora, menos aún en un día tan especial!"
 
 # game/dreams_and_dates.rpy:4123
 translate spanish vday_2024_date_6c8dce6f:
@@ -1749,7 +1749,7 @@ translate spanish vday_2024_date_69c25b65:
 translate spanish vday_2024_date_e9bd1dd3:
 
     # mc "...That's all it was, just a sweet gesture."
-    mc "... Solo era eso, un gesto cariñoso."
+    mc "Era... era solo eso, un gesto cariñoso."
 
 # game/dreams_and_dates.rpy:4146
 translate spanish vday_2024_date_92fa2786:
@@ -1917,7 +1917,7 @@ translate spanish vday_2024_date_d4cdafa6:
 translate spanish vday_2024_date_d95de126:
 
     # y "Do you ever marvel at how love evolves? From those shy moments to the depth we now share, it's a tapestry woven with threads of joy, laughter, and countless shared chocolates."
-    y "¿Nunca te asombra cómo evoluciona el amor? De aquellos momentos de pura timidez a la complicidad que tenemos ahora, tejido a base de alegrías, risas e incontables bombones compartidos."
+    y "¿Nunca te asombra cómo evoluciona el amor? De aquellos momentos de pura timidez a la complicidad que tenemos ahora: un tapiz tejido a base de alegrías, risas e incontables bombones compartidos."
 
 # game/dreams_and_dates.rpy:4182
 translate spanish vday_2024_date_b30eee7f:
@@ -2115,7 +2115,7 @@ translate spanish vday_2024_date_71a86863_1:
 translate spanish vday_2024_date_a1360d11:
 
     # y "I love you [player]."
-    y "Te amo, [player]."
+    y "Te quiero, [player]."
 
 translate spanish strings:
 
@@ -2129,7 +2129,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:434
     old "Makes me want to huddle closer to you... reside in your warmth."
-    new "Me dan ganas de acurrucarme aún más contigo... y quedarme en tu calidez."
+    new "Me dan ganas de acurrucarme más cerca de ti... de quedarnos junt[end_letter_gender]s, refugiada en tu calor."
 
     # game/dreams_and_dates.rpy:457
     old "I will, [persistent.yuri_nickname]."
@@ -2313,7 +2313,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:2358
     old "I'd actually argue it's more important."
-    new "De hecho, diría que es incluso más importante."
+    new "Diría que es incluso más importante."
 
     # game/dreams_and_dates.rpy:2379
     old "A fine choice!"
@@ -2321,7 +2321,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:2379
     old "And by a {b}dash{/b} of chocolate sauce you mean a metric ton I fancy?"
-    new "¿Y con un {b}chorrito{/b} de sirope de chocolate te refieres a una tonelada, me equivoco?"
+    new "¿Y con un {b}chorrito{/b} de sirope de chocolate te refieres a una tonelada? ¿O me equivoco?"
 
     # game/dreams_and_dates.rpy:2379
     old "By all means! More cushin' for the pushin'."
@@ -2377,7 +2377,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:2494
     old "Oh, was that japanese? Very well, Itadakimasu!"
-    new "Ah, ¿eso era japonés? Muy bien, ¡itadakimasu!"
+    new "Ah, ¿eso era japonés? Muy bien, ¡Itadakimasu!"
 
     # game/dreams_and_dates.rpy:2497
     old "Alright, I'm done."
@@ -2385,7 +2385,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:2561
     old "That's just so cruel... but maybe we can change that!"
-    new "Qué crueldad... ¡pero quizá podamos cambiarlo!"
+    new "Qué crueldad... pero ¡quizá podamos cambiarlo!"
 
     # game/dreams_and_dates.rpy:2561
     old "Shhh... it's alright..."
@@ -2477,7 +2477,7 @@ translate spanish strings:
 
     # game/dreams_and_dates.rpy:3426
     old "I want to try the {i}Churchill{/i}."
-    new "Quiero probar el {i}Churchill{/i}."
+    new "Quiero probar el Churchill."
 
     # game/dreams_and_dates.rpy:3467
     old "I am back [persistent.yuri_nickname], and I have my dessert."

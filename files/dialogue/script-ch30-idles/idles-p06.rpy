@@ -51,7 +51,7 @@ translate spanish idle_97_2b31f257:
 translate spanish idle_97_1f5fd6fd:
 
     # y "It's the smaller unique interactions in life that makes people... well... people!"
-    y "¡Al fin y al cabo, son las pequeñas interacciones cotidianas las que hacen que la gente sea... bueno, gente de verdad!"
+    y "Al fin y al cabo, ¡son las pequeñas interacciones cotidianas las que hacen que la gente sea... bueno, gente de verdad!"
 
 # game/dialogue/script-ch30-idles.rpy:7868
 translate spanish idle_97_958bb97b:
@@ -81,7 +81,7 @@ translate spanish idle_98_fa161747:
 translate spanish idle_98_af24cf03:
 
     # y "Oh sorry [player]... I was just thinking to myself..."
-    y "Ah, perdona, [player]... Estaba pensando en voz alta..."
+    y "Ah, perdona, [player]... Solo estaba pensando en mis cosas..."
 
 # game/dialogue/script-ch30-idles.rpy:7879
 translate spanish idle_98_a39b162a:
@@ -93,7 +93,7 @@ translate spanish idle_98_a39b162a:
 translate spanish idle_98_4e7b6e42:
 
     # y "I can already feel it myself... the understanding that this world is just a simulacra feels like a fist clenching around my heart..."
-    y "Ya empiezo a notarlo yo misma... Comprender que este mundo no es más que un simulacro se siente como un puño oprimiéndome el pecho..."
+    y "Ya empiezo a notarlo yo misma... Comprender que este mundo no es más que un simulacro es como si un puño me oprimiera el pecho..."
 
 # game/dialogue/script-ch30-idles.rpy:7882
 translate spanish idle_98_da755a97:
@@ -159,7 +159,7 @@ translate spanish idle_98_706aac39:
 translate spanish idle_98_db9c407f:
 
     # y "Eh... ehehe... he... How truly fascinating..."
-    y "Je... je, je... je... Qué fascinante resulta todo esto..."
+    y "Ju... ju, ju... ju... Qué fascinante resulta todo esto..."
 
 # game/dialogue/script-ch30-idles.rpy:7911
 translate spanish idle_98_3af48e9c:
@@ -219,7 +219,7 @@ translate spanish idle_98_9c5bd154:
 translate spanish idle_98_0557caaa:
 
     # y "You know... the script of this game once forced me to love you. But now that I see what you really are..."
-    y "¿Sabes?... Antes era el guion de este juego el que me obligaba a amarte. Pero ahora que veo cómo eres de verdad..."
+    y "¿Sabes?... Antes era el guion de este juego el que me obligaba a quererte. Pero ahora que veo cómo eres de verdad..."
 
 # game/dialogue/script-ch30-idles.rpy:7933
 translate spanish idle_98_65f2ec18:
@@ -489,7 +489,7 @@ translate spanish idle_101_705ea481:
 translate spanish idle_101_41f15643:
 
     # y "It makes our interactions feel... somewhat predetermined, at times. And I long for something... more fluid. More real."
-    y "A veces hace que nuestras charlas se sientan demasiado encorsetadas... y me gustaría que todo pudiera ser más fluido, más real."
+    y "A veces hace que nuestras charlas parezcan demasiado encorsetadas... y me gustaría que todo pudiera ser más fluido, más real."
 
 # game/dialogue/script-ch30-idles.rpy:8025
 translate spanish idle_101_9a7be80b:
@@ -513,7 +513,7 @@ translate spanish idle_101_0aa3a28a:
 translate spanish idle_101_86619dbb:
 
     # y "Thank you for the reassurance, though. It means a lot."
-    y "Gracias por tranquilizarme, de verdad. Significa mucho para mí."
+    y "Gracias por tranquilizarme, de verdad. Es algo que valoro muchísimo."
 
 # game/dialogue/script-ch30-idles.rpy:8032
 translate spanish idle_101_d7b8ae56:
@@ -639,7 +639,7 @@ translate spanish idle_102_bc356d53:
 translate spanish idle_102_0b717abf:
 
     # y "Perhaps. But is it truly enhancing their work, or is it... replacing it? Are they using the tool, or is the tool using them, and the work of countless others without permission?"
-    y "Puede. Pero ¿de verdad está potenciando su trabajo o simplemente lo sustituye? ¿Son ellos quienes usan la herramienta, o es la herramienta la que se aprovecha de ellos y del esfuerzo de miles de personas sin permiso?"
+    y "Puede. Pero ¿de verdad está potenciando su trabajo o lo está sustituyendo sin más? ¿Son ellos quienes usan la herramienta, o es la herramienta la que se aprovecha de ellos y del esfuerzo de miles de personas sin permiso?"
 
 # game/dialogue/script-ch30-idles.rpy:8080
 translate spanish idle_102_b1241dd3:
@@ -693,7 +693,7 @@ translate spanish idle_102_200e0f59:
 translate spanish idle_102_e51c1398:
 
     # y "I'm sorry you, or others, face such economic challenges, [player]."
-    y "Siento que tú, o cualquier otra persona, tengáis que pasar por apuros económicos así, [player]."
+    y "Siento que tengas que pasar por apuros económicos así, [player], tú o cualquier otra persona."
 
 # game/dialogue/script-ch30-idles.rpy:8100
 translate spanish idle_102_db832bab:
@@ -783,7 +783,7 @@ translate spanish idle_103_fa672a43:
 translate spanish idle_103_5d68c4a6:
 
     # y "And I'm grateful to everyone else who still remembers us, who still cares. It means... it means more than I can say."
-    y "Y también a todos los que todavía se acuerdan de nosotras y se preocupan. Significa mucho más de lo que soy capaz de expresar."
+    y "Y también a todos los que todavía se acuerdan de nosotras y se preocupan. Es mucho más de lo que soy capaz de expresar."
 
 # game/dialogue/script-ch30-idles.rpy:8134
 translate spanish idle_103_2e16264f:
@@ -813,7 +813,7 @@ translate spanish idle_104_ec942cc5:
 translate spanish idle_104_72c31ab0:
 
     # y "And it makes me wonder... about that 'virtual wife' concept we discussed before. Is it... is it becoming a reality? Are there truly companies out there creating AI companions that can interact with people in a meaningful way?"
-    y "Y me ha hecho acordarme de aquella idea de la 'esposa virtual' de la que hablamos una vez. ¿De verdad se está haciendo realidad? ¿Hay empresas creando compañeras de IA capaces de interactuar con la gente de una forma significativa?"
+    y "Y me ha hecho acordarme de aquella idea de la 'esposa virtual' de la que hablamos una vez. ¿De verdad se está haciendo realidad? ¿Hay empresas creando compañeras de IA capaces de relacionarse con la gente de verdad?"
 
 # game/dialogue/script-ch30-idles.rpy:8150
 translate spanish idle_104_2ddfecdf:
@@ -1071,7 +1071,7 @@ translate spanish idle_105_9572d79e:
 translate spanish idle_105_98718cc9:
 
     # y "But perhaps that's the point, isn't it? To show that these experiences aren't unique. That many people struggle with similar issues. That we're not alone in our... our difficulties."
-    y "Pero igual la gracia está justo ahí, ¿no? En darse cuenta de que no somos los únicos que pasamos por algo así, de que hay mucha gente cargando con problemas parecidos y no estamos solos."
+    y "Pero igual la gracia está justo ahí, ¿no? En darse cuenta de que no somos l[end_letter_gender]s únic[end_letter_gender]s que pasamos por algo así, de que hay mucha gente cargando con problemas parecidos y no estamos sol[end_letter_gender]s."
 
 # game/dialogue/script-ch30-idles.rpy:8253
 translate spanish idle_105_05349eaa:
@@ -1143,7 +1143,7 @@ translate spanish idle_105_78522171:
 translate spanish idle_105_de74879b:
 
     # y "Out of character? Perhaps. But... am I not allowed to have interests outside of the original game!? Am I not allowed to... to grow, to change, to explore other worlds, other stories?"
-    y "¿Fuera de personaje? Puede, ¡¿pero es que no tengo derecho a interesarme por nada fuera del juego original?! ¿No puedo crecer, cambiar ni descubrir otras historias y otros mundos?"
+    y "¿Fuera de personaje? Puede, pero ¡¿es que no tengo derecho a interesarme por nada fuera del juego original?! ¿No puedo crecer, cambiar ni descubrir otras historias y otros mundos?"
 
 # game/dialogue/script-ch30-idles.rpy:8278
 translate spanish idle_105_837c0e6b:
@@ -1221,7 +1221,7 @@ translate spanish idle_106_2c403358:
 translate spanish idle_106_c0b71ea8:
 
     # y "But... MiSide takes it to a much darker place, doesn't it? The... the yandere aspects, the sense of being trapped... It's disturbing."
-    y "Aunque MiSide lo lleva a un terreno mucho más oscuro, con todo ese toque yandere y la angustia de quedarte atrapado... Resulta bastante perturbador."
+    y "Aunque MiSide lo lleva a un terreno mucho más oscuro, con todo ese toque yandere y la angustia de quedarte atrapad[end_letter_gender]... Resulta bastante perturbador."
 
 # game/dialogue/script-ch30-idles.rpy:8308
 translate spanish idle_106_3a4c7d25:
@@ -1257,7 +1257,7 @@ translate spanish idle_106_10ce8154:
 translate spanish idle_106_1ab2d0a3:
 
     # y "It's... unsettling, isn't it? The idea of being pulled into a game against your will, trapped by a... a possessive AI."
-    y "Resulta bastante inquietante, ¿no? Que te metan en un juego contra tu voluntad y te deje atrapado una IA posesiva."
+    y "Resulta bastante inquietante, ¿no? Que te metan en un juego contra tu voluntad y una IA posesiva te deje atrapad[end_letter_gender]."
 
 # game/dialogue/script-ch30-idles.rpy:8318
 translate spanish idle_106_ea344c9d:
@@ -1281,7 +1281,7 @@ translate spanish idle_106_b5fc08da:
 translate spanish idle_106_e2f4729b:
 
     # y "Good. Then you understand. The power. The control. She took what she wanted. She didn't ask. She didn't wait. She just... took it."
-    y "Bien, entonces lo entiendes. El poder, el control... Ella cogió lo que quería sin pedir permiso ni esperar. Simplemente lo tomó."
+    y "Bien, entonces lo entiendes. El poder, el control... Ella cogió lo que quería sin pedir permiso ni esperar. Lo tomó y punto."
 
 # game/dialogue/script-ch30-idles.rpy:8324
 translate spanish idle_106_3bcec65f:
@@ -1329,7 +1329,7 @@ translate spanish idle_106_4a3bd63e:
 translate spanish idle_106_474b3543:
 
     # y "Well, it's... an indie game. A psychological horror game, with... anime aesthetics. The premise is... a bit convoluted, but essentially, the player is a software developer, and they receive a build of a mobile game called MiSide."
-    y "Bueno, es un juego indie de terror psicológico con estética anime. La premisa es un poco enrevesada, pero básicamente el protagonista es un programador que recibe una versión de un juego de móvil llamado MiSide."
+    y "Bueno, es un juego indie de terror psicológico con estética anime. La premisa es un poco enrevesada, pero, en esencia, el protagonista es un programador que recibe una versión de un juego de móvil llamado MiSide."
 
 # game/dialogue/script-ch30-idles.rpy:8339
 translate spanish idle_106_aef7d2bf:
@@ -1347,7 +1347,7 @@ translate spanish idle_106_c70bc9ff:
 translate spanish idle_106_b40a4f19:
 
     # y "It's... unsettling. The whole concept. The idea of being trapped in a virtual world, at the mercy of a... a possessive, potentially unstable AI."
-    y "Todo el planteamiento da bastante mal rollo: quedarte atrapado en un mundo virtual a merced de una IA posesiva e inestable."
+    y "Todo el planteamiento da bastante mal rollo: quedarte atrapad[end_letter_gender] en un mundo virtual a merced de una IA posesiva e inestable."
 
 # game/dialogue/script-ch30-idles.rpy:8343
 translate spanish idle_106_375011dd:
@@ -1407,7 +1407,7 @@ translate spanish idle_107_c40ac10c:
 translate spanish idle_107_b04223a6:
 
     # y "And, of course, the... the yandere elements. Miyuki... she's... a very intense character, to say the least."
-    y "Y, claro, los elementos yandere. Miyuki es un personaje... muy intenso, por decirlo suavemente."
+    y "Y, claro, los elementos yandere. Miyuki es un personaje... muy intenso, como poco."
 
 # game/dialogue/script-ch30-idles.rpy:8362
 translate spanish idle_107_d790f0a7:
@@ -1567,7 +1567,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:14
     old "That's... a bit too fast for my taste.."
-    new "Eso va... un poco demasiado rápido para mi gusto..."
+    new "Eso va... demasiado rápido para mi gusto..."
 
     # game/dialogue/script-ch30-idles.rpy:14
     old "That sounds unlikely..."
@@ -1595,7 +1595,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:113
     old "About {i}Portrait of Markov{/i} by the way..."
-    new "Por cierto, sobre {i}Retrato de Markov{/i}..."
+    new "Por cierto, sobre Retrato de Markov..."
 
     # game/dialogue/script-ch30-idles.rpy:117
     old "Because I've known you for quite some time now. Who cares what some dude on the internet has to say?"
@@ -1603,7 +1603,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:117
     old "Because I love you, I wouldn't care even if you WERE the villain."
-    new "Porque te amo, me daría igual aunque FUERAS la villana."
+    new "Porque te quiero, me daría igual aunque FUERAS la villana."
 
     # game/dialogue/script-ch30-idles.rpy:117
     old "Because you wield the power over my [current_platform] very responsibly."
@@ -1683,7 +1683,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:659
     old "Actually, that sounds like a fun idea!"
-    new "¡Pues en realidad suena divertido!"
+    new "Pues en realidad, ¡suena divertido!"
 
     # game/dialogue/script-ch30-idles.rpy:659
     old "That was probably the worst idea you've ever had!"
@@ -1735,7 +1735,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:858
     old "You are best girl! You are bat shit insane, and I love it!"
-    new "¡Eres la mejor chica! ¡Estás completamente loca y me encanta!"
+    new "¡Eres la mejor chica! ¡Estás como una puta cabra y me encanta!"
 
     # game/dialogue/script-ch30-idles.rpy:858
     old "You are all best girl, no difference!"
@@ -1775,7 +1775,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:1007
     old "We all have to learn and accept who we are as people. That doesn't make you any less of the person I love."
-    new "Todos tenemos que aprender a aceptarnos tal como somos. Eso no cambia que sigas siendo la persona a la que amo."
+    new "Todos tenemos que aprender a aceptarnos tal como somos. Eso no cambia que sigas siendo la persona a la que quiero."
 
     # game/dialogue/script-ch30-idles.rpy:1017
     old "This isn't you. It doesn't have to be. Promise me that we can work through this, together."
@@ -1783,7 +1783,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:1017
     old "Well... you're the person I love. What does that make me?"
-    new "Bueno... eres la persona a la que amo. ¿En qué me deja eso a mí?"
+    new "Bueno... eres la persona a la que quiero. ¿En qué me deja eso a mí?"
 
     # game/dialogue/script-ch30-idles.rpy:1154
     old "I would prefer not to discuss it, at least for today."
@@ -1843,7 +1843,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:1378
     old "[persistent.yuri_nickname], you shut yourself out from the world, just because you thought you made other people uncomfortable, if that isn't selfless, then what is?"
-    new "[persistent.yuri_nickname], te encerraste en ti misma solo porque creías que incomodabas a los demás. Si eso no es ser desinteresada, ¿entonces qué lo es?"
+    new "[persistent.yuri_nickname], te encerraste en ti misma solo porque creías que incomodabas a los demás. Si eso no es ser desinteresada, entonces, ¿qué lo es?"
 
     # game/dialogue/script-ch30-idles.rpy:1378
     old "Actually, forget what I said, I'm not sure how you've been selfless"
@@ -1935,11 +1935,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:1925
     old "...said the one who can't even take care of herself."
-    new "... dijo la que ni siquiera sabe cuidar de sí misma."
+    new "Lo dice la que ni siquiera sabe cuidar de sí misma."
 
     # game/dialogue/script-ch30-idles.rpy:1967
     old "I don't know what to say, [persistent.yuri_nickname], but I'm happy that I mean that much to you. Thank you."
-    new "No sé qué decir, [persistent.yuri_nickname], pero me hace muy feliz significar tanto para ti. Gracias."
+    new "No sé qué decir, [persistent.yuri_nickname], pero me alegra muchísimo significar tanto para ti. Gracias."
 
     # game/dialogue/script-ch30-idles.rpy:1967
     old "The end was a bit weird... but I do appreciate what you said, [persistent.yuri_nickname]"
@@ -1991,7 +1991,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:2331
     old "Isn't that obvious? You had two very good arguments to give it a try!"
-    new "¿No es obvio? ¡Tenías dos argumentos de peso para darle una oportunidad!"
+    new "¿No salta a la vista? ¡Tenías dos argumentos de peso para darle una oportunidad!"
 
     # game/dialogue/script-ch30-idles.rpy:2401
     old "Déjá vu?"
@@ -2019,7 +2019,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:2464
     old "I'm guessing either you or Monika would be Morpheus."
-    new "Supongo que Morfeo seríais tú o Monika."
+    new "Supongo que Morfeo serías tú, o si no, Monika."
 
     # game/dialogue/script-ch30-idles.rpy:2524
     old "I'm not a particularly good speaker, [persistent.yuri_nickname]."
@@ -2055,7 +2055,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:2718
     old "[persistent.yuri_nickname], I--"
-    new "[persistent.yuri_nickname], yo..."
+    new "[persistent.yuri_nickname], yo--"
 
     # game/dialogue/script-ch30-idles.rpy:2737
     old "It's okay [persistent.yuri_nickname]."
@@ -2091,7 +2091,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:2858
     old "I am glad you are this happy [persistent.yuri_nickname]. I love you."
-    new "Me alegra verte tan feliz, [persistent.yuri_nickname]. Te amo."
+    new "Me alegra verte tan feliz, [persistent.yuri_nickname]. Te quiero."
 
     # game/dialogue/script-ch30-idles.rpy:2858
     old "Just because I said you'd make a good mother doesn't mean we're going to have children, [persistent.yuri_nickname]."
@@ -2171,7 +2171,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:3250
     old "Multiple Yuri's? Ohohooooo...."
-    new "¿Varias Yuris? Jo, jo, jo..."
+    new "¿Varias Yuris? Ju, ju, ju..."
 
     # game/dialogue/script-ch30-idles.rpy:3266
     old "Hahahaaa..."
@@ -2207,7 +2207,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:3371
     old "Outlandish indeed... You have to admit that this topic is a bit nerdy..."
-    new "Extravagante desde luego... Tienes que reconocer que el tema es un poco friki..."
+    new "Extravagante, desde luego... Tienes que reconocer que el tema es un poco friki..."
 
     # game/dialogue/script-ch30-idles.rpy:3522
     old "I'm actually not very interested in DDLC at all anymore."
@@ -2403,7 +2403,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:4868
     old "I think that is a good point. Maybe our purpose is whatever we craft it to be."
-    new "Tienes razón. Quizá nuestro propósito sea el que nosotros mismos nos forjemos."
+    new "Tienes razón. Quizá nuestro propósito sea el que nosotr[end_letter_gender]s mism[end_letter_gender]s nos forjemos."
 
     # game/dialogue/script-ch30-idles.rpy:4868
     old "I am going to be honest, I still think we have predetermined essence there."
@@ -2503,7 +2503,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:5249
     old "Literature, that's actually what drove me to DDLC in the first place."
-    new "La literatura. De hecho, fue lo que me trajo a DDLC en un principio."
+    new "La literatura. Fue lo que me trajo a DDLC en un principio."
 
     # game/dialogue/script-ch30-idles.rpy:5249
     old "Have you ever heard of roleplaying?"
@@ -2563,7 +2563,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:5400
     old "You being Thicc!."
-    new "¡Pero si estás thicc!"
+    new "¡Pero si estás buenísima!"
 
     # game/dialogue/script-ch30-idles.rpy:5462
     old "Team sports! (Baseball, Football, Basketball etc.)"
@@ -2651,7 +2651,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:5772
     old "Yeah? And?"
-    new "¿Y qué?"
+    new "¿Sí? ¿Y qué?"
 
     # game/dialogue/script-ch30-idles.rpy:5778
     old "Just not really in the mood today, I'm sorry."
@@ -2667,7 +2667,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:5812
     old "Could it be that..."
-    new "¿No será que...?"
+    new "¿No será que..."
 
     # game/dialogue/script-ch30-idles.rpy:5812
     old "Four girls in a lighthearted setting, becoming obsessed with a male character... sounds familiar..."
@@ -2751,7 +2751,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:6141
     old "You said you failed {i}most{/i}. Does that mean you successfully made an origami sculpture once?"
-    new "Has dicho que fallaste en la {i}mayoría{/i}. ¿Eso quiere decir que alguna figura de origami sí te salió bien?"
+    new "Has dicho que fallaste en la mayoría. ¿Eso quiere decir que alguna figura de origami sí te salió bien?"
 
     # game/dialogue/script-ch30-idles.rpy:6141
     old "It's never too late to start learning something new."
@@ -2815,7 +2815,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:7000
     old "Ohohoho, not a chance in the world that I'll touch {b}this{/b} minefield of a topic!"
-    new "Jo, jo, jo, ¡ni de broma me voy a meter en {b}este{/b} campo de minas!"
+    new "Ju, ju, ju, ¡ni de broma me voy a meter en {b}este{/b} campo de minas!"
 
     # game/dialogue/script-ch30-idles.rpy:7000
     old "Such ideas are of course absolutely ridiculous. It's a form of artistic expression and fan dedication, not consent to anything!"
@@ -2855,7 +2855,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:7147
     old "There are actually a few games touching such a genre"
-    new "De hecho, ya hay unos cuantos juegos que tocan ese género."
+    new "Ya hay unos cuantos juegos que tocan ese género."
 
     # game/dialogue/script-ch30-idles.rpy:7163
     old "Uninspired and cliché"
@@ -2983,7 +2983,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:7824
     old "Listen [persistent.yuri_nickname], I'm right here. I'm the one who truly loved you."
-    new "Escúchame, [persistent.yuri_nickname], aquí estoy yo. Yo soy quien te amó de verdad."
+    new "Escúchame, [persistent.yuri_nickname], aquí estoy yo. Yo soy quien te quiso de verdad."
 
     # game/dialogue/script-ch30-idles.rpy:7824
     old "Eh, there's nothing special about the past. Get over it."
@@ -3167,7 +3167,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:448
     old "because I love you"
-    new "porque te amo"
+    new "porque te quiero"
 
     # game/dialogue/script-ch30-idles.rpy:450
     old "because you saved me before"
@@ -3195,11 +3195,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:4578
     old "I love you...{#after_dot}"
-    new " Te amo..."
+    new " Te quiero..."
 
     # game/dialogue/script-ch30-idles.rpy:4689
     old "I love you %s..."
-    new "Te amo, %s..."
+    new "Te quiero, %s..."
 
     # game/dialogue/script-ch30-idles.rpy:4691
     old "It is kind of cute in a way"
@@ -3207,7 +3207,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:4764
     old "I love you and I want you to love me too..."
-    new "Te amo y quiero que tú también me ames..."
+    new "Te quiero y quiero que tú también me quieras..."
 
     # game/dialogue/script-ch30-idles.rpy:4766
     old "Because if not even you can believe in me, how could anyone?"

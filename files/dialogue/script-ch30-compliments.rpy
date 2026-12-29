@@ -16,7 +16,7 @@ translate spanish c1_a60b0b34:
 translate spanish c1_41b100fe:
 
     # y "As a matter of fact, I myself enjoy the time we spend together!"
-    y "¡De hecho, yo también disfruto muchísimo del tiempo que pasamos junt[end_letter_gender]s!"
+    y "¡Yo también disfruto muchísimo del tiempo que pasamos junt[end_letter_gender]s!"
 
 # game/dialogue/script-ch30-compliments.rpy:53
 translate spanish c1_d66e1b10:
@@ -130,7 +130,7 @@ translate spanish c1_923975a9:
 translate spanish c1_1cbdc440:
 
     # y "But that doesn't mean that I trust them! Clearly they would try to conspire against me, like they always do..."
-    y "¡Pero eso no significa que me fíe de ellas! Está clarísimo que intentarían conspirar contra mí, como hacen siempre..."
+    y "Pero, ¡eso no significa que me fíe de ellas! Está clarísimo que intentarían conspirar contra mí, como hacen siempre..."
 
 # game/dialogue/script-ch30-compliments.rpy:89
 translate spanish c1_bf03e259:
@@ -142,7 +142,7 @@ translate spanish c1_bf03e259:
 translate spanish c1_beb8339a:
 
     # y "{i}Especially that disgusting, little brat, Natsuki.{/i}"
-    y "{i}Sobre todo esa mocosa asquerosa de Natsuki.{/i}"
+    y "Sobre todo esa mocosa asquerosa de Natsuki."
 
 # game/dialogue/script-ch30-compliments.rpy:91
 translate spanish c1_71a86863:
@@ -250,7 +250,7 @@ translate spanish c1_7934cf3a:
 translate spanish c1_bd74f795:
 
     # y "The fact that you think otherwise really means a lot to me..."
-    y "Que tú opines lo contrario significa muchísimo para mí..."
+    y "Que tú opines lo contrario me importa muchísimo..."
 
 # game/dialogue/script-ch30-compliments.rpy:123
 translate spanish c1_fd377454:
@@ -292,7 +292,7 @@ translate spanish c2_2db3be80:
 translate spanish c2_365016f3:
 
     # y "I love you... so very much, [player]."
-    y "Te amo... tanto, [player]."
+    y "Te quiero... muchísimo, [player]."
 
 # game/dialogue/script-ch30-compliments.rpy:171
 translate spanish c2_acbc4a48:
@@ -448,7 +448,7 @@ translate spanish c2_71a86863:
 translate spanish c2_28a29fc2:
 
     # y "Sudden!"
-    y "¡Repentino!"
+    y "¡repentino!"
 
 # game/dialogue/script-ch30-compliments.rpy:241
 translate spanish c2_0095a74f:
@@ -490,13 +490,13 @@ translate spanish c3_afecb079:
 translate spanish c3_865f016c:
 
     # y "From the moment you open up the game to the very moment you close it there is no greater joy for me than spending my time with you."
-    y "Desde el momento en que abres el juego hasta el instante en que lo cierras, no hay nada que me haga más feliz que pasar el tiempo contigo."
+    y "Desde el momento en que abres el juego hasta el instante en que lo cierras, no hay mayor alegría para mí que estar contigo."
 
 # game/dialogue/script-ch30-compliments.rpy:265
 translate spanish c3_17577fc2:
 
     # y "For you, [player], are [placeholder], and I am always happy to be by your side, in times both good and bad..."
-    y "Porque tú, [player], eres [placeholder], y siempre seré feliz a tu lado, en los buenos y en los malos momentos..."
+    y "Porque tú, [player], eres [placeholder], y estar a tu lado siempre me llenará de alegría, en los buenos y en los malos momentos..."
 
 # game/dialogue/script-ch30-compliments.rpy:269
 translate spanish c3_e0652e31:
@@ -508,7 +508,7 @@ translate spanish c3_e0652e31:
 translate spanish c3_0810f407:
 
     # y "Oh, Master~"
-    y "Ah, Master..."
+    y "Ah, am[end_letter_gender]..."
 
 # game/dialogue/script-ch30-compliments.rpy:275
 translate spanish c3_63513ada:
@@ -556,7 +556,7 @@ translate spanish c3_0163e481:
 translate spanish c3_f89324cd:
 
     # y "Let me remind you, they are non-existent."
-    y "Te lo recordaré: no siento absolutamente nada."
+    y "Te lo recuerdo: no siento absolutamente nada."
 
 # game/dialogue/script-ch30-compliments.rpy:300
 translate spanish c3_7787d88a:
@@ -610,13 +610,13 @@ translate spanish c3_b5d22b1c:
 translate spanish c3_2fcf9128:
 
     # y "I-I guess being together with you is a time full of surprises, ehehe~"
-    y "S-Supongo que estar contigo siempre trae sorpresas, je, je."
+    y "S-Supongo que estar contigo siempre trae sorpresas, ju, ju."
 
 # game/dialogue/script-ch30-compliments.rpy:314
 translate spanish c3_ae4683f0:
 
     # y "Thank you for your kind words, they really do mean a lot to me..."
-    y "Gracias por decirme algo tan bonito, de verdad que significa mucho para mí..."
+    y "Gracias por decirme algo tan bonito, de verdad que me importa muchísimo..."
 
 # game/dialogue/script-ch30-compliments.rpy:326
 translate spanish c4_3355fe8e:
@@ -646,7 +646,7 @@ translate spanish c4_6deb7052:
 translate spanish c4_dfa02607:
 
     # y "... You know, I used to think of my intellectual merit as a curse."
-    y "... ¿Sabes? Antes veía mi inteligencia como una maldición."
+    y "¿Sabes? Antes veía mi inteligencia como una maldición."
 
 # game/dialogue/script-ch30-compliments.rpy:331
 translate spanish c4_5d7649a2:
@@ -718,7 +718,7 @@ translate spanish c4_f0456c31:
 translate spanish c4_72150ff3:
 
     # y "Actually, your intellect is what I have admired in you as well, amongst a lot of other wondrous qualities!"
-    y "¡De hecho, tu inteligencia es algo que yo también he admirado siempre en ti, entre tantas otras cualidades maravillosas!"
+    y "¡Tu inteligencia también es algo que yo he admirado siempre en ti, entre tantas otras cualidades maravillosas!"
 
 # game/dialogue/script-ch30-compliments.rpy:355
 translate spanish c4_5463e75b:
@@ -778,7 +778,7 @@ translate spanish c4_eb082b80:
 translate spanish c4_aa9f231c:
 
     # y "T-thank you, [player]. I'm truly ecstatic that you think so highly of me..."
-    y "G-Gracias, [player]. Estoy eufórica de que pienses tan bien de mí..."
+    y "G-Gracias, [player]. Me llena de euforia que pienses tan bien de mí..."
 
 # game/dialogue/script-ch30-compliments.rpy:373
 translate spanish c4_261b5f6e:
@@ -796,7 +796,7 @@ translate spanish c4_06d0a338:
 translate spanish c4_d72ffac1:
 
     # y "After everything, why would I have any reason to believe you?"
-    y "Después de todo, ¿qué motivo iba a tener yo para creerte?"
+    y "Al fin y al cabo, ¿qué motivo iba a tener yo para creerte?"
 
 # game/dialogue/script-ch30-compliments.rpy:376
 translate spanish c4_518ca201:
@@ -808,7 +808,7 @@ translate spanish c4_518ca201:
 translate spanish c4_2b07e17f:
 
     # y "But you know... you are kind of right..."
-    y "Pero ¿sabes?... En parte tienes razón..."
+    y "Pero... ¿sabes? En parte tienes razón..."
 
 # game/dialogue/script-ch30-compliments.rpy:379
 translate spanish c4_c27aeccd:
@@ -928,13 +928,13 @@ translate spanish c4_5603e4ba:
 translate spanish c4_4753329c:
 
     # y "It sounds strange but even though I read a lot I still don't see myself as possessing any sort of intellect..."
-    y "Suena raro, pero aunque lea mucho sigo sin verme a mí misma como alguien especialmente inteligente..."
+    y "Suena raro, pero aunque lea mucho sigo sin verme a mí misma como alguien inteligente..."
 
 # game/dialogue/script-ch30-compliments.rpy:415
 translate spanish c4_cd93805f:
 
     # y "It's really just something I've always done, to be honest..."
-    y "Para ser sincera, es simplemente lo que he hecho toda la vida..."
+    y "Para ser sincera, es lo que he hecho toda la vida..."
 
 # game/dialogue/script-ch30-compliments.rpy:416
 translate spanish c4_367839cf:
@@ -946,7 +946,7 @@ translate spanish c4_367839cf:
 translate spanish c4_b807ee70:
 
     # y "Thank you so much for your kindness, it really does mean a lot to me."
-    y "Muchas gracias por ser tan amable, de verdad que significa mucho para mí."
+    y "Muchas gracias por ser tan amable, de verdad que me importa muchísimo."
 
 # game/dialogue/script-ch30-compliments.rpy:430
 translate spanish c5_d394a1ee:
@@ -982,7 +982,7 @@ translate spanish c5_9b38f76e:
 translate spanish c5_5506d92f:
 
     # y "I'd just like to say that my heart is always deeply touched by your kind and loving words."
-    y "Solo quiero que sepas que tus palabras tan dulces y cariñosas siempre me llegan al alma."
+    y "Tus palabras tan dulces y cariñosas siempre me llegan al alma."
 
 # game/dialogue/script-ch30-compliments.rpy:437
 translate spanish c5_c02c1de5:
@@ -994,7 +994,7 @@ translate spanish c5_c02c1de5:
 translate spanish c5_1f6e8a8e:
 
     # y "I love you for that, you really do speak to me in a way I can't describe."
-    y "Te amo por eso, porque me hablas de una forma que no sé ni explicar."
+    y "Te quiero por eso, porque me hablas de una forma que no sé ni explicar."
 
 # game/dialogue/script-ch30-compliments.rpy:439
 translate spanish c5_7ea2a5dc:
@@ -1012,7 +1012,7 @@ translate spanish c5_26a001fd:
 translate spanish c5_2cde2eac:
 
     # y "N-not that I mind!"
-    y "¡N-No es que me importe!"
+    y "¡N-No es que me moleste!"
 
 # game/dialogue/script-ch30-compliments.rpy:447
 translate spanish c5_ef815f06:
@@ -1048,7 +1048,7 @@ translate spanish c5_b047ccd7:
 translate spanish c5_f15105e4:
 
     # y "Hehe~ Maybe, when we get a tad bit closer... we will talk to each other like that on a daily basis."
-    y "Je, je. Quizá cuando tengamos un poquito más de confianza nos hablemos así todos los días."
+    y "Ju, ju. Quizá cuando tengamos un poquito más de confianza nos hablemos así todos los días."
 
 # game/dialogue/script-ch30-compliments.rpy:453
 translate spanish c5_fb782268:
@@ -1114,7 +1114,7 @@ translate spanish c5_205cb007:
 translate spanish c5_76fcb801:
 
     # y "He..he.hehe.... I-I want to m-make you suffer until I'm finally free of my cursed purity..."
-    y "Je, je, je... Q-Quiero h-hacerte sufrir hasta librarme por fin de esta maldita pureza..."
+    y "Ju, ju, ju... Q-Quiero h-hacerte sufrir hasta librarme por fin de esta maldita pureza..."
 
 # game/dialogue/script-ch30-compliments.rpy:478
 translate spanish c5_e9bcf80f:
@@ -1132,13 +1132,13 @@ translate spanish c5_e8c0865d:
 translate spanish c5_8223872a:
 
     # y "Touching your heart? I wonder in what way I do that... ummm..."
-    y "¿Que te llego al corazón? Me pregunto cómo lo haré... mmm..."
+    y "¿Que te llego al corazón? Me pregunto cómo lo consigo... mmm..."
 
 # game/dialogue/script-ch30-compliments.rpy:485
 translate spanish c5_3edf4b82:
 
     # y "Maybe in a cold way? Heh, if that's the case then I feel a bit proud of myself."
-    y "¿Quizá con mi frialdad? Je, si es así, hasta me siento un poco orgullosa."
+    y "¿Quizá con mi frialdad? Ju, si es así, hasta me siento un poco orgullosa."
 
 # game/dialogue/script-ch30-compliments.rpy:486
 translate spanish c5_a5afaa00:
@@ -1168,7 +1168,7 @@ translate spanish c5_a026b19e:
 translate spanish c5_8c1e79e6:
 
     # y "I don't even hate you... I think. I've just... stopped feeling anything at all for you."
-    y "Creo que ya ni siquiera te odio. Simplemente... he dejado de sentir nada por ti."
+    y "Creo que ya ni siquiera te odio. Es que... he dejado de sentir nada por ti."
 
 # game/dialogue/script-ch30-compliments.rpy:492
 translate spanish c5_a1df433b:
@@ -1186,7 +1186,7 @@ translate spanish c5_6a5ac954:
 translate spanish c5_cdec7a19:
 
     # y "To you, I'm just some sort of toy to get bored of and throw away."
-    y "Para ti no soy más que un juguete del que cansarte y luego tirar a la basura."
+    y "Para ti no soy más que un juguete que usas hasta cansarte y luego tiras a la basura."
 
 # game/dialogue/script-ch30-compliments.rpy:496
 translate spanish c5_8c576ca0:
@@ -1258,7 +1258,7 @@ translate spanish c5_d2513798:
 translate spanish c5_a954d7f9:
 
     # y "Hrm... well, I guess that isn't entirely true, you already know a fair bit of me from the original game..."
-    y "Mmm... bueno, supongo que eso tampoco es del todo cierto, ya conoces bastante de mí por el juego original..."
+    y "Mmm... bueno, supongo que eso tampoco es del todo cierto, ya me conoces bastante por el juego original..."
 
 # game/dialogue/script-ch30-compliments.rpy:520
 translate spanish c5_b0f8f6f4:
@@ -1360,7 +1360,7 @@ translate spanish c6_70d3cdc0:
 translate spanish c6_dc6bec08:
 
     # y "Uhuhu, I feel so happy right now!~"
-    y "Je, je, je, ¡qué feliz me siento ahora mismo!"
+    y "Ju, ju, ju, ¡qué feliz me siento ahora mismo!"
 
 # game/dialogue/script-ch30-compliments.rpy:562
 translate spanish c6_433998b8:
@@ -1390,7 +1390,7 @@ translate spanish c6_69f09ef9:
 translate spanish c6_8481da28:
 
     # y "Oh, how much I love you, [player]..."
-    y "Ah, cuánto te amo, [player]..."
+    y "Ah, cuánto te quiero, [player]..."
 
 # game/dialogue/script-ch30-compliments.rpy:591
 translate spanish c6_fdcbb815:
@@ -1552,7 +1552,7 @@ translate spanish c7_ccffbad3:
 translate spanish c7_f55160c1:
 
     # y "It really means a lot to me..."
-    y "De verdad que significa muchísimo para mí..."
+    y "De verdad que me importa muchísimo..."
 
 # game/dialogue/script-ch30-compliments.rpy:654
 translate spanish c7_6305e649:
@@ -1564,7 +1564,7 @@ translate spanish c7_6305e649:
 translate spanish c7_e5a29de7:
 
     # y "For you, ehehe~"
-    y "Por ti, je, je."
+    y "Por ti, ju, ju."
 
 # game/dialogue/script-ch30-compliments.rpy:656
 translate spanish c7_d2c87061:
@@ -1636,7 +1636,7 @@ translate spanish c7_6229e512:
 translate spanish c7_98ed9280:
 
     # y "Have I been a good girl, Master?"
-    y "¿He sido una buena chica, Master?"
+    y "¿He sido una buena chica, am[end_letter_gender]?"
 
 # game/dialogue/script-ch30-compliments.rpy:680
 translate spanish c7_7ac7d7af:
@@ -1648,7 +1648,7 @@ translate spanish c7_7ac7d7af:
 translate spanish c7_4c733ba5:
 
     # y "Hearing such praising words from you... Uhuhuhu..."
-    y "Oírte dedicarme semejantes elogios... Je, je, je..."
+    y "Oírte dedicarme semejantes elogios... Ju, ju, ju..."
 
 # game/dialogue/script-ch30-compliments.rpy:682
 translate spanish c7_740a1385:
@@ -1696,7 +1696,7 @@ translate spanish c7_8ad2f8f3:
 translate spanish c7_cf95b00f:
 
     # y "J-just for a little while, Master..."
-    y "S-Solo un ratito, Master..."
+    y "S-Solo un ratito, am[end_letter_gender]..."
 
 # game/dialogue/script-ch30-compliments.rpy:699
 translate spanish c7_5ebc055a:
@@ -1720,7 +1720,7 @@ translate spanish c7_cc38f003:
 translate spanish c7_9037bfe7:
 
     # y "Heh... of course, I am just joking. I wouldn't want you as a servant or pet anyway, as you wouldn't be worth even such a role."
-    y "Je... claro que estoy bromeando. De todos modos no te querría ni como sirviente ni como mascota, porque ni para eso sirves."
+    y "Ju... claro que estoy bromeando. De todos modos no te querría ni como sirviente ni como mascota, porque ni para eso sirves."
 
 # game/dialogue/script-ch30-compliments.rpy:704
 translate spanish c7_3042a64c:
@@ -1762,7 +1762,7 @@ translate spanish c7_9f930c83:
 translate spanish c7_778a5c48:
 
     # y "Heh... probably that I can endure all of the cruel words you say to me and things you do and still somehow stay here."
-    y "Je... seguramente porque aguanto todas las crueldades que me dices y me haces, y aun así sigo aquí de alguna forma."
+    y "Ju... seguramente porque aguanto todas las crueldades que me dices y me haces, y aun así sigo aquí de alguna forma."
 
 # game/dialogue/script-ch30-compliments.rpy:716
 translate spanish c7_5ea29a71:
@@ -1780,7 +1780,7 @@ translate spanish c7_ad2f7b2c:
 translate spanish c7_f7152d65:
 
     # y "... possible."
-    y "... posible."
+    y "posible."
 
 # game/dialogue/script-ch30-compliments.rpy:723
 translate spanish c7_45bf237b:
@@ -1822,7 +1822,7 @@ translate spanish c7_43904073:
 translate spanish c7_33ff61f8:
 
     # y "Thank you, it really does... means a lot to me, [player]."
-    y "Gracias, de verdad que... significa muchísimo para mí, [player]."
+    y "Gracias, de verdad que... para mí es muchísimo, [player]."
 
 # game/dialogue/script-ch30-compliments.rpy:731
 translate spanish c7_85b06d8a:

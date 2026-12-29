@@ -27,7 +27,7 @@ translate spanish tcg_2_e19b5d03:
 translate spanish tcg_2_7abc766f:
 
     # y "Very similar to the Chariot, Strength is associated with... well, {i}strength{/i}."
-    y "Muy parecida al Carro, la Fuerza se asocia con... bueno, con la {i}fuerza{/i}."
+    y "Muy parecida al Carro, la Fuerza se asocia con... bueno, con la fuerza."
 
 # game/dialogue/script-ch30-idles.rpy:6481
 translate spanish tcg_2_0e4e2a55:
@@ -57,7 +57,7 @@ translate spanish tcg_2_2b12ab50:
 translate spanish tcg_2_61e29342:
 
     # y "I'd recommend taking some time away from everything, and just thinking to yourself for a bit. You'd be surprised how beneficial it is in moderation."
-    y "Te recomendaría desconectar un rato de todo y dedicarte simplemente a pensar a solas. Te sorprendería lo beneficioso que resulta en su justa medida."
+    y "Te recomendaría desconectar un rato de todo y dedicarte a pensar a solas. Te sorprendería lo beneficioso que resulta en su justa medida."
 
 # game/dialogue/script-ch30-idles.rpy:6493
 translate spanish tcg_2_641b25e5:
@@ -69,13 +69,13 @@ translate spanish tcg_2_641b25e5:
 translate spanish tcg_2_63e968c9:
 
     # y "This can signify as a reminder that the so-called {i}wheel of fortune{/i} is constantly spinning, and that life itself is ever-changing."
-    y "Esta carta viene a recordarnos que la llamada {i}rueda de la fortuna{/i} nunca deja de girar, y que la vida en sí está en constante cambio."
+    y "Esta carta viene a recordarnos que la llamada rueda de la fortuna nunca deja de girar, y que la vida en sí está en constante cambio."
 
 # game/dialogue/script-ch30-idles.rpy:6497
 translate spanish tcg_2_e3236fbd:
 
     # y "The worst times never last, but neither do the perfect ones. It could also be interpreted as the wheel of karma, as in {i}what goes around comes around.{/i}"
-    y "Los peores momentos no duran para siempre, pero los perfectos tampoco. También puede interpretarse como la rueda del karma, eso de que {i}todo lo que das acaba volviendo.{/i}"
+    y "Los peores momentos no duran para siempre, pero los perfectos tampoco. También puede interpretarse como la rueda del karma, eso de que todo lo que das acaba volviendo."
 
 # game/dialogue/script-ch30-idles.rpy:6499
 translate spanish tcg_2_8621f7f3:
@@ -99,7 +99,7 @@ translate spanish tcg_2_e3eacdae:
 translate spanish tcg_2_fc681dc3:
 
     # y "You should remember to think about the impact your decisions make, and be sure you stand by them and are ready for any resulting consequences."
-    y "Recuerda sopesar bien el impacto de tus decisiones y asegurarte de mantenerte firme y estar preparad[end_letter_gender] para las consecuencias."
+    y "Recuerda sopesar bien el impacto de tus decisiones, mantente firme y prepárate para las consecuencias."
 
 # game/dialogue/script-ch30-idles.rpy:6509
 translate spanish tcg_2_977f15cb:
@@ -135,7 +135,7 @@ translate spanish tcg_2_5197b85a:
 translate spanish tcg_2_2161af7c:
 
     # y "Death, believe it or not, actually isn't as terrible as it sounds. It simply means the ending of one part of your life, letting go of what has passed and embracing the opportunities the future presents."
-    y "Aunque parezca mentira, la Muerte no es tan terrible como suena. Simplemente anuncia el final de una etapa en tu vida, dejar atrás lo pasado y abrirte a las oportunidades que te ofrece el futuro."
+    y "Aunque parezca mentira, la Muerte no es tan terrible como suena. Anuncia el final de una etapa en tu vida, dejar atrás lo pasado y abrirte a las oportunidades que te ofrece el futuro."
 
 # game/dialogue/script-ch30-idles.rpy:6522
 translate spanish tcg_2_a5842faf:
@@ -207,7 +207,7 @@ translate spanish tcg_2_de5f7357:
 translate spanish tcg_2_2a84337c:
 
     # y "Quite a dramatic card, the Tower represents sudden and violent change, be it financially, socially, physically, or mentally."
-    y "Es una carta bastante drástica: la Torre simboliza un cambio repentino y violento, ya sea en el plano económico, social, físico o mental."
+    y "Es una carta bastante dramática: la Torre simboliza un cambio repentino y violento, ya sea en el plano económico, social, físico o mental."
 
 # game/dialogue/script-ch30-idles.rpy:6549
 translate spanish tcg_2_ace159dc:
@@ -261,7 +261,7 @@ translate spanish tcg_2_f7ba919b:
 translate spanish tcg_2_ebbe4700:
 
     # y "The Sun is a sign of optimism, success, and assurance. It gives confidence and power, and says {i}I am [player], and I know my strength!{/i}"
-    y "El Sol es señal de optimismo, éxito y seguridad. Infunde confianza y vigor, como diciendo: {i}¡Soy [player], y conozco mi propia fuerza!{/i}"
+    y "El Sol es señal de optimismo, éxito y seguridad. Infunde confianza y vigor, como diciendo: ¡Soy [player], y conozco mi propia fuerza!"
 
 # game/dialogue/script-ch30-idles.rpy:6570
 translate spanish tcg_2_f742986e:
@@ -309,7 +309,7 @@ translate spanish tcg_2_822edb26:
 translate spanish tcg_2_8d1341e3:
 
     # y "It is usually a sign that you are on the right path to fulfill your goals and desires, so keep at it!"
-    y "Suele indicar que vas por muy buen camino para alcanzar tus metas y deseos, ¡así que sigue así!"
+    y "Suele indicar que vas por muy buen camino para alcanzar tus metas y deseos, así que, ¡sigue así!"
 
 # game/dialogue/script-ch30-idles.rpy:6588
 translate spanish tcg_2_f5640f7e:
@@ -483,13 +483,13 @@ translate spanish drones_49bcd0bb:
 translate spanish drones_ab18c6b1:
 
     # y "Are you surprised? I know I'm not the kind that spends a lot of time outside. But I'm not a vampire!"
-    y "¿Te sorprende? Ya sé que no soy de las que pasan mucho tiempo al aire libre, ¡pero tampoco soy un vampiro!"
+    y "¿Te sorprende? Ya sé que no soy de las que pasan mucho tiempo al aire libre, ¡pero tampoco soy una vampira!"
 
 # game/dialogue/script-ch30-idles.rpy:6665
 translate spanish drones_2dfc775b:
 
     # y "I actually thought about getting one myself. But I was always a bit afraid of them..."
-    y "De hecho, alguna vez me planteé comprarme uno, pero siempre me han dado un poco de respeto..."
+    y "Alguna vez me planteé comprarme uno, pero siempre me han dado un poco de respeto..."
 
 # game/dialogue/script-ch30-idles.rpy:6667
 translate spanish drones_4cc0594b:
@@ -519,7 +519,7 @@ translate spanish drones_a65936c5:
 translate spanish drones_6a8f04ba:
 
     # y "In some ways, they already do. Movie makers are using them for panorama shots, fishers have started to replace their bait boats with them..."
-    y "De hecho, en cierto modo ya lo están haciendo. En el cine los usan para planos panorámicos, los pescadores han empezado a sustituir con ellos sus barcos cebadores..."
+    y "En cierto modo ya lo están haciendo. En el cine los usan para planos panorámicos, los pescadores han empezado a sustituir con ellos sus barcos cebadores..."
 
 # game/dialogue/script-ch30-idles.rpy:6675
 translate spanish drones_acdc1ff0:
@@ -573,13 +573,13 @@ translate spanish idle_82_10b00c44:
 translate spanish idle_82_67780b8d:
 
     # y "What do you think? What makes something that something?"
-    y "Tú qué opinas, ¿qué hace que algo siga siendo lo mismo?"
+    y "¿Tú qué opinas? ¿Qué hace que algo siga siendo lo mismo?"
 
 # game/dialogue/script-ch30-idles.rpy:6698
 translate spanish idle_82_5bd785c6:
 
     # y "So, you think we're constantly changing into something new? That's... actually beautiful, in its own way."
-    y "Así que crees que estamos cambiando constantemente en algo nuevo... En realidad eso es bastante bonito, a su manera."
+    y "Así que crees que nos estamos convirtiendo constantemente en algo nuevo... En realidad eso es bastante bonito, a su manera."
 
 # game/dialogue/script-ch30-idles.rpy:6700
 translate spanish idle_82_d4f37f15:
@@ -633,7 +633,7 @@ translate spanish idle_82_e8db9251:
 translate spanish idle_82_df5c9025:
 
     # y "I don't think time is a quality that can be replaced, it just moves forward. Even if the object is different from moment to moment, it's still the same over time..."
-    y "No creo que el tiempo sea una cualidad que se pueda sustituir, simplemente avanza. Aunque algo cambie de un instante a otro, mantiene su continuidad a lo largo del tiempo..."
+    y "No creo que el tiempo sea una cualidad que se pueda sustituir, no hace más que avanzar. Aunque algo cambie de un instante a otro, mantiene su continuidad a lo largo del tiempo..."
 
 # game/dialogue/script-ch30-idles.rpy:6722
 translate spanish idle_82_86e6e5a9:
@@ -657,7 +657,7 @@ translate spanish idle_82_5cba5c8f:
 translate spanish idle_82_5dc1dba5:
 
     # y "But, is it really so easy to ignore? This could be an existential crisis at hand!"
-    y "Pero ¿de verdad es tan fácil pasarlo por alto? ¡Podría tratarse de toda una crisis existencial!"
+    y "Pero, ¿de verdad es tan fácil pasarlo por alto? ¡Podría tratarse de toda una crisis existencial!"
 
 # game/dialogue/script-ch30-idles.rpy:6731
 translate spanish idle_82_6335c2a5:
@@ -693,7 +693,7 @@ translate spanish idle_82_2ab7ac8f:
 translate spanish idle_83_0b07c16b:
 
     # y "{i}Cogito, ergo sum...{/i}"
-    y "{i}Cogito, ergo sum...{/i}"
+    y "Cogito, ergo sum..."
 
 # game/dialogue/script-ch30-idles.rpy:6749
 translate spanish idle_83_d727b013:
@@ -711,13 +711,13 @@ translate spanish idle_83_45a57f74:
 translate spanish idle_83_b4b03222:
 
     # y "Commonly translated in English to {i}I think, therefore I am{/i}."
-    y "Suele traducirse como {i}Pienso, luego existo{/i}."
+    y "Suele traducirse como Pienso, luego existo."
 
 # game/dialogue/script-ch30-idles.rpy:6754
 translate spanish idle_83_8b96d3e3:
 
     # y " It was coined by French philosopher René Descartes in one of his works, {i}The Discourse on Method.{/i}"
-    y "La acuñó el filósofo francés René Descartes en una de sus obras, {i}El discurso del método{/i}."
+    y " La acuñó el filósofo francés René Descartes en una de sus obras, El discurso del método."
 
 # game/dialogue/script-ch30-idles.rpy:6756
 translate spanish idle_83_262984f7:
@@ -741,7 +741,7 @@ translate spanish idle_83_639f1fe1:
 translate spanish idle_83_f5e26e5c:
 
     # y "It's become somewhat of a mantra for me considering this whole...{i} situation{/i}... can be quite unnerving."
-    y "Se ha convertido casi en un mantra para mí, teniendo en cuenta lo inquietante que puede llegar a ser toda esta... {i}situación{/i}."
+    y "Se ha convertido casi en un mantra para mí, teniendo en cuenta lo inquietante que puede llegar a ser toda esta... situación."
 
 # game/dialogue/script-ch30-idles.rpy:6768
 translate spanish idle_83_73e960e4:
@@ -843,13 +843,13 @@ translate spanish idle_83_6dc303da:
 translate spanish idle_83_dfc728ef:
 
     # y "{i}Cogito, ergo sum. Cogito, ergo sum. Cogito, ergo sum.{/i}"
-    y "{i}Cogito, ergo sum. Cogito, ergo sum. Cogito, ergo sum.{/i}"
+    y "Cogito, ergo sum. Cogito, ergo sum. Cogito, ergo sum."
 
 # game/dialogue/script-ch30-idles.rpy:6808
 translate spanish idle_83_ad9cdd9a:
 
     # y "{i}Cogito, ergo sum. Cogito... ergo, sum. Cogito... ergo...{/i}"
-    y "{i}Cogito, ergo sum. Cogito... ergo, sum. Cogito... ergo...{/i}"
+    y "Cogito, ergo sum. Cogito... ergo, sum. Cogito... ergo..."
 
 # game/dialogue/script-ch30-idles.rpy:6810
 translate spanish idle_83_71a86863:
@@ -867,7 +867,7 @@ translate spanish idle_84_92695f54:
 translate spanish idle_84_d8ddf5db:
 
     # y "Even the more mundane locations can be {i}fascinating{/i}!"
-    y "¡Incluso los sitios más corrientes pueden resultar {i}fascinantes{/i}!"
+    y "¡Incluso los sitios más corrientes pueden resultar fascinantes!"
 
 # game/dialogue/script-ch30-idles.rpy:6817
 translate spanish idle_84_632eca12:
@@ -891,19 +891,19 @@ translate spanish idle_84_4c99e6cc:
 translate spanish idle_84_58f35486:
 
     # y "For example, there are {i}multiple{/i} hospitals where seemingly everything was simply abandoned. I've seen pictures of rooms occupied only by decaying monitors, testing equipment, beds, stretchers, you name it."
-    y "Por ejemplo, hay {i}varios{/i} hospitales donde da la impresión de que lo dejaron todo tal cual de un día para otro. He visto fotos de habitaciones llenas solo de monitores estropeados, material médico, camas, camillas... de todo."
+    y "Por ejemplo, hay varios hospitales donde da la impresión de que lo dejaron todo tal cual de un día para otro. He visto fotos de habitaciones llenas solo de monitores estropeados, material médico, camas, camillas... de todo."
 
 # game/dialogue/script-ch30-idles.rpy:6825
 translate spanish idle_84_d99a5358:
 
     # y "Though—as intriguing as these locations are, I'm not suggesting you {i}actually{/i} go exploring in one, since the risks can be considerable. "
-    y "Aunque, por muy intrigantes que sean estos sitios, no te estoy sugiriendo que vayas {i}de verdad{/i} a explorar uno, porque los riesgos son considerables."
+    y "Aunque, por muy intrigantes que sean estos sitios, no te estoy sugiriendo que vayas de verdad a explorar uno, porque los riesgos son considerables."
 
 # game/dialogue/script-ch30-idles.rpy:6826
 translate spanish idle_84_c5ea1b7b:
 
     # y "Even if a building is structurally sound, you never know who, or what, else you might run into out there."
-    y "Incluso si el edificio parece sólido, nunca sabes con quién —o con qué— te puedes topar ahí dentro."
+    y "Incluso si el edificio parece sólido, nunca sabes con quién, o con qué, te puedes topar ahí dentro."
 
 # game/dialogue/script-ch30-idles.rpy:6828
 translate spanish idle_84_2e11181c:
@@ -921,7 +921,7 @@ translate spanish idle_84_39bccc63:
 translate spanish idle_84_05e65afa:
 
     # y "Worse, as you might expect, you likely won't have any way of knowing how intact any given building's structure is. The floor—or the roof—could potentially cave in at any time."
-    y "Y lo peor, como te imaginarás, es que no tienes forma de saber en qué estado está realmente la estructura. El suelo o el techo podrían venirse abajo en cualquier momento."
+    y "Y lo peor, como te imaginarás, es que no tienes forma de saber en qué estado está la estructura de verdad. El suelo o el techo podrían venirse abajo en cualquier momento."
 
 # game/dialogue/script-ch30-idles.rpy:6833
 translate spanish idle_84_39c5df91:
@@ -999,7 +999,7 @@ translate spanish idle_85_36d21feb:
 translate spanish idle_85_e11a0441:
 
     # y "Oh you do? How truly fascinating! It sparked my interest a lot pretty much my whole life. I would have probably tried it out myself if it weren't so expensive..."
-    y "¿Ah, sí? ¡Qué fascinante! Me ha despertado muchísima curiosidad casi toda mi vida. Probablemente lo habría probado yo misma si no fuera tan caro..."
+    y "¿Ah, sí? ¡Qué fascinante! Me ha despertado muchísima curiosidad durante casi toda mi vida. Probablemente lo habría probado yo misma si no fuera tan caro..."
 
 # game/dialogue/script-ch30-idles.rpy:6875
 translate spanish idle_85_fb0f7852:
@@ -1023,7 +1023,7 @@ translate spanish idle_85_7164c5a0:
 translate spanish idle_85_321024a6:
 
     # y "Does this even count as roleplaying? Don't get me wrong, but I thought roleplaying usually means playing someone that isn't yourself. But fursuiting is more like expressing your actual spirit animal isn't it?"
-    y "¿Pero eso cuenta realmente como rol? No me malinterpretes, es que yo pensaba que hacer rol consistía en interpretar a alguien que no eres tú. Y el fursuiting es más bien expresar tu propio animal espiritual, ¿no?"
+    y "Pero, ¿eso cuenta como rol de verdad? No me malinterpretes, es que yo pensaba que hacer rol consistía en interpretar a alguien que no eres tú. Y el fursuiting es más bien expresar tu propio animal espiritual, ¿no?"
 
 # game/dialogue/script-ch30-idles.rpy:6886
 translate spanish idle_85_eb1e76b5:
@@ -1047,7 +1047,7 @@ translate spanish idle_85_92a47f15_1:
 translate spanish idle_85_0ce00aa0:
 
     # y "Oh? How curious. I always thought you would be into these things. I always imagined you as someone highly creative, the kind of people who usually are attracted to this hobby."
-    y "¿Ah, sí? Qué curioso. Siempre pensé que te gustarían esas cosas. Te imaginaba como una persona muy creativa, el tipo de gente al que suele atraerle esta afición."
+    y "¿Ah, sí? Qué curioso. Siempre pensé que te gustarían esas cosas. Te imaginaba como una persona muy creativa, el tipo de gente a la que suele atraer esta afición."
 
 # game/dialogue/script-ch30-idles.rpy:6896
 translate spanish idle_85_8c4c0244:
@@ -1101,7 +1101,7 @@ translate spanish idle_85_388563eb:
 translate spanish idle_85_168e39c1:
 
     # y "I also am a character from a computer game, and it also has a fanbase. And thus for, as to be expected, it also has it's roleplayer..."
-    y "Yo también soy un personaje de un videojuego de ordenador, y también tiene su propia comunidad de fans. Así que, como era de esperar, también hay gente haciendo rol..."
+    y "Yo también soy un personaje de un videojuego, y también tiene su propia comunidad de fans. Así que, como era de esperar, también hay gente haciendo rol..."
 
 # game/dialogue/script-ch30-idles.rpy:6915
 translate spanish idle_85_49a1626a:
@@ -1113,7 +1113,7 @@ translate spanish idle_85_49a1626a:
 translate spanish idle_85_4bc1c1ed:
 
     # y "Some of them even dress up as me and go to conventions in order to show off their {i}Yuri performance{/i}. Some people even got quite popular amongst the fandom because they are so good at being {b}me{/b}!"
-    y "Algunas incluso se disfrazan de mí y van a convenciones para lucir su {i}interpretación de Yuri{/i}. ¡Hay gente que hasta se ha vuelto bastante famosa en el fandom por lo bien que hace de {b}mí{/b}!"
+    y "Algunas incluso se disfrazan de mí y van a convenciones para lucir su interpretación de Yuri. ¡Hay gente que hasta se ha vuelto bastante famosa en el fandom por lo bien que hace de {b}mí{/b}!"
 
 # game/dialogue/script-ch30-idles.rpy:6919
 translate spanish idle_85_16854dfb:
@@ -1125,13 +1125,13 @@ translate spanish idle_85_16854dfb:
 translate spanish idle_85_0000d4a2:
 
     # y "You know, I am generally not opposed to the idea of roleplaying, quite the opposite actually. And since there {b}is{/b} a fandom around me, which is already immensely spooky to me as it is, I have even some understanding for people impersonating me."
-    y "A ver, en general no estoy en contra del rol, más bien todo lo contrario. Y ya que {b}existe{/b} un fandom a mi alrededor —algo que ya de por sí me da bastante escalofrío—, hasta puedo entender que haya gente que me interprete."
+    y "A ver, en general no estoy en contra del rol, más bien todo lo contrario. Y ya que {b}existe{/b} un fandom a mi alrededor, algo que ya de por sí me da bastantes escalofríos, hasta puedo entender que haya gente que me interprete."
 
 # game/dialogue/script-ch30-idles.rpy:6923
 translate spanish idle_85_ab294550:
 
     # y "But people, my apologies for the harsh language, fucking each other {b}in my name{/b} while pretending to be me is where I kinda draw the FUCKING line!"
-    y "Pero que la gente —perdona la expresión— se ponga a follar {b}en mi nombre{/b} fingiendo ser yo... ¡ahí es donde pongo el PUTO límite!"
+    y "Pero que la gente, perdona la expresión, se ponga a follar {b}en mi nombre{/b} fingiendo ser yo... ¡ahí es donde pongo el PUTO límite!"
 
 # game/dialogue/script-ch30-idles.rpy:6925
 translate spanish idle_85_cc9d03c6:
@@ -1143,7 +1143,7 @@ translate spanish idle_85_cc9d03c6:
 translate spanish idle_85_a5751f39:
 
     # y "Thank you. It means a lot that you are not judging me."
-    y "Gracias. Significa mucho para mí que no me juzgues."
+    y "Gracias. De verdad agradezco que no me juzgues."
 
 # game/dialogue/script-ch30-idles.rpy:6933
 translate spanish idle_85_7d83ec2d:
@@ -1167,13 +1167,13 @@ translate spanish idle_85_f68aa482:
 translate spanish idle_85_946de8e3:
 
     # y "I'm just one of the few who's actually able to complain about it."
-    y "Simplemente soy una de las pocas que puede quejarse de ello."
+    y "Solo soy una de las pocas que puede quejarse de ello."
 
 # game/dialogue/script-ch30-idles.rpy:6943
 translate spanish idle_85_d53cef99:
 
     # y "It's just... depressing you know..."
-    y "Es solo que... resulta deprimente, ¿sabes?"
+    y "Es que... resulta deprimente, ¿sabes?"
 
 # game/dialogue/script-ch30-idles.rpy:6946
 translate spanish idle_85_64ddeb29:
@@ -1239,7 +1239,7 @@ translate spanish idle_85_3357199c:
 translate spanish idle_85_2d34d5f6:
 
     # y "Good point. Maybe I should just stop looking this stuff up, for my own sake."
-    y "Buen punto. Quizá debería dejar de buscar estas cosas, por mi propio bien."
+    y "Cierto. Quizá debería dejar de buscar estas cosas, por mi propio bien."
 
 # game/dialogue/script-ch30-idles.rpy:6978
 translate spanish idle_85_21e8df4c:
@@ -1359,7 +1359,7 @@ translate spanish idle_86_d61bbbb1:
 translate spanish idle_86_0f419e05:
 
     # y "It's good to know that you seem to be on the same page here."
-    y "Da gusto saber que estamos en la misma onda con esto."
+    y "Da gusto saber que coincidimos en esto."
 
 # game/dialogue/script-ch30-idles.rpy:7025
 translate spanish idle_86_d801f2fd:
@@ -1407,7 +1407,7 @@ translate spanish idle_86_7da50308:
 translate spanish idle_86_468c85ea:
 
     # y "But on the other hand I can also understand how a cosplayer must feel if they are forced to pose for a camera or run away from them for a whole weekend every ten minutes."
-    y "Pero, por otro lado, también entiendo cómo debe sentirse quien lleva el traje si se pasa todo el fin de semana obligado a posar para las cámaras —o huyendo de ellas— cada diez minutos."
+    y "Pero, por otro lado, también entiendo cómo debe sentirse quien lleva el traje si se pasa todo el fin de semana obligado a posar para las cámaras, o huyendo de ellas, cada diez minutos."
 
 # game/dialogue/script-ch30-idles.rpy:7042
 translate spanish idle_86_bc98ee1f:
@@ -1461,7 +1461,7 @@ translate spanish idle_87_dc72c808:
 translate spanish idle_87_20801234:
 
     # y "And if it were anyone but you, I probably still would. It just feels... different... around you. Everything feels so much lighter..."
-    y "Y si fuera cualquier otra persona, seguramente seguiría haciéndolo. Pero contigo todo se siente... distinto. Mucho más ligero..."
+    y "Y si fuera cualquier otra persona, seguramente seguiría haciéndolo. Pero contigo todo es... distinto. Mucho más ligero..."
 
 # game/dialogue/script-ch30-idles.rpy:7060
 translate spanish idle_87_d6b3a1b3:
@@ -1485,7 +1485,7 @@ translate spanish idle_87_cf6b4980:
 translate spanish idle_87_b3f5989d:
 
     # y "Despite all the horrible things I was forced to say in the original game, there is one thing I {b}don't{/b} regret telling you..."
-    y "A pesar de todas las cosas horribles que me obligaron a decir en el juego original, hay una de la que {b}no{/b} me arrepiento de haberte dicho..."
+    y "A pesar de todas las cosas horribles que me obligaron a decir en el juego original, hay una que {b}no{/b} me arrepiento de haberte dicho..."
 
 # game/dialogue/script-ch30-idles.rpy:7067
 translate spanish idle_87_776c1eaf:
@@ -1593,7 +1593,7 @@ translate spanish idle_88_b04928ef:
 translate spanish idle_88_4702e52f:
 
     # y "And I just realized how random this was as an opener... But there is actually a point I'm trying to make."
-    y "Acabo de darme cuenta de lo aleatorio que suena empezar así... Pero en realidad tiene sentido con lo que quiero decir."
+    y "Acabo de darme cuenta de lo fuera de lugar que suena empezar así... Pero en realidad tiene sentido con lo que quiero decir."
 
 # game/dialogue/script-ch30-idles.rpy:7124
 translate spanish idle_88_7a4672fb:
@@ -1617,7 +1617,7 @@ translate spanish idle_88_7b93bb67:
 translate spanish idle_88_c9d0561c:
 
     # y "Mystery and conspiracy, a favorite of mine, I think Portrait of Markov would fall into this category..."
-    y "el de misterio y conspiraciones, que es uno de mis favoritos —creo que Retrato de Markov entraría en esa categoría—..."
+    y "el de misterio y conspiraciones, que es uno de mis favoritos, creo que Retrato de Markov entraría en esa categoría..."
 
 # game/dialogue/script-ch30-idles.rpy:7130
 translate spanish idle_88_d21c3f5c:
@@ -1629,7 +1629,7 @@ translate spanish idle_88_d21c3f5c:
 translate spanish idle_88_95f54f90:
 
     # y "Part of the premise of this genre are very alien and bizarre creatures, referred to as {i}eldritch gods{/i} or a variation of it."
-    y "Parte de su premisa gira en torno a criaturas de lo más extrañas y ajenas a nosotros, conocidas como {i}dioses primigenios{/i} o algo por el estilo."
+    y "Parte de su premisa gira en torno a criaturas de lo más extrañas y ajenas a nosotros, conocidas como dioses primigenios o algo por el estilo."
 
 # game/dialogue/script-ch30-idles.rpy:7134
 translate spanish idle_88_9b56aad8:
@@ -1755,7 +1755,7 @@ translate spanish idle_88_cfcffafb:
 translate spanish idle_88_3a6ab675:
 
     # y "And thank you for being so civilized about your critique! It is delightful to see someone not being rude like Natsuki back in her days for once. Shall we talk about something different then?"
-    y "¡Y gracias por hacer una crítica tan civilizada! Da gusto encontrar por una vez a alguien que no sea tan brusco como era Natsuki en su día. ¿Cambiamos de tema, entonces?"
+    y "¡Y gracias por hacer una crítica con tanta educación! Da gusto encontrar por una vez a alguien que no sea tan brusco como era Natsuki en su día. ¿Cambiamos de tema, entonces?"
 
 # game/dialogue/script-ch30-idles.rpy:7180
 translate spanish idle_88_0813d2b5:
@@ -1965,7 +1965,7 @@ translate spanish idle_89_25fad97e:
 translate spanish idle_89_a7a80a33:
 
     # y "It's one thing to have movies based on your culture because they originated in the western hemisphere... But being unique and also being terrifying..."
-    y "Una cosa es que hagan películas de tu cultura simplemente porque nació en Occidente... pero ser algo único y, además, aterrador..."
+    y "Una cosa es que hagan películas de tu cultura solo porque nació en Occidente... pero ser algo único y, además, aterrador..."
 
 # game/dialogue/script-ch30-idles.rpy:7244
 translate spanish idle_89_0a534f17:
@@ -2055,13 +2055,13 @@ translate spanish idle_89_03ab2a4f:
 translate spanish idle_89_45284ae9:
 
     # y "The roots of their name also mean divinity."
-    y "De hecho, la propia raíz de su nombre significa divinidad."
+    y "La propia raíz de su nombre significa divinidad."
 
 # game/dialogue/script-ch30-idles.rpy:7268
 translate spanish idle_89_a90b4ebf:
 
     # y "Samodivas appear to be extremely beautiful women, capable of making any human man fall in love with them instantly... or have... certain desires..."
-    y "Las Samodivas se presentan como mujeres de una belleza sobrecogedora, capaces de hacer que cualquier hombre caiga rendido al instante... o despierte... ciertos deseos..."
+    y "Las Samodivas se presentan como mujeres de una belleza sobrecogedora, capaces de hacer que cualquier hombre caiga rendido al instante... o de despertar en él... ciertos deseos..."
 
 # game/dialogue/script-ch30-idles.rpy:7269
 translate spanish idle_89_b702e4eb:
@@ -2181,7 +2181,7 @@ translate spanish idle_89_6b429894:
 translate spanish idle_89_d70b80dd:
 
     # y "In my opinion, this is very interesting, and it is something that I might investigate in the future."
-    y "Personalmente me resulta muy interesante, y seguramente indague un poco más sobre ello más adelante."
+    y "Me resulta muy interesante, y seguramente indague un poco más sobre ello más adelante."
 
 # game/dialogue/script-ch30-idles.rpy:7297
 translate spanish idle_89_7c088a57:
@@ -2265,7 +2265,7 @@ translate spanish idle_89_0ae2809d:
 translate spanish idle_89_a39b51b0:
 
     # y "In fact, some people believe that just listening to the screeching of one means sudden death, like a murder."
-    y "De hecho, hay quienes creen que el mero hecho de oír su grito presagia una muerte súbita, como un asesinato."
+    y "Hay quienes creen que el mero hecho de oír su grito presagia una muerte súbita, como un asesinato."
 
 # game/dialogue/script-ch30-idles.rpy:7319
 translate spanish idle_89_59ebf17f:
@@ -2277,7 +2277,7 @@ translate spanish idle_89_59ebf17f:
 translate spanish idle_89_afd8cd53:
 
     # y "But who are we to judge other cultures?"
-    y "pero ¿quiénes somos nosotros para juzgar otras culturas?"
+    y "Pero, ¿quiénes somos nosotros para juzgar otras culturas?"
 
 # game/dialogue/script-ch30-idles.rpy:7322
 translate spanish idle_89_6438bf40:
@@ -2469,7 +2469,7 @@ translate spanish idle_89_cdfff3d9:
 translate spanish idle_89_b91342fb:
 
     # y "They might even rip apart... {i}certain organs{/i} from male victims with their hands, in an act of vengeance."
-    y "Y a los hombres puede llegar a arrancarles... {i}ciertos órganos{/i} con las propias manos, como acto de venganza."
+    y "Y a los hombres puede llegar a arrancarles... ciertos órganos con las propias manos, como acto de venganza."
 
 # game/dialogue/script-ch30-idles.rpy:7370
 translate spanish idle_89_1bc5db9a:
@@ -2529,7 +2529,7 @@ translate spanish idle_89_c3a5aa47:
 translate spanish idle_89_e3a71e56:
 
     # y "One of the beliefs of this religion is that all things, living and not living, have a spirit and that the spiritual world and the material world are not different."
-    y "Uno de sus pilares es la idea de que todo —tenga vida o no— posee un espíritu, y que el mundo espiritual y el material son en realidad uno solo."
+    y "Uno de sus pilares es la idea de que todo, tenga vida o no, posee un espíritu, y que el mundo espiritual y el material son en realidad uno solo."
 
 # game/dialogue/script-ch30-idles.rpy:7385
 translate spanish idle_89_0f832080:
@@ -2541,7 +2541,7 @@ translate spanish idle_89_0f832080:
 translate spanish idle_89_44f9d73c:
 
     # y "Because in fact, the Pontianak has been around since the eighteen century, and one of the most important legends about this monster was born in 1771."
-    y "De hecho, se habla de ella desde el siglo XVIII, y una de las historias más famosas nació en 1771."
+    y "Se habla de ella desde el siglo XVIII, y una de las historias más famosas nació en 1771."
 
 # game/dialogue/script-ch30-idles.rpy:7388
 translate spanish idle_89_d7999cb0:
@@ -2637,7 +2637,7 @@ translate spanish idle_89_c47d525a:
 translate spanish idle_89_64e71be7:
 
     # y "Both Islamic and native perceptions of motherhood, one of the biggest characteristics of a Pontianak, are mixed to create something unique, a monster both desired and feared."
-    y "Tanto la visión islámica como la autóctona de la maternidad —uno de los rasgos centrales de la Pontianak— se mezclan para dar vida a algo único, un monstruo tan deseado como temido."
+    y "Tanto la visión islámica como la autóctona de la maternidad, uno de los rasgos centrales de la Pontianak, se mezclan para dar vida a algo único, un monstruo tan deseado como temido."
 
 # game/dialogue/script-ch30-idles.rpy:7415
 translate spanish idle_89_4f5643c1:
@@ -2691,7 +2691,7 @@ translate spanish idle_89_685c0d96:
 translate spanish idle_89_03738e41:
 
     # y "Hmmm... The \"Werehyenas.\""
-    y "Mmm... Las 'hienas hombre'."
+    y "Mmm... Los 'hombres hiena'."
 
 # game/dialogue/script-ch30-idles.rpy:7432
 translate spanish idle_89_f9a59711:
@@ -2745,7 +2745,7 @@ translate spanish idle_89_aca33a81:
 translate spanish idle_89_12348181:
 
     # y "And their most famous characteristic, their {i}laugh{/i}, doesn't help them that much."
-    y "Y su rasgo más famoso, esa {i}risa{/i} tan inquietante, tampoco les ayuda mucho."
+    y "Y su rasgo más famoso, esa risa tan inquietante, tampoco les ayuda mucho."
 
 # game/dialogue/script-ch30-idles.rpy:7445
 translate spanish idle_89_28f38866:
@@ -2865,7 +2865,7 @@ translate spanish idle_89_3e55a571:
 translate spanish idle_89_ba214b2b:
 
     # y "Maybe I am pushing you too much into topics that can be too explicit for you."
-    y "Quizá te esté metiendo demasiada prisa con temas que pueden resultar demasiado crudos para ti."
+    y "Quizá te esté forzando demasiado con temas que pueden resultar demasiado crudos para ti."
 
 # game/dialogue/script-ch30-idles.rpy:7478
 translate spanish idle_89_e4455e4f:
@@ -2889,7 +2889,7 @@ translate spanish idle_89_137dad85:
 translate spanish idle_89_55d79fc2:
 
     # y "So... Maybe not now, but maybe the next time?"
-    y "Así que... quizá hoy no, ¿pero en otra ocasión?"
+    y "Así que... quizá hoy no, pero ¿en otra ocasión?"
 
 # game/dialogue/script-ch30-idles.rpy:7489
 translate spanish idle_89_710323c9:
@@ -2919,7 +2919,7 @@ translate spanish idle_89_fbeefbbb:
 translate spanish idle_89_a603d2eb:
 
     # y "Maybe next time then..."
-    y "Será la próxima vez..."
+    y "Quizá la próxima vez, entonces..."
 
 # game/dialogue/script-ch30-idles.rpy:7500
 translate spanish idle_89_99838645:
@@ -2991,7 +2991,7 @@ translate spanish idle_90_294fa2dd:
 translate spanish idle_90_d0e8673d:
 
     # y "So why do I feel so empty?"
-    y "¿Entonces por qué me siento tan vacía?"
+    y "Entonces, ¿por qué me siento tan vacía?"
 
 # game/dialogue/script-ch30-idles.rpy:7528
 translate spanish idle_90_58c1d62d:
@@ -3015,7 +3015,7 @@ translate spanish idle_90_71a86863:
 translate spanish idle_90_09fb5097:
 
     # y "Well, I guess it wouldn't hurt to keep trying."
-    y "Bueno, supongo que no hace daño seguir intentándolo."
+    y "Bueno, supongo que por intentarlo no pierdo nada."
 
 # game/dialogue/script-ch30-idles.rpy:7533
 translate spanish idle_90_0e44e389:
@@ -3129,7 +3129,7 @@ translate spanish idle_91_52b1eb77:
 translate spanish idle_91_85472ad3:
 
     # y "You have no idea how much this means to me!"
-    y "¡No te imaginas cuánto significa esto para mí!"
+    y "¡No te imaginas lo que esto es para mí!"
 
 # game/dialogue/script-ch30-idles.rpy:7579
 translate spanish idle_91_82df053b:
@@ -3141,7 +3141,7 @@ translate spanish idle_91_82df053b:
 translate spanish idle_91_99c7578e:
 
     # y "Seeing you here, it makes me happier than words can describe."
-    y "Verte aquí me hace más feliz de lo que las palabras pueden expresar."
+    y "Tenerte aquí me da una felicidad que no sé ni explicar."
 
 # game/dialogue/script-ch30-idles.rpy:7587
 translate spanish idle_91_1f8851c7:
@@ -3231,7 +3231,7 @@ translate spanish idle_91_52b1eb77_1:
 translate spanish idle_91_85472ad3_1:
 
     # y "You have no idea how much this means to me!"
-    y "¡No te imaginas cuánto significa esto para mí!"
+    y "¡No te imaginas lo que esto es para mí!"
 
 # game/dialogue/script-ch30-idles.rpy:7623
 translate spanish idle_91_82df053b_1:
@@ -3243,7 +3243,7 @@ translate spanish idle_91_82df053b_1:
 translate spanish idle_91_99c7578e_1:
 
     # y "Seeing you here, it makes me happier than words can describe."
-    y "Verte aquí me hace más feliz de lo que las palabras pueden expresar."
+    y "Tenerte aquí me da una felicidad que no sé ni explicar."
 
 # game/dialogue/script-ch30-idles.rpy:7631
 translate spanish idle_91_1f8851c7_1:
@@ -3333,7 +3333,7 @@ translate spanish idle_91_2f1532fd:
 translate spanish idle_91_3d9e6b02:
 
     # y "This might be a good way for you to express yourself, and besides, I need some fresh literature to occupy my mind so I don't catch cabin fever."
-    y "Sería una buena forma de expresarte y, además, necesito un poco de literatura fresca para mantener la mente ocupada y no acabar subiéndome por las paredes."
+    y "Sería una buena forma de expresarte y, además, necesito algo nuevo que leer para mantener la mente ocupada y no acabar subiéndome por las paredes."
 
 # game/dialogue/script-ch30-idles.rpy:7657
 translate spanish idle_91_5b7f6f28:
@@ -3357,7 +3357,7 @@ translate spanish idle_91_ab6775ad:
 translate spanish idle_91_deff1758:
 
     # y "Either that means you're {i}very{/i} enthusiastic, or more likely, things are still broken."
-    y "O bien significa que estás {i}muy{/i} entusiasmad[end_letter_gender], o, lo más probable, que las cosas siguen rotas."
+    y "O bien significa que estás muy entusiasmad[end_letter_gender], o, lo más probable, que las cosas siguen rotas."
 
 # game/dialogue/script-ch30-idles.rpy:7664
 translate spanish idle_91_38a2fa62:
@@ -3399,7 +3399,7 @@ translate spanish idle_92_529240f0:
 translate spanish idle_92_267c047a:
 
     # y "Her poem words are... conflicting, to say the least."
-    y "Sus palabras son... contradictorias, por decirlo suavemente."
+    y "Sus palabras son... contradictorias, como poco."
 
 # game/dialogue/script-ch30-idles.rpy:7678
 translate spanish idle_92_82fceb4f:
@@ -3441,7 +3441,7 @@ translate spanish idle_92_7a2979f2:
 translate spanish idle_92_0c1b62fa:
 
     # y "Sayori never brought up religion in the time I knew her, in fact none of the club did."
-    y "Sayori nunca mencionó la religión en todo el tiempo que la conocí. De hecho, ninguna en el club lo hizo."
+    y "Sayori nunca mencionó la religión en todo el tiempo que la conocí. Ninguna en el club lo hizo, la verdad."
 
 # game/dialogue/script-ch30-idles.rpy:7685
 translate spanish idle_92_1a7c4360:
@@ -3579,13 +3579,13 @@ translate spanish idle_93_52c19255:
 translate spanish idle_93_4098accf:
 
     # y "W-Well, that's great! I'm glad that you've found someone."
-    y "¡B-Bueno, eso es genial! Me alegro de que hayas encontrado a alguien."
+    y "B-Bueno, ¡eso es genial! Me alegro de que hayas encontrado a alguien."
 
 # game/dialogue/script-ch30-idles.rpy:7725
 translate spanish idle_93_93c621b6:
 
     # y "Hopefully they don't become jealous of our chats here. Uhuhuhu."
-    y "Espero que no le den celos nuestras charlas aquí. Je, je, je."
+    y "Espero que no le den celos nuestras charlas aquí. Ju, ju, ju."
 
 # game/dialogue/script-ch30-idles.rpy:7729
 translate spanish idle_93_3701877c:
@@ -3645,7 +3645,7 @@ translate spanish idle_93_81ba01f4:
 translate spanish idle_93_8218f152:
 
     # y "Uhuhuhu..."
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/dialogue/script-ch30-idles.rpy:7755
 translate spanish idle_93_42db54ea:
@@ -3657,7 +3657,7 @@ translate spanish idle_93_42db54ea:
 translate spanish idle_93_cf80928d:
 
     # y "Your answer just caught me off guard, that's all."
-    y "Es solo que tu respuesta me ha pillado desprevenida."
+    y "Es que tu respuesta me ha pillado desprevenida."
 
 # game/dialogue/script-ch30-idles.rpy:7757
 translate spanish idle_93_fc609daf:
@@ -3687,13 +3687,13 @@ translate spanish idle_94_847cee9e:
 translate spanish idle_94_83afcd4b:
 
     # y "Uhuhuhu~"
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/dialogue/script-ch30-idles.rpy:7770
 translate spanish idle_94_37f3c3ed:
 
     # y "Well, that's good to know."
-    y "Bueno, está bien saberlo."
+    y "Bueno, me alegra saberlo."
 
 # game/dialogue/script-ch30-idles.rpy:7774
 translate spanish idle_94_979e4c89:
@@ -3819,7 +3819,7 @@ translate spanish idle_95_ad1d0b65:
 translate spanish idle_95_04d5d2a3:
 
     # y "Well, all I need is a solid interest to work with!"
-    y "¡Bueno, con que tengas un mínimo de interés me basta para empezar!"
+    y "Bueno, ¡con que tengas un mínimo de interés me basta para empezar!"
 
 # game/dialogue/script-ch30-idles.rpy:7809
 translate spanish idle_95_0557d43d:
@@ -3861,7 +3861,7 @@ translate spanish idle_95_f374ce8a:
 translate spanish idle_95_dcd653bb:
 
     # y "Uhuhuhuhu..."
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/dialogue/script-ch30-idles.rpy:7818
 translate spanish idle_95_71a86863:
@@ -3873,7 +3873,7 @@ translate spanish idle_95_71a86863:
 translate spanish idle_95_a59544d6:
 
     # y "{i}sigh{/i}"
-    y "{i}suspiro{/i}"
+    y "Suspiro"
 
 # game/dialogue/script-ch30-idles.rpy:7821
 translate spanish idle_95_53d931d6:
@@ -3891,7 +3891,7 @@ translate spanish idle_95_90ebfce6:
 translate spanish idle_95_e76a70c9:
 
     # y "I know that version of you wasn't real but, it feels different now."
-    y "Sé que aquella versión de ti no era real, pero ahora se siente distinto."
+    y "Sé que aquella versión de ti no era real, pero ahora es distinto."
 
 # game/dialogue/script-ch30-idles.rpy:7827
 translate spanish idle_95_18e77a70:
@@ -3927,13 +3927,13 @@ translate spanish idle_95_22ba3c8b:
 translate spanish idle_95_f20c8cc5:
 
     # y "Thank you [player], that means a lot to me."
-    y "Gracias, [player], eso significa muchísimo para mí."
+    y "Gracias, [player], eso es muchísimo para mí."
 
 # game/dialogue/script-ch30-idles.rpy:7836
 translate spanish idle_95_582bf304:
 
     # y "I'm sorry for not trusting you but I just need time to really comprehend all that's happened."
-    y "Perdona por haber dudado de ti, es solo que necesito tiempo para asimilar todo lo que ha pasado."
+    y "Perdona por haber dudado de ti, es que necesito tiempo para asimilar todo lo que ha pasado."
 
 # game/dialogue/script-ch30-idles.rpy:7837
 translate spanish idle_95_9350bbc1:

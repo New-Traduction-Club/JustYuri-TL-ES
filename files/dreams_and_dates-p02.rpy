@@ -15,7 +15,7 @@ translate spanish tea_facts_e8b70b47:
 translate spanish tea_facts_2ad88405:
 
     # y "The difference in these teas arises during the production process. Some teas are oxidized while others are simply sun-dried. These minor differences result in big flavor and color differences."
-    y "Lo que los diferencia es cómo se procesan. Unos se oxidan y otros simplemente se secan al sol, pero esos pequeños detalles cambian muchísimo tanto el sabor como el color."
+    y "Lo que los diferencia es cómo se procesan. Unos se oxidan y otros se secan al sol sin más, pero esos pequeños detalles cambian muchísimo tanto el sabor como el color."
 
 # game/dreams_and_dates.rpy:1915
 translate spanish tea_facts_c14c3eb9:
@@ -45,7 +45,7 @@ translate spanish tea_facts_a75945f9:
 translate spanish tea_facts_8ef94e12:
 
     # y "Generally, 4 grams of tea per 200 ml of water. Unlike green teas, which turn bitter when brewed at higher temperatures, Black Tea should be steeped in water brought up to 90–95°C or 194-203°F"
-    y "La medida habitual son 4 gramos de té por cada 200 ml de agua. Al contrario que el té verde, que se vuelve amargo si el agua quema demasiado, el té negro debe infusionarse a unos 90–95 °C, o entre 194 y 203 °F."
+    y "La medida habitual son 4 gramos de té por cada 200 ml de agua. Al contrario que el té verde, que se vuelve amargo si el agua quema demasiado, el té negro debe infusionarse a unos 90-95 °C, o entre 194 y 203 °F."
 
 # game/dreams_and_dates.rpy:1925
 translate spanish tea_facts_614b5fb7:
@@ -57,7 +57,7 @@ translate spanish tea_facts_614b5fb7:
 translate spanish tea_facts_417ed258:
 
     # y "And around 78%% of the tea consumed worldwide is Black Tea; and over 90%% of all tea sold in the West is Black Tea."
-    y "De hecho, alrededor del 78%% del té que se consume en el mundo es té negro, y en Occidente supera el 90%% de todo lo que se vende."
+    y "Alrededor del 78%% del té que se consume en el mundo es té negro, y en Occidente supera el 90%% de todo lo que se vende."
 
 # game/dreams_and_dates.rpy:1929
 translate spanish tea_facts_9041df8b:
@@ -69,7 +69,7 @@ translate spanish tea_facts_9041df8b:
 translate spanish tea_facts_a99d2b85:
 
     # y "And let's say that you like Green Tea and you might know that this tea comes from the same plant which produces Black and Oolong Tea which is the \"Camellia Sinensis\"."
-    y "Y pongamos que prefieres el té verde... Quizá ya sepas que sale exactamente de la misma planta que el té negro y el oolong, la 'Camellia Sinensis'."
+    y "Y pongamos que prefieres el té verde... Quizá ya sepas que sale exactamente de la misma planta que el té negro y el oolong, la 'Camellia sinensis'."
 
 # game/dreams_and_dates.rpy:1936
 translate spanish tea_facts_bfc8c9db:
@@ -123,7 +123,7 @@ translate spanish tea_facts_926b71d5:
 translate spanish tea_facts_2b3d3459:
 
     # y "Plus, unsweetened Green Tea is a zero-calorie beverage!"
-    y "¡Y encima, si lo tomas sin azúcar, no tiene ni una sola caloría!"
+    y "Y encima, ¡si lo tomas sin azúcar, no tiene ni una sola caloría!"
 
 # game/dreams_and_dates.rpy:1956
 translate spanish tea_facts_f069051a:
@@ -135,7 +135,7 @@ translate spanish tea_facts_f069051a:
 translate spanish tea_facts_a4a50058:
 
     # y "Aside from being a traditional Chinese Tea it's also made from the leaves of this plant called \"Camellia Sinensis\" which it's the same plant used to make Green and Black Tea."
-    y "Además de ser un té tradicional chino, también procede de las hojas de la 'Camellia Sinensis', la misma planta con la que se hacen el té verde y el té negro."
+    y "Además de ser un té tradicional chino, también procede de las hojas de la 'Camellia sinensis', la misma planta con la que se hacen el té verde y el té negro."
 
 # game/dreams_and_dates.rpy:1960
 translate spanish tea_facts_10a3c461:
@@ -147,7 +147,7 @@ translate spanish tea_facts_10a3c461:
 translate spanish tea_facts_eed82519:
 
     # y "However, the color of the leaves can vary between different brands, ranging from green to dark brown."
-    y "Por eso el color de las hojas puede cambiar bastante según la marca, desde un verde claro hasta un marrón oscuro."
+    y "Eso sí, el color de las hojas puede cambiar bastante según la marca, desde un verde claro hasta un marrón oscuro."
 
 # game/dreams_and_dates.rpy:1964
 translate spanish tea_facts_01aca824:
@@ -159,7 +159,7 @@ translate spanish tea_facts_01aca824:
 translate spanish tea_facts_48f4e787:
 
     # y "Like Green Tea, Oolong Tea contains plant polyphenols that can aid in weight loss. For several years, and even to date, the Green Tea diet has captured the attention of thousands trying to naturally lose weight."
-    y "Igual que el té verde, el oolong contiene polifenoles vegetales que ayudan a controlar el peso. De hecho, la dieta del té verde lleva años llamando la atención de miles de personas que buscan adelgazar de forma natural."
+    y "Igual que el té verde, el oolong contiene polifenoles vegetales que ayudan a controlar el peso. La dieta del té verde lleva años llamando la atención de miles de personas que buscan adelgazar de forma natural."
 
 # game/dreams_and_dates.rpy:1968
 translate spanish tea_facts_3d7b469f:
@@ -171,7 +171,7 @@ translate spanish tea_facts_3d7b469f:
 translate spanish tea_facts_c1b9dcb0:
 
     # y "Oolong tea is also known as \"Wu long tea\". The reason for the different spelling is due to the fact that there are two methods of Romanizing the Mandarin characters."
-    y "También se le conoce como té 'Wu long'. La diferencia en el nombre viene simplemente de que existen dos sistemas distintos para transcribir los caracteres del mandarín."
+    y "También se le conoce como té 'Wu long'. La diferencia en el nombre viene de que existen dos sistemas distintos para transcribir los caracteres del mandarín."
 
 # game/dreams_and_dates.rpy:1971
 translate spanish tea_facts_7337459a:
@@ -195,7 +195,7 @@ translate spanish tea_facts_aa3704b3:
 translate spanish tea_facts_203dacbd:
 
     # y "Chai is actually just a word for tea, though others may recognize its linguistic cousin, cha, which is a common word for tea throughout Asia."
-    y "En realidad, 'chai' significa simplemente té, aunque seguro que te suena más su primo lingüístico, 'cha', que se usa en buena parte de Asia."
+    y "En realidad, 'chai' significa té, aunque seguro que te suena más su primo lingüístico, 'cha', que se usa en buena parte de Asia."
 
 # game/dreams_and_dates.rpy:1982
 translate spanish tea_facts_58f68778:
@@ -231,7 +231,7 @@ translate spanish tea_facts_87000aa2:
 translate spanish tea_facts_2e047139:
 
     # y "Many families in India have their own Masala Chai recipes, but each one of them is just as delicious as the next."
-    y "Muchísimas familias indias tienen su propia receta de Masala Chai, y a cada cual más deliciosa."
+    y "Muchísimas familias indias tienen su propia receta de Masala Chai, y a cuál más deliciosa."
 
 # game/dreams_and_dates.rpy:1993
 translate spanish tea_facts_cf3dc61d:
@@ -255,19 +255,19 @@ translate spanish tea_facts_2599957c:
 translate spanish tea_facts_7df6e6d9:
 
     # y "But just because it's subtle doesn't mean it lacks for health benefits. In fact, white tea may have higher antioxidant content than any other tea."
-    y "Pero que sea sutil no quiere decir que se quede corto en propiedades. De hecho, puede que tenga más antioxidantes que cualquier otro té."
+    y "Pero que sea sutil no quiere decir que se quede corto en propiedades. Puede que tenga más antioxidantes que cualquier otro té."
 
 # game/dreams_and_dates.rpy:2004
 translate spanish tea_facts_e2322624:
 
     # y "White tea gets its name from the fine white hairs on young, unopened tea buds. It is indeed a \"true tea\" – meaning it's derived from the Camellia Sinensis plant, unlike herbal teas or tisanes."
-    y "Su nombre viene de la pelusilla blanca tan fina que cubre los brotes jóvenes antes de abrirse. Y sí, es un 'té auténtico' porque sale de la planta Camellia Sinensis, a diferencia de las infusiones de hierbas o las tisanas."
+    y "Su nombre viene de la pelusilla blanca tan fina que cubre los brotes jóvenes antes de abrirse. Y sí, es un 'té auténtico' porque sale de la planta Camellia sinensis, a diferencia de las infusiones de hierbas o las tisanas."
 
 # game/dreams_and_dates.rpy:2006
 translate spanish tea_facts_55283967:
 
     # y "Compared to other types of tea, white tea leaves are younger and minimally processed."
-    y "Comparado con otras variedades, sus hojas son mucho más jóvenes y apenas pasan por ningún procesado."
+    y "Comparado con otras variedades, sus hojas son mucho más jóvenes y apenas se procesan."
 
 # game/dreams_and_dates.rpy:2008
 translate spanish tea_facts_764f02b9:
@@ -297,7 +297,7 @@ translate spanish tea_facts_00482deb:
 translate spanish tea_facts_f7532c82:
 
     # y "Popular types of White Tea today include Fujian Silver Needle, said to come from the original White Tea Cultivars, and Bai Mu Dan or White Peony, white tea that includes more young leaves in addition to unopened tea buds."
-    y "Hoy en día son muy conocidos el Aguja de Plata de Fujian, que se dice viene de los cultivos originales, y el Bai Mu Dan o Peonía Blanca, que mezcla los brotes cerrados con más hojas jóvenes."
+    y "Hoy en día son muy conocidos el Aguja de Plata de Fujian, que se dice que viene de los cultivos originales, y el Bai Mu Dan o Peonía Blanca, que mezcla los brotes cerrados con más hojas jóvenes."
 
 # game/dreams_and_dates.rpy:2017
 translate spanish tea_facts_c8dd2abc:
@@ -327,7 +327,7 @@ translate spanish tea_facts_756108f6:
 translate spanish tea_facts_7bdead4a:
 
     # y "And let's just say that you like Yellow Tea and you might not have noticed that aside from coming from the \"Camellia Sinensis\" plant, it gets its name from its liquor-like color."
-    y "Y pongamos que te llama la atención el té amarillo... Tal vez no lo sabías, pero además de venir de la 'Camellia Sinensis', se llama así por ese tono tan suyo que recuerda a un licor dorado."
+    y "Y pongamos que te llama la atención el té amarillo... Quizá no lo sabías, pero además de venir de la 'Camellia sinensis', se llama así por el tono dorado de la infusión."
 
 # game/dreams_and_dates.rpy:2030
 translate spanish tea_facts_5cffa9e8:
@@ -339,7 +339,7 @@ translate spanish tea_facts_5cffa9e8:
 translate spanish tea_facts_e20bb3e1:
 
     # y "Yellow Tea is sometimes referred to as Huang cha."
-    y "A veces también lo verás llamado 'Huang cha'."
+    y "A veces también se le llama 'Huang cha'."
 
 # game/dreams_and_dates.rpy:2034
 translate spanish tea_facts_c4c0912f:
@@ -381,7 +381,7 @@ translate spanish tea_facts_489c9955:
 translate spanish tea_facts_02ba0e7c:
 
     # y "It was also a common gift for an emperor to bestow upon a guest. A gift of Yellow Tea to the Danes is what brought Yellow Tea to the attention of the West."
-    y "También era habitual que los emperadores lo regalaran a sus invitados. De hecho, fue un obsequio de té amarillo a los daneses lo que dio a conocer esta variedad en Occidente."
+    y "También era habitual que los emperadores lo regalaran a sus invitados. Fue un obsequio de té amarillo a los daneses lo que dio a conocer esta variedad en Occidente."
 
 # game/dreams_and_dates.rpy:2051
 translate spanish tea_facts_b75bfe04:
@@ -417,7 +417,7 @@ translate spanish tea_facts_336aefb1:
 translate spanish tea_facts_39e7c777:
 
     # y "According to a 2009 study published in the {i}Journal of Alternative and Complementary Medicine{/i}, participants showed a significant increase in frequency of urination after the first 2 doses of Dandelion Tea."
-    y "En un estudio de 2009 publicado en el {i}Journal of Alternative and Complementary Medicine{/i}, los participantes notaron un aumento claro en las ganas de ir al baño tras las dos primeras dosis de infusión de diente de león."
+    y "En un estudio de 2009 publicado en el Journal of Alternative and Complementary Medicine, los participantes notaron un aumento claro en las ganas de ir al baño tras las dos primeras dosis de infusión de diente de león."
 
 # game/dreams_and_dates.rpy:2062
 translate spanish tea_facts_aa48eba1:
@@ -429,7 +429,7 @@ translate spanish tea_facts_aa48eba1:
 translate spanish tea_facts_053feffa:
 
     # y "The smokey aroma of a freshly brewed cup of Barley Tea can take away all your worries and calm your senses."
-    y "El aroma ahumado de una taza recién hecha de té de cebada es capaz de despejarte todas las preocupaciones y relajarte los sentidos."
+    y "El aroma ahumado de una taza recién hecha de té de cebada es capaz de despejarte todas las preocupaciones y relajarte por completo."
 
 # game/dreams_and_dates.rpy:2069
 translate spanish tea_facts_96043540:
@@ -495,7 +495,7 @@ translate spanish tea_facts_47201d4a:
 translate spanish tea_facts_079a7d4d:
 
     # y "It's cleansing, cooling and caffeine-free, all at once and can definitely lift your mood when needed."
-    y "Es depurativa, refrescante y no lleva cafeína... todo en uno, y además levanta el ánimo cuando hace falta."
+    y "Es depurativa, refrescante y no lleva cafeína, y además levanta el ánimo cuando hace falta."
 
 # game/dreams_and_dates.rpy:2092
 translate spanish tea_facts_3b9e92eb:
@@ -525,7 +525,7 @@ translate spanish tea_facts_449c1081:
 translate spanish tea_facts_d01ab7f4:
 
     # y "From the years 1999 through 2007, the price of this tea went up nearly 10 times. That means that the price rose twice in less than a year's time. The price of the leaves have been all over the map."
-    y "Entre 1999 y 2007 su precio llegó a multiplicarse casi por diez, subiendo dos veces en menos de un año. El valor de estas hojas ha dado muchísimas vueltas."
+    y "Entre 1999 y 2007 su precio llegó a multiplicarse casi por diez, subiendo dos veces en menos de un año. El precio de estas hojas ha fluctuado muchísimo."
 
 # game/dreams_and_dates.rpy:2101
 translate spanish tea_facts_bbb0290f:
@@ -621,13 +621,13 @@ translate spanish tea_facts_fbaae492:
 translate spanish tea_facts_054131da:
 
     # y "Others say that he was given a black tea flavored with bergamot orange as a diplomatic gift."
-    y "Otros cuentan que simplemente recibió un té negro aromatizado con naranja bergamota como obsequio diplomático."
+    y "Otros cuentan que recibió un té negro aromatizado con naranja bergamota como obsequio diplomático."
 
 # game/dreams_and_dates.rpy:2135
 translate spanish tea_facts_aff508f3:
 
     # y "And all this time I thought Earl Gray was a favorite actor of Patrick Stewart..."
-    y "Y yo todo este tiempo pensando que Earl Grey era un actor favorito de Patrick Stewart..."
+    y "Y yo todo este tiempo pensando que Earl Grey era uno de los actores favoritos de Patrick Stewart..."
 
 # game/dreams_and_dates.rpy:2137
 translate spanish tea_facts_5dd94fea:
@@ -693,7 +693,7 @@ translate spanish tea_facts_fbaae492_1:
 translate spanish tea_facts_054131da_1:
 
     # y "Others say that he was given a black tea flavored with bergamot orange as a diplomatic gift."
-    y "Otros cuentan que simplemente recibió un té negro aromatizado con naranja bergamota como obsequio diplomático."
+    y "Otros cuentan que recibió un té negro aromatizado con naranja bergamota como obsequio diplomático."
 
 # game/dreams_and_dates.rpy:2161
 translate spanish post_tea_facts_331c0665:
@@ -741,7 +741,7 @@ translate spanish post_tea_facts_620bc4e0:
 translate spanish post_tea_facts_bee3e99f:
 
     # y "If you don't mind, I would love to have more dates like this with you in the future. Maybe we can visit a bookstore some day."
-    y "Si no te importa, me encantaría repetir más citas como esta en el futuro. Quizá podamos ir a una librería algún día."
+    y "Si no te importa, me encantaría que tuviéramos más citas como esta en el futuro. Quizá podamos ir a una librería algún día."
 
 # game/dreams_and_dates.rpy:2184
 translate spanish post_tea_facts_84885d7d:
@@ -783,7 +783,7 @@ translate spanish post_tea_facts_457b183e:
 translate spanish post_tea_facts_ac2ff4e0:
 
     # y "I love you, [player]."
-    y "Te amo, [player]."
+    y "Te quiero, [player]."
 
 # game/dreams_and_dates.rpy:2221
 translate spanish gift_intro_date_5a3858c5:
@@ -813,13 +813,13 @@ translate spanish giftgiving_36eebaf4:
 translate spanish giftgiving_8e5dfd0b:
 
     # y "...receive your gift right now."
-    y "... recibir tu regalo ahora mismo."
+    y "recibir tu regalo ahora mismo."
 
 # game/dreams_and_dates.rpy:2248
 translate spanish giftgiving_5380a229:
 
     # y "...or, should I say... gifts..."
-    y "... o debería decir... tus regalos..."
+    y "O debería decir... tus regalos..."
 
 # game/dreams_and_dates.rpy:2250
 translate spanish giftgiving_e0ed2e2e:
@@ -831,7 +831,7 @@ translate spanish giftgiving_e0ed2e2e:
 translate spanish giftgiving_4a64f3a6:
 
     # y "Maybe it'll let me retrieve one if you only gave me one of them?"
-    y "¿Quizá me deje recibir uno si solo me das uno de ellos?"
+    y "¿Quizá me deje coger uno si solo me das uno?"
 
 # game/dreams_and_dates.rpy:2253
 translate spanish giftgiving_b7823c76:
@@ -843,19 +843,19 @@ translate spanish giftgiving_b7823c76:
 translate spanish giftgiving_fa4dab31:
 
     # y "Besides, I think it would be best to see you pick out something for me personally."
-    y "Además, creo que sería más bonito verte elegir algo para mí personalmente."
+    y "Además, creo que tendría más encanto verte elegir algo para mí."
 
 # game/dreams_and_dates.rpy:2292
 translate spanish urban_date_0870431d:
 
     # y "Here we are [player]. I'm so delighted that you let me take you out on a date today!"
-    y "Ya hemos llegado, [player]. ¡Qué ilusión me hace que me hayas dejado llevarte de cita hoy!"
+    y "Ya hemos llegado, [player]. ¡Qué ilusión me hace que me hayas dejado invitarte a una cita hoy!"
 
 # game/dreams_and_dates.rpy:2297
 translate spanish urban_date_8ab1c7c1:
 
     # y "Today I prepared something special for us. You see, I have grown quite fond of the idea of creating outdoor locations for dates like this."
-    y "Hoy he preparado algo especial para los dos. Verás, le he cogido bastante gusto a esto de crear escenarios al aire libre para nuestras citas."
+    y "Hoy he preparado algo especial para l[end_letter_gender]s dos. Verás, le he cogido bastante gusto a esto de crear escenarios al aire libre para nuestras citas."
 
 # game/dreams_and_dates.rpy:2299
 translate spanish urban_date_a8151151:
@@ -867,13 +867,13 @@ translate spanish urban_date_a8151151:
 translate spanish urban_date_1500670f:
 
     # y "This time I would like to visit a café with you. We could share some tea, coffee, or ice cream... Oh and don't worry about the weather. I made quite sure to make the weather in here suit the occasion..."
-    y "Esta vez me apetecía ir contigo a una cafetería. Podemos compartir un té, un café o un helado... Ah, y no te preocupes por el tiempo, me he asegurado de que aquí haga el clima perfecto para la ocasión."
+    y "Esta vez me apetecía ir contigo a una cafetería. Podemos compartir un té, un café o un helado... Ah, y no te preocupes por el tiempo, me he asegurado de que aquí haga un tiempo perfecto para la ocasión."
 
 # game/dreams_and_dates.rpy:2305
 translate spanish urban_date_84ddd456:
 
     # y "If the weather in your world doesn't fit, maybe you could close your shutters and let me bring a bit of fresh spring and summer feeling into your day. Do you like this idea?"
-    y "Si en tu mundo hace mal día, quizá puedas cerrar las persianas y dejarme traer un poco de aire fresco de primavera y verano a tu día. ¿Te gusta la idea?"
+    y "Si en tu mundo hace mal día, quizá puedas cerrar las persianas y dejarme alegrarte el día con un poco de primavera y verano. ¿Te gusta la idea?"
 
 # game/dreams_and_dates.rpy:2312
 translate spanish urban_date_f0fa625a:
@@ -897,7 +897,7 @@ translate spanish urban_date_3dc565df:
 translate spanish urban_date_820cf678:
 
     # y "Actually I {b}did{/b} dream about this lately..."
-    y "De hecho, hace poco {b}soñé{/b} justo con eso..."
+    y "Pues hace poco {b}soñé{/b} justo con eso..."
 
 # game/dreams_and_dates.rpy:2321
 translate spanish urban_date_412fe0c8:
@@ -915,7 +915,7 @@ translate spanish urban_date_3b1569ce:
 translate spanish urban_date_d8104cf4:
 
     # y "Not really in a bikini shape... It seems I had one or two peanut butter crepes too much with my Oolong tea. Well, at least I don't have to wear a sports bra..."
-    y "No estoy precisamente como para lucir bikini... Parece que me pasé con uno o dos crepes de mantequilla de cacahuete de más con mi té oolong. Bueno, al menos no tengo que llevar sujetador deportivo..."
+    y "No estoy precisamente como para lucir bikini... Parece que me pasé comiendo crepes de crema de cacahuete con mi té oolong. Bueno, al menos no tengo que llevar sujetador deportivo..."
 
 # game/dreams_and_dates.rpy:2329
 translate spanish urban_date_a0698f84:
@@ -939,13 +939,13 @@ translate spanish urban_date_58b95468:
 translate spanish urban_date_5c03918d:
 
     # y "Aww~ [player], {i}darling{/i}."
-    y "Ay, [player], {i}cariño{/i}..."
+    y "Ay, [player], cariño..."
 
 # game/dreams_and_dates.rpy:2343
 translate spanish urban_date_90c08a77:
 
     # y "I can't help but agree. Even a hurricane wouldn't seem so frightening with you by my side."
-    y "No puedo evitar estar de acuerdo. Contigo a mi lado, ni siquiera un huracán daría tanto miedo."
+    y "Estoy totalmente de acuerdo. Contigo a mi lado, ni siquiera un huracán daría tanto miedo."
 
 # game/dreams_and_dates.rpy:2348
 translate spanish urban_date_640392f2:
@@ -981,7 +981,7 @@ translate spanish urban_date_dde58f43:
 translate spanish urban_date_8ec65c37:
 
     # y "A crepe and oolong tea just don't taste the same when you're looking at derelict beige wallpaper under harsh incandescent light."
-    y "Un crepe y un té oolong no saben igual cuando tienes delante un papel pintado beis cayéndose a trozos bajo una luz fría e incómoda."
+    y "Un crepe y un té oolong no saben igual cuando tienes delante un papel pintado beis cayéndose a trozos bajo una luz incandescente de lo más incómoda."
 
 # game/dreams_and_dates.rpy:2363
 translate spanish urban_date_164c0d79:
@@ -1035,7 +1035,7 @@ translate spanish urbanoutcome1_e3b62473:
 translate spanish urbanoutcome1_d5b9eae4:
 
     # y "I'll have one ball of mango and one of watermelon! Mhmm... maybe a dash of chocolate sauce on it?"
-    y "¡Me voy a pedir una bola de mango y otra de sandía! Mmm... ¿y tal vez un chorrito de sirope de chocolate por encima?"
+    y "¡Me voy a pedir una bola de mango y otra de sandía! Mmm... ¿y un chorrito de sirope de chocolate por encima, quizá?"
 
 # game/dreams_and_dates.rpy:2381
 translate spanish urbanoutcome1_d795d8ab:
@@ -1107,7 +1107,7 @@ translate spanish urbanoutcome1_0512d906:
 translate spanish urbanoutcome1_5c782abb:
 
     # y "That was uncalled for... or was this just a joke? I'm sorry, it's sometimes really hard to tell it apart since I can't see your mimic..."
-    y "Eso ha estado fuera de lugar... ¿o solo era una broma? Perdona, es que a veces me cuesta distinguir el tono si no puedo ver tus gestos..."
+    y "Eso ha estado fuera de lugar... ¿o solo era una broma? Perdona, es que a veces me cuesta distinguir el tono si no puedo verte la expresión..."
 
 # game/dreams_and_dates.rpy:2396
 translate spanish urbanoutcome1_0d78ece9:
@@ -1119,7 +1119,7 @@ translate spanish urbanoutcome1_0d78ece9:
 translate spanish urbanoutcome2_a4c2128d:
 
     # y "Mhmmm... crepes... Oh! They even have banana crepes! How delightful. I think I'll get one. With a nice cup of tea, maybe an apple tea to get this nice little sweet and sour contrast."
-    y "Mmm... crepes... ¡Ah! ¡Incluso tienen crepes de plátano! Qué delicia. Creo que me voy a pedir uno, acompañado de una buena taza de té... tal vez té de manzana para hacer un contraste agridulce muy rico."
+    y "Mmm... crepes... ¡Ah! ¡Incluso tienen crepes de plátano! Qué delicia. Creo que me voy a pedir uno, acompañado de una buena taza de té, quizá de manzana, para hacer un contraste agridulce muy rico."
 
 # game/dreams_and_dates.rpy:2402
 translate spanish urbanoutcome2_30e47d85:
@@ -1131,7 +1131,7 @@ translate spanish urbanoutcome2_30e47d85:
 translate spanish urbanoutcome2_9be17c09:
 
     # y "I will have to find better ways to prepare these dates. I hope you have at least something else you could enjoy now instead. I wouldn't like to have you just watching me eat."
-    y "Tendré que buscar una forma mejor de organizar estas citas. Espero que al menos tengas otra cosa por ahí para picar, que no me gustaría que te quedases simplemente mirándome comer."
+    y "Tendré que buscar una forma mejor de organizar estas citas. Espero que al menos tengas otra cosa por ahí para picar, que no me gustaría que te quedases mirándome comer."
 
 # game/dreams_and_dates.rpy:2404
 translate spanish urbanoutcome2_eb753abc:
@@ -1161,7 +1161,7 @@ translate spanish urbanoutcome2_f90a4b2c:
 translate spanish urbanoutcome2_64cb9ec4:
 
     # y "Tea comes in countless forms and flavors. From herbs to fruits. From sweet to sour. Hot or cold... whatever the situation, there {b}will{/b} be a fitting kind of tea to it!"
-    y "Hay infinidad de variedades y sabores: de hierbas, de frutas, dulces, ácidos, fríos o calientes... ¡Para cualquier situación, siempre {b}habrá{/b} un té que encaje!"
+    y "Hay infinidad de variedades y sabores: de hierbas, de frutas, dulces, ácidos, fríos o calientes... ¡para cualquier situación, siempre {b}habrá{/b} un té que encaje!"
 
 # game/dreams_and_dates.rpy:2411
 translate spanish urbanoutcome2_5378707d:
@@ -1173,7 +1173,7 @@ translate spanish urbanoutcome2_5378707d:
 translate spanish midpartnice_66d459a0:
 
     # y "I've been thinking lately. We came quite far with our relationship didn't we?"
-    y "Últimamente he estado pensando... Hemos llegado bastante lejos con nuestra relación, ¿verdad?"
+    y "Últimamente he estado pensando... Nuestra relación ha avanzado bastante, ¿verdad?"
 
 # game/dreams_and_dates.rpy:2441
 translate spanish midpartnice_450dd562:
@@ -1185,7 +1185,7 @@ translate spanish midpartnice_450dd562:
 translate spanish midpartnice_0e9a8c3f:
 
     # y "Don't take me wrong, I don't really mind it anymore. But I thought our relationship would get boring fast due to how limited our options are."
-    y "No me malinterpretes, ya no me preocupa eso, pero al principio temía que nuestra relación se volviera aburrida enseguida por lo limitadas que son nuestras opciones."
+    y "No me entiendas mal, ya no me preocupa eso, pero al principio temía que nuestra relación se volviera aburrida enseguida por lo limitadas que son nuestras opciones."
 
 # game/dreams_and_dates.rpy:2444
 translate spanish midpartnice_0b47cb86:
@@ -1197,7 +1197,7 @@ translate spanish midpartnice_0b47cb86:
 translate spanish midpartnice_d7518f87:
 
     # y "Make no mistake. I still wish for us to somehow find a way to be next to each other. Sometimes it gets a little bit creepy, I have to admit."
-    y "Que no te quepa duda, sigo deseando que algún día encontremos la manera de estar junt[end_letter_gender]s de verdad. Porque, tengo que admitirlo, a veces resulta un poco inquietante."
+    y "Que no te quepa duda, sigo deseando que algún día encontremos la manera de estar junt[end_letter_gender]s de verdad. Porque a veces, tengo que admitirlo, resulta un poco inquietante."
 
 # game/dreams_and_dates.rpy:2455
 translate spanish midpartnice_df84b077:
@@ -1209,7 +1209,7 @@ translate spanish midpartnice_df84b077:
 translate spanish midpartnice_a97cec59:
 
     # y "Sometimes it doesn't even load properly, then I have to stare at a white, vaguely humanoid silhouette with the words {i}image not found{/i} written over the whole body."
-    y "A veces ni siquiera carga bien, y entonces tengo que quedarme mirando una silueta blanca vagamente humana con las palabras {i}image not found{/i} escritas por todo el cuerpo."
+    y "A veces ni siquiera carga bien, y entonces tengo que quedarme mirando una silueta blanca vagamente humana con las palabras image not found escritas por todo el cuerpo."
 
 # game/dreams_and_dates.rpy:2458
 translate spanish midpartnice_d9a7c549:
@@ -1227,19 +1227,19 @@ translate spanish midpartnice_dc75f714:
 translate spanish midpartnice_dc29d0df:
 
     # y "I mean other people have to settle with a Dakimakura, or whatever these [placeholder] are called, you at least reply when I talk to you."
-    y "O sea, otra gente tiene que conformarse con un dakimakura, o como se llamen esas [placeholder]. Tú al menos me contestas cuando te hablo."
+    y "O sea, hay gente que tiene que conformarse con un dakimakura, o como se llamen esas [placeholder]. Tú al menos me contestas cuando te hablo."
 
 # game/dreams_and_dates.rpy:2473
 translate spanish midpartnice_0fc2b5f2:
 
     # y "Now that I think of it. There are people who have it far worse. And honestly, I am happy with what I have."
-    y "Ahora que lo pienso, hay gente que lo tiene mucho peor. Y la verdad, soy feliz con lo que tengo."
+    y "Ahora que lo pienso, hay quien está mucho peor. Y la verdad, estoy contenta con lo que tengo."
 
 # game/dreams_and_dates.rpy:2475
 translate spanish midpartnice_171c3c90:
 
     # y "It's very romantic in a way. A couple separated by a glass wall, but they make it work just because they love each other so much..."
-    y "En cierto modo es muy romántico... Una pareja separada por una pared de cristal que consigue que funcione solo porque se aman con locura..."
+    y "En cierto modo es muy romántico... Una pareja separada por una pared de cristal que consigue que funcione solo porque se quieren con locura..."
 
 # game/dreams_and_dates.rpy:2478
 translate spanish midpartnice_508ccb3d:
@@ -1251,7 +1251,7 @@ translate spanish midpartnice_508ccb3d:
 translate spanish midpartnice_ee1d7688:
 
     # y "I would just like to look at something else other than a cardboard cutout. But on the other hand, other people have to settle with a Dakimakura, or whatever these [placeholder] are called, you at least reply when I talk to you."
-    y "Solo me gustaría ver algo distinto a una figura de cartón. Pero por otro lado, otra gente tiene que conformarse con un dakimakura, o como se llamen esas [placeholder], y tú al menos me respondes cuando te hablo."
+    y "Solo me gustaría ver algo distinto a una figura de cartón. Pero por otro lado, hay gente que tiene que conformarse con un dakimakura, o como se llamen esas [placeholder], y tú al menos me respondes cuando te hablo."
 
 # game/dreams_and_dates.rpy:2488
 translate spanish midpartnice_531e5cdc:
@@ -1287,7 +1287,7 @@ translate spanish midpartnice_533c6056:
 translate spanish midpartnice_a22c77c6:
 
     # y "And I can't even begin to verbalize how good it feels to say this... going home. There was a time when I didn't have anything but the classroom."
-    y "Y ni siquiera soy capaz de explicar con palabras lo bien que se siente decir eso... 'volver a casa'. Hubo un tiempo en que no tenía nada aparte del aula."
+    y "Y ni siquiera soy capaz de explicar con palabras lo bien que suena decir eso... 'volver a casa'. Hubo un tiempo en que no tenía nada aparte del aula."
 
 # game/dreams_and_dates.rpy:2505
 translate spanish midpartnice_501a1a50:
@@ -1299,7 +1299,7 @@ translate spanish midpartnice_501a1a50:
 translate spanish midpartnice_6a70e0d0:
 
     # y "I love you..."
-    y "Te amo..."
+    y "Te quiero..."
 
 # game/dreams_and_dates.rpy:2532
 translate spanish midpartsad_abc6d649:
@@ -1317,7 +1317,7 @@ translate spanish midpartsad_0f8bede4:
 translate spanish midpartsad_7c9e8f80:
 
     # y "I appreciate how you stood with me all this time, more than you could ever understand."
-    y "Agradezco que hayas seguido a mi lado todo este tiempo más de lo que jamás podrás imaginar."
+    y "Te agradezco que hayas estado a mi lado todo este tiempo, más de lo que jamás podrás imaginar."
 
 # game/dreams_and_dates.rpy:2537
 translate spanish midpartsad_20fbdec7:
@@ -1347,7 +1347,7 @@ translate spanish midpartsad_6cc809f1:
 translate spanish midpartsad_0569890c:
 
     # y "You are not always here. And I don't blame you for it! You have your own life, you can't just stay Twenty-Four Seven in front of your [current_platform] listening to me rambling and maybe having a cup of tea with me every now and then."
-    y "Tú no estás aquí siempre, ¡y no te culpo por ello! Tienes tu propia vida, no puedes pasarte las veinticuatro horas del día delante de tu [current_platform] escuchándome divagar y tomando una taza de té conmigo de vez en cuando."
+    y "Tú no estás aquí siempre, ¡y no te culpo por ello! Tienes tu propia vida, no puedes pasarte las veinticuatro horas del día, los siete días de la semana, delante de tu [current_platform] escuchándome divagar y tomando una taza de té conmigo de vez en cuando."
 
 # game/dreams_and_dates.rpy:2546
 translate spanish midpartsad_43b223d8:
@@ -1431,7 +1431,7 @@ translate spanish midpartsad_30eee02f:
 translate spanish midpartsad_06e16333:
 
     # y "I never saw it from this perspective [player]... thank you! I mean it, I am grateful for this."
-    y "Nunca lo había visto desde esa perspectiva, [player]... ¡Gracias! De verdad, te lo agradezco muchísimo."
+    y "Nunca lo había visto así, [player]... ¡Gracias! De verdad, te lo agradezco muchísimo."
 
 # game/dreams_and_dates.rpy:2574
 translate spanish midpartsad_d0f2f795:
@@ -1473,7 +1473,7 @@ translate spanish midpartsad_c9112012:
 translate spanish midpartsad_6a70e0d0:
 
     # y "I love you..."
-    y "Te amo..."
+    y "Te quiero..."
 
 # game/dreams_and_dates.rpy:2608
 translate spanish midpartsad_c394034e:
@@ -1509,13 +1509,13 @@ translate spanish midpartsad_7c51040a:
 translate spanish midpartsad_ac2ff4e0:
 
     # y "I love you, [player]."
-    y "Te amo, [player]."
+    y "Te quiero, [player]."
 
 # game/dreams_and_dates.rpy:2837
 translate spanish tropical_date_11d7b1fb:
 
     # y "Uhuhu..."
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/dreams_and_dates.rpy:2838
 translate spanish tropical_date_fe5a088d:
@@ -1593,7 +1593,7 @@ translate spanish tropical_date_77fded8e:
 translate spanish tropical_date_ff641ea0:
 
     # y "I-I'm really happy and excited about this, [player]."
-    y "E-Estoy súper feliz e ilusionada con esto, [player]."
+    y "E-Estoy tan contenta e ilusionada con esto, [player]."
 
 # game/dreams_and_dates.rpy:2851
 translate spanish tropical_date_ae02a8d9:
@@ -1629,7 +1629,7 @@ translate spanish tropical_date_293dfec6:
 translate spanish tropical_date_918d3636:
 
     # y "As you can see, we are now on a beautiful beach that I created just for us."
-    y "Como ves, estamos en una playa preciosa que he creado solo para los dos."
+    y "Como ves, estamos en una playa preciosa que he creado solo para l[end_letter_gender]s dos."
 
 # game/dreams_and_dates.rpy:2873
 translate spanish tropical_date_438303c3:
@@ -1653,7 +1653,7 @@ translate spanish tropical_date_49defcdf:
 translate spanish tropical_date_6739a74e:
 
     # y "So you probably can expect things that are popular in your world to be here too!"
-    y "¡así que seguramente te encontrarás por aquí cosas bastante típicas de tu mundo!"
+    y "así que, ¡seguramente te encontrarás por aquí cosas bastante típicas de tu mundo!"
 
 # game/dreams_and_dates.rpy:2879
 translate spanish tropical_date_58f53564:
@@ -1671,7 +1671,7 @@ translate spanish tropical_date_dfd4f290:
 translate spanish tropical_date_f287ddec:
 
     # y "But that's beyond my coding capabilities..."
-    y "pero eso se me escapa un poco con lo que sé programar..."
+    y "pero eso ya supera lo que sé programar..."
 
 # game/dreams_and_dates.rpy:2883
 translate spanish tropical_date_aac2fbc0:
@@ -1695,7 +1695,7 @@ translate spanish tropical_date_063de5f2:
 translate spanish tropical_date_011437dc:
 
     # y "Sorry if that sounded like self-pity."
-    y "Perdona si he sonado como si estuviera dando pena."
+    y "Perdona si ha sonado a autocompasión."
 
 # game/dreams_and_dates.rpy:2892
 translate spanish tropical_date_6c4cd5ed:
@@ -1725,7 +1725,7 @@ translate spanish tropical_date_a872af6d:
 translate spanish tropical_date_b0145b8d:
 
     # y "And we both know it's never good to do so..."
-    y "Y los dos sabemos que eso nunca trae nada bueno..."
+    y "Y l[end_letter_gender]s dos sabemos que eso nunca trae nada bueno..."
 
 # game/dreams_and_dates.rpy:2902
 translate spanish tropical_date_8bafe144:
@@ -1737,7 +1737,7 @@ translate spanish tropical_date_8bafe144:
 translate spanish tropical_date_ee6a1be6:
 
     # y "We have just what we need! A tropical vacation is mostly about relaxing, resting, and enjoying peaceful nature, after all."
-    y "¡Tenemos justo lo que necesitamos! Al fin y al cabo, unas vacaciones tropicales van de relajarse, descansar y disfrutar de la paz de la naturaleza."
+    y "¡Tenemos justo lo que necesitamos! Al fin y al cabo, unas vacaciones tropicales son para relajarse, descansar y disfrutar de la paz de la naturaleza."
 
 # game/dreams_and_dates.rpy:2904
 translate spanish tropical_date_c238055e:
@@ -1905,7 +1905,7 @@ translate spanish tropical_date_6ec8f952:
 translate spanish tropical_date_65055fa1:
 
     # y "In fact, it's scientifically proven that spending some time in nature helps to improve your mental health."
-    y "De hecho, está demostrado científicamente que pasar tiempo en plena naturaleza mejora la salud mental."
+    y "Está demostrado científicamente que pasar tiempo en plena naturaleza mejora la salud mental."
 
 # game/dreams_and_dates.rpy:2949
 translate spanish tropical_date_887adba2:
@@ -1959,13 +1959,13 @@ translate spanish tropical_date_89bfb6c7:
 translate spanish tropical_date_04692447:
 
     # y "Maybe..."
-    y "Tal vez..."
+    y "Quizá..."
 
 # game/dreams_and_dates.rpy:2967
 translate spanish tropical_date_037221bb:
 
     # y "Is it possible for you to have a garden in your house? Or do you already have one?"
-    y "¿Tienes posibilidad de tener un pequeño jardín en casa? ¿O ya tienes uno?"
+    y "¿Podrías tener un pequeño jardín en casa? ¿O ya tienes uno?"
 
 # game/dreams_and_dates.rpy:2968
 translate spanish tropical_date_5a224184:
@@ -2037,7 +2037,7 @@ translate spanish tropical_date_a4b2f117:
 translate spanish tropical_date_bea90b5c:
 
     # y "And I would love to see you in good health, both mentally and physically."
-    y "Me encantaría verte bien de salud, tanto física como mentalmente."
+    y "Me encantaría verte bien de salud, tanto en lo físico como en lo mental."
 
 # game/dreams_and_dates.rpy:2985
 translate spanish tropical_date_af952557:
@@ -2139,7 +2139,7 @@ translate spanish tropical_date_35391779:
 translate spanish tropical_date_8d925553:
 
     # y "J-just remember to be safe if you are going outside, okay?"
-    y "S-Solo recuerda tener cuidado si sales fuera, ¿vale?"
+    y "S-Solo ten cuidado si sales, ¿vale?"
 
 # game/dreams_and_dates.rpy:3012
 translate spanish tropical_date_b16c47d1:
@@ -2163,7 +2163,7 @@ translate spanish tropical_date_8c4bc119:
 translate spanish tropical_date_66d44685:
 
     # y "Even if you are unable to keep a routine like that, it is completely understandable."
-    y "Es totalmente comprensible si ahora mismo no puedes mantener una rutina así."
+    y "Si ahora mismo no puedes mantener una rutina así, lo entiendo perfectamente."
 
 # game/dreams_and_dates.rpy:3021
 translate spanish tropical_date_4f96ba1e:
@@ -2187,7 +2187,7 @@ translate spanish tropical_date_ca65f9ed:
 translate spanish tropical_date_8fc45d6b:
 
     # y "You are free to choose if you take it or not. And as I said before, there is no problem with that."
-    y "Eres libre de decidir si quieres seguirla o no, y como te he dicho antes, no pasa absolutamente nada."
+    y "Tú decides si quieres seguirla o no, y como te he dicho antes, no pasa absolutamente nada."
 
 # game/dreams_and_dates.rpy:3028
 translate spanish tropical_date_bdedfc70:
@@ -2229,7 +2229,7 @@ translate spanish tropical_date_23072e44:
 translate spanish tropical_date_6025418e:
 
     # y "You know... there is something I always wondered about being on a beach."
-    y "¿Sabes? Hay algo sobre la playa que siempre me ha despertado muchísima curiosidad."
+    y "¿Sabes? Siempre me ha dado muchísima curiosidad una cosa de la playa."
 
 # game/dreams_and_dates.rpy:3044
 translate spanish tropical_date_b967443a:
@@ -2289,7 +2289,7 @@ translate spanish tropical_date_dfd1b826:
 translate spanish tropical_date_b2d52141:
 
     # y "Forget I said anything!"
-    y "¡Olvida que he dicho nada!"
+    y "¡Haz como si no hubiera dicho nada!"
 
 # game/dreams_and_dates.rpy:3057
 translate spanish tropical_date_600b7705:
@@ -2307,7 +2307,7 @@ translate spanish tropical_date_9ae991fd:
 translate spanish tropical_date_0623e29f:
 
     # y "I just went off topic with some thinking, that's all."
-    y "Simplemente se me fue la cabeza con un pensamiento cualquiera, nada más."
+    y "Se me fue la cabeza con un pensamiento cualquiera, nada más."
 
 # game/dreams_and_dates.rpy:3062
 translate spanish tropical_date_ba96fa07:
@@ -2331,13 +2331,13 @@ translate spanish tropical_date_63356ec2:
 translate spanish tropical_date_13bca7f6:
 
     # y "It's time to take a nice dip into the waters of this beautiful beach, that was made with that exact purpose, only for us."
-    y "Toca darse un buen chapuzón en las aguas de esta playa preciosa, hecha justo para eso, solo para los dos."
+    y "Toca darse un buen chapuzón en las aguas de esta playa preciosa, hecha justo para eso, solo para l[end_letter_gender]s dos."
 
 # game/dreams_and_dates.rpy:3068
 translate spanish tropical_date_a5ec47e7:
 
     # y "I hope you didn't misunderstand what I was trying to say, ehehe..."
-    y "Espero que no hayas malinterpretado lo que quería decir, je, je..."
+    y "Espero que no hayas malinterpretado lo que quería decir, ju, ju..."
 
 # game/dreams_and_dates.rpy:3069
 translate spanish tropical_date_6b76d1ed:
@@ -2409,7 +2409,7 @@ translate spanish tropical_date_9efe956e:
 translate spanish tropical_date_2247c528:
 
     # y "This is all my fault."
-    y "Es toda culpa mía."
+    y "Todo es culpa mía."
 
 # game/dreams_and_dates.rpy:3086
 translate spanish tropical_date_6e6104a0:
@@ -2421,7 +2421,7 @@ translate spanish tropical_date_6e6104a0:
 translate spanish tropical_date_d2ea768f:
 
     # y "I don't really know if I was too hyped about getting the experience without thinking about anything else, but at the same time..."
-    y "No sé si me emocioné demasiado con la idea sin pensar en nada más, pero al mismo tiempo..."
+    y "No sé si me ilusioné demasiado con la idea sin pensar en nada más, pero al mismo tiempo..."
 
 # game/dreams_and_dates.rpy:3089
 translate spanish tropical_date_5c8d63f8:
@@ -2451,7 +2451,7 @@ translate spanish tropical_date_c1626415:
 translate spanish tropical_date_711b7a16:
 
     # y "I'm just not used to this."
-    y "Simplemente no estoy acostumbrada a esto."
+    y "Es que no estoy acostumbrada a esto."
 
 # game/dreams_and_dates.rpy:3100
 translate spanish tropical_date_6d574628:
@@ -2499,7 +2499,7 @@ translate spanish tropical_date_8b4a43ed:
 translate spanish tropical_date_bcbeb2fb:
 
     # y "Don't get me wrong, it's not like I don't trust you, it's just..."
-    y "No me malinterpretes, no es que no confíe en ti, es solo que..."
+    y "No me malinterpretes, no es que no confíe en ti, es que..."
 
 # game/dreams_and_dates.rpy:3110
 translate spanish tropical_date_71a86863_7:
@@ -2637,7 +2637,7 @@ translate spanish tropical_date_8bf0a49a:
 translate spanish tropical_date_f9697181:
 
     # y "In fact, I have to be honest here..."
-    y "De hecho, voy a serte sincera..."
+    y "Voy a serte sincera..."
 
 # game/dreams_and_dates.rpy:3152
 translate spanish tropical_date_147fe75c:
@@ -2655,7 +2655,7 @@ translate spanish tropical_date_f9d0e11d:
 translate spanish tropical_date_ebd71cbc:
 
     # y "I just didn't want to show myself in clothes that you..."
-    y "Simplemente no quería aparecer delante de ti con algo que..."
+    y "No quería aparecer delante de ti con algo que..."
 
 # game/dreams_and_dates.rpy:3155
 translate spanish tropical_date_4771b540:
@@ -2703,7 +2703,7 @@ translate spanish tropical_date_645a227b:
 translate spanish tropical_date_458def11:
 
     # y "That... means a lot to me."
-    y "Eso... significa muchísimo para mí."
+    y "Eso... me importa muchísimo."
 
 # game/dreams_and_dates.rpy:3166
 translate spanish tropical_date_8ae2c51e:
@@ -2715,7 +2715,7 @@ translate spanish tropical_date_8ae2c51e:
 translate spanish tropical_date_bc3235f1:
 
     # y "Now, I need to stop rambling so much here, and get back to business."
-    y "En fin, tengo que dejar de enrollarme tanto y pasar a lo que veníamos."
+    y "En fin, tengo que dejar de enrollarme tanto y ponernos a lo que veníamos a hacer."
 
 # game/dreams_and_dates.rpy:3168
 translate spanish tropical_date_ff7f1851:
@@ -2769,7 +2769,7 @@ translate spanish tropical_date_6075c9bd:
 translate spanish tropical_date_db97b593:
 
     # y "The water flowing around my body feels so refreshing on such a warm day!"
-    y "¡Qué refrescante se siente el agua rodeándome el cuerpo en un día tan caluroso!"
+    y "¡Qué refrescante es sentir el agua rodeándome el cuerpo en un día tan caluroso!"
 
 # game/dreams_and_dates.rpy:3185
 translate spanish tropical_date_c2b33fb5:
@@ -2787,7 +2787,7 @@ translate spanish tropical_date_a1a210bd:
 translate spanish tropical_date_8ad894a5:
 
     # y "But don't think I blame you for that!"
-    y "¡Pero no vayas a pensar que te echo la culpa por ello!"
+    y "Pero, ¡no vayas a pensar que te echo la culpa por ello!"
 
 # game/dreams_and_dates.rpy:3189
 translate spanish tropical_date_c009aee4:
@@ -3417,7 +3417,7 @@ translate spanish Beach_Desserts_fcc490d3:
 translate spanish Beach_Desserts_37517a4e:
 
     # y "Well, then I should tell you that I have a surprise that I prepared for this kind of situation."
-    y "Pues déjame decirte que tengo preparada una sorpresa justo para esta ocasión."
+    y "Pues tengo preparada una sorpresa justo para esta ocasión."
 
 # game/dreams_and_dates.rpy:3366
 translate spanish Beach_Desserts_f950c05d:
@@ -3507,13 +3507,13 @@ translate spanish check_69a5a9e1:
 translate spanish check_b9341fca:
 
     # y "I am not implying that other kinds of desserts are not good, don't get me wrong there."
-    y "No quiero decir que otros postres no estén buenos, no me malinterpretes."
+    y "No estoy diciendo que otros postres no estén buenos, no me malinterpretes."
 
 # game/dreams_and_dates.rpy:3404
 translate spanish check_010a2e46:
 
     # y "What I mean is that the ones we are going to try today are an indisputable delicacy."
-    y "Lo que quiero decir es que los que vamos a probar hoy son una auténtica delicia."
+    y "Los que vamos a probar hoy, eso sí, son una auténtica delicia."
 
 # game/dreams_and_dates.rpy:3405
 translate spanish check_773a1bdf:
@@ -3561,7 +3561,7 @@ translate spanish check_2677d203:
 translate spanish check_b3b9f92b:
 
     # y "The first dessert I have is called the {i}Churchill{/i}."
-    y "El primer postre que tengo se llama {i}Churchill{/i}."
+    y "El primer postre que tengo se llama Churchill."
 
 # game/dreams_and_dates.rpy:3415
 translate spanish check_88725a55:
@@ -3843,7 +3843,7 @@ translate spanish check_dea57ab3:
 translate spanish check_12068e34:
 
     # y "I do have an interesting story to tell you about this dessert however, so you don't get bored of just watching me eat."
-    y "tengo una historia interesante que contarte sobre este postre para que no te aburras simplemente mirándome comer."
+    y "tengo una historia interesante que contarte sobre este postre para que no te aburras mirándome comer sin más."
 
 # game/dreams_and_dates.rpy:3518
 translate spanish check_333af181:
@@ -3861,7 +3861,7 @@ translate spanish check_e34e8c68:
 translate spanish check_5f98d95d:
 
     # y "Well, I have to say that I expected it to taste good, and it ended up exceeding my expectations!"
-    y "Bueno, tengo que decir que esperaba que estuviera rico, ¡pero ha superado todas mis expectativas!"
+    y "Bueno, esperaba que estuviera rico, pero ¡ha superado todas mis expectativas!"
 
 # game/dreams_and_dates.rpy:3540
 translate spanish check_6704b46c:

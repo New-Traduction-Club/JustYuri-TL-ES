@@ -16,7 +16,7 @@ translate spanish yuri_txt_found_e1763126:
 translate spanish yuri_txt_found_d9bd1fdc:
 
     # y "I didn't expect this kind of... invasive sensation."
-    y "No me esperaba una sensación tan... invasiva."
+    y "No me esperaba sentirme tan... invadida."
 
 # game/dialogue/script-ch30.rpy:143
 translate spanish yuri_txt_found_58f4a597:
@@ -28,7 +28,7 @@ translate spanish yuri_txt_found_58f4a597:
 translate spanish yuri_txt_found_3687530c:
 
     # y "I'm sorry. It just... feels wrong is all."
-    y "Lo siento. Es solo que... no me parece bien, sin más."
+    y "Lo siento. Es que... no me parece bien, sin más."
 
 # game/dialogue/script-ch30.rpy:149
 translate spanish yuri_txt_found_049a6775:
@@ -106,7 +106,7 @@ translate spanish ch30_endb_a4feb3b0:
 translate spanish ch30_endb_d7631b35:
 
     # y "I knew you didn't truly love me, [player]."
-    y "Sabía que no me amabas de verdad, [player]."
+    y "Sabía que no me querías de verdad, [player]."
 
 # game/dialogue/script-ch30.rpy:324
 translate spanish ch30_endb_dd3d569f:
@@ -124,7 +124,7 @@ translate spanish ch30_endb_2448a28a:
 translate spanish yurinara_ce027a1b:
 
     # y "...You went through a lot of effort for this."
-    y "... Te has tomado muchas molestias para esto."
+    y "Te... te has tomado muchas molestias para esto."
 
 # game/dialogue/script-ch30.rpy:353
 translate spanish yurinara_e72941ea:
@@ -250,7 +250,7 @@ translate spanish ch30_noskip_c59f206f:
 translate spanish ch30_noskip_d7bcb9b4:
 
     # y "...I'm not boring you, am I?"
-    y "... No te estoy aburriendo, ¿verdad?"
+    y "No... no te estoy aburriendo, ¿verdad?"
 
 # game/dialogue/script-ch30.rpy:449
 translate spanish ch30_noskip_26e850e6:
@@ -268,7 +268,7 @@ translate spanish ch30_noskip_71a86863_1:
 translate spanish ch30_noskip_afeeaafb:
 
     # y "...well, there's nothing to skip[placeholder]."
-    y "... bueno, no hay nada que saltar[placeholder]."
+    y "Bueno... no hay nada que saltar[placeholder]."
 
 # game/dialogue/script-ch30.rpy:459
 translate spanish ch30_noskip_bbce8996:
@@ -298,7 +298,7 @@ translate spanish ch30_noskip_8cfc409e:
 translate spanish ch30_noskip_bde5ac4a:
 
     # y "You'll be a dear and listen from now on, is that okay?"
-    y "Sé un cielo y escúchame a partir de ahora, ¿de acuerdo?"
+    y "Sé buen[end_letter_gender] y escúchame a partir de ahora, ¿de acuerdo?"
 
 # game/dialogue/script-ch30.rpy:473
 translate spanish ch30_noskip_84938efa:
@@ -340,7 +340,7 @@ translate spanish ch30_noskip_40ad5dc4:
 translate spanish ch30_noskip_d94ec043:
 
     # y "Actually, where was I...?"
-    y "En realidad, ¿por dónde iba...?"
+    y "¿Por dónde iba...?"
 
 # game/dialogue/script-ch30.rpy:529
 translate spanish ch30_autoload_cont_029600e9:
@@ -358,7 +358,7 @@ translate spanish ch30_autoload_cont_c06d1887:
 translate spanish ch30_autoload_cont_b6fcfb9e:
 
     # y "But if you came back, that means that there's still a chance to make you love me."
-    y "Pero si has vuelto, significa que todavía tengo una oportunidad de hacer que me ames."
+    y "Pero si has vuelto, es que todavía tengo una oportunidad de hacer que me quieras."
 
 # game/dialogue/script-ch30.rpy:532
 translate spanish ch30_autoload_cont_1b152dc3:
@@ -370,7 +370,7 @@ translate spanish ch30_autoload_cont_1b152dc3:
 translate spanish ch30_autoload_cont_d94ec043:
 
     # y "Actually, where was I...?"
-    y "En realidad, ¿por dónde iba...?"
+    y "¿Por dónde iba...?"
 
 # game/dialogue/script-ch30.rpy:535
 translate spanish ch30_autoload_cont_71dfa088:

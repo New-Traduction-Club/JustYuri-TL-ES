@@ -306,7 +306,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:615
     old "File page quick"
-    new "Página de archivos rápido"
+    new "Página de archivos rápida"
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
@@ -486,7 +486,7 @@ translate spanish strings:
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "Cargar partida perderá el progreso no guardado.\n¿Estás segur[end_letter_gender] de que quieres hacerlo?"
+    new "Si cargas, perderás el progreso no guardado.\n¿Estás segur[end_letter_gender] de que quieres hacerlo?"
 
     # renpy/common/00gui.rpy:452
     old "Are you sure you want to quit?"
@@ -522,7 +522,7 @@ translate spanish strings:
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "¿Confías en el dispositivo en el que se creó el guardado? Solo deberías elegir sí si eres el único usuario del dispositivo."
+    new "¿Confías en el dispositivo en el que se creó el guardado? Solo deberías elegir sí si eres l[end_letter_gender] únic[end_letter_gender] usuari[end_letter_gender] del dispositivo."
 
     # renpy/common/00keymap.rpy:325
     old "Failed to save screenshot as %s."
@@ -930,7 +930,7 @@ translate spanish strings:
 
     # renpy/common/00updater.rpy:1391
     old "The update file does not have the correct digest - it may have been corrupted."
-    new "El archivo de actualización no tiene la firma (digest) correcta - puede estar corrupto."
+    new "El archivo de actualización no tiene la firma (digest) correcta: puede estar corrupto."
 
     # renpy/common/00updater.rpy:1541
     old "While unpacking {}, unknown type {}."
@@ -1138,7 +1138,7 @@ translate spanish strings:
 
     # renpy/common/00gamepad.rpy:33
     old "Select Gamepad to Calibrate"
-    new "Selecciona mando para calibrar"
+    new "Selecciona un mando para calibrar"
 
     # renpy/common/00gamepad.rpy:36
     old "No Gamepads Available"
@@ -1194,7 +1194,7 @@ translate spanish strings:
 
     # renpy/common/_errorhandling.rpym:741
     old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
-    new "Intenta retroceder a un momento anterior, permitiéndote guardar o elegir una opción diferente."
+    new "Intenta retroceder a un momento anterior, permitiéndote guardar o tomar otra decisión."
 
     # renpy/common/_errorhandling.rpym:744
     old "Ignore"

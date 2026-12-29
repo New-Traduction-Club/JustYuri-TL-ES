@@ -10,7 +10,7 @@ translate spanish games_menu_e561696a:
 translate spanish games_menu_71d06e5f:
 
     # y "Please take a look at the games I have available for us currently. Do any look appealing to you?"
-    y "Echa un vistazo a los juegos que tengo disponibles para los dos ahora mismo. ¿Hay alguno que te llame la atención?"
+    y "Echa un vistazo a los juegos que tengo disponibles para l[end_letter_gender]s dos ahora mismo. ¿Hay alguno que te llame la atención?"
 
 translate spanish strings:
 

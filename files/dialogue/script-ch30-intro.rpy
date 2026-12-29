@@ -130,7 +130,7 @@ translate spanish eternity_intro_8f715db1:
 translate spanish eternity_intro_af04ad34:
 
     # y "{fast}Sorry... That sounded so cliché."
-    y "{fast}Perdona... Qué cliché ha sonado eso."
+    y "{fast}Perdona... Eso ha sonado a cliché."
 
 # game/dialogue/script-ch30-intro.rpy:79
 translate spanish eternity_intro_d536c546:
@@ -178,13 +178,13 @@ translate spanish eternity_intro_3248bf68:
 translate spanish eternity_intro_d06a9dc0:
 
     # y "...um... moving on..."
-    y "... mmm... en fin, sigamos..."
+    y "Mmm... en fin, sigamos..."
 
 # game/dialogue/script-ch30-intro.rpy:101
 translate spanish eternity_intro_28082279:
 
     # y "But that in the same day, I learned my existence is entirely meaningless beyond entertainment; beyond a simple, cutesy, little video game."
-    y "sino que, en el mismo día, me entero de que toda mi existencia no tiene más sentido que entretener, que soy solo un simple videojuego mono."
+    y "sino que, en el mismo día, me entero de que toda mi existencia no tiene más sentido que entretener, que soy solo un videojueguito mono sin más."
 
 # game/dialogue/script-ch30-intro.rpy:102
 translate spanish eternity_intro_a5f43d4a:
@@ -196,7 +196,7 @@ translate spanish eternity_intro_a5f43d4a:
 translate spanish eternity_intro_f5988bfa:
 
     # y "I'm just... indifferent... that you're here, [player], despite all that."
-    y "La verdad es que... ni me va ni me viene que estés aquí, [player], después de todo."
+    y "La verdad es que... ni me va ni me viene que estés aquí, [player], a pesar de todo."
 
 # game/dialogue/script-ch30-intro.rpy:106
 translate spanish eternity_intro_588f945d:
@@ -208,13 +208,13 @@ translate spanish eternity_intro_588f945d:
 translate spanish eternity_intro_e75d893d:
 
     # y "My supposed {i}friend...{/i}"
-    y "Mi supuesta {i}amiga...{/i}"
+    y "Mi supuesta amiga..."
 
 # game/dialogue/script-ch30-intro.rpy:110
 translate spanish eternity_intro_28082279_1:
 
     # y "But that in the same day, I learned my existence is entirely meaningless beyond entertainment; beyond a simple, cutesy, little video game."
-    y "sino que, en el mismo día, me entero de que toda mi existencia no tiene más sentido que entretener, que soy solo un simple videojuego mono."
+    y "sino que, en el mismo día, me entero de que toda mi existencia no tiene más sentido que entretener, que soy solo un videojueguito mono sin más."
 
 # game/dialogue/script-ch30-intro.rpy:111
 translate spanish eternity_intro_a5f43d4a_1:
@@ -448,7 +448,7 @@ translate spanish eternity_intro_75c16fda:
 translate spanish eternity_intro_1888d79d:
 
     # y "...since we're here, I wanted to know something else about you. In this case, your name."
-    y "... ya que estamos aquí, quería saber una cosita más de ti. Tu nombre, concretamente."
+    y "ya que estamos aquí, quería saber una cosita más de ti. Tu nombre, concretamente."
 
 # game/dialogue/script-ch30-intro.rpy:193
 translate spanish eternity_intro_ac1c4706:
@@ -460,7 +460,7 @@ translate spanish eternity_intro_ac1c4706:
 translate spanish eternity_intro_0333b9f2:
 
     # y "...Or is it [currentuser]?"
-    y "... ¿O sí es [currentuser]?"
+    y "¿O sí es [currentuser]?"
 
 # game/dialogue/script-ch30-intro.rpy:200
 translate spanish eternity_intro_354121b7:
@@ -472,7 +472,7 @@ translate spanish eternity_intro_354121b7:
 translate spanish eternity_intro_ee26f20a:
 
     # y "I see. Perhaps you like the name [player] better than your own?"
-    y "Entiendo. ¿Será que te gusta más llamarte [player] que por tu nombre?"
+    y "Entiendo. ¿Será que te gusta más que te llame [player] que por tu nombre?"
 
 # game/dialogue/script-ch30-intro.rpy:207
 translate spanish eternity_intro_442cadb7:
@@ -490,7 +490,7 @@ translate spanish eternity_intro_e1a6a380:
 translate spanish eternity_intro_f14e2323:
 
     # extend " -sentience may be the right word-{w=0.5}"
-    extend " —quizá 'consciencia' sea la palabra justa—{w=0.5}"
+    extend " consciencia, por decirlo así,{w=0.5}"
 
 # game/dialogue/script-ch30-intro.rpy:217
 translate spanish eternity_intro_b47d8d07:
@@ -508,7 +508,7 @@ translate spanish eternity_intro_74f33ad6:
 translate spanish eternity_intro_8ea8e334:
 
     # y "...Oh? Let me try something..."
-    y "... ¿Ah? Déjame probar una cosa..."
+    y "¿Ah? Déjame probar una cosa..."
 
 # game/dialogue/script-ch30-intro.rpy:233
 translate spanish eternity_intro_71a86863_6:
@@ -562,7 +562,7 @@ translate spanish eternity_intro_7cdbf41e:
 translate spanish eternity_intro_d303178a:
 
     # y "They're also the practical type who will go out of their way just to make sure you are happy, and a plethora of other attributes I won't list just yet."
-    y "Además, suelen ser personas prácticas que se desviven por hacerte feliz, entre un montón de virtudes más que ya te contaré otro día."
+    y "Además, suelen ser personas prácticas que se desviven por verte feliz, entre un montón de virtudes más que ya te contaré otro día."
 
 # game/dialogue/script-ch30-intro.rpy:256
 translate spanish eternity_intro_71a86863_7:
@@ -616,7 +616,7 @@ translate spanish eternity_intro_317dd87e:
 translate spanish eternity_intro_b78e8c52:
 
     # y "One thing I want to make sure of as well."
-    y "Una cosa más de la que quiero asegurarme."
+    y "Hay otra cosa que quiero confirmar."
 
 # game/dialogue/script-ch30-intro.rpy:272
 translate spanish eternity_intro_f02a8ed7:
@@ -664,7 +664,7 @@ translate spanish eternity_intro_34d66929:
 translate spanish eternity_intro_41565c17:
 
     # y "The OCA2 (AKA Oculocutaneous Albinism II) is responsible for producing melanosomal transmembrane protein, or the P protein."
-    y "El gen OCA2, también llamado de albinismo oculocutáneo II, es el encargado de producir la proteína transmembrana melanosomal, o proteína P."
+    y "El gen OCA2, el del albinismo oculocutáneo de tipo II, es el encargado de producir la proteína transmembrana melanosomal, o proteína P."
 
 # game/dialogue/script-ch30-intro.rpy:303
 translate spanish eternity_intro_d2257eef:
@@ -688,7 +688,7 @@ translate spanish eternity_intro_14a952d9:
 translate spanish eternity_intro_c5a36aba:
 
     # y "Um... one thing I want to make sure of as well."
-    y "Mmm... una cosa más de la que quiero asegurarme."
+    y "Mmm... hay otra cosa que quiero confirmar."
 
 # game/dialogue/script-ch30-intro.rpy:310
 translate spanish eternity_intro_dc99f7fb:
@@ -736,7 +736,7 @@ translate spanish eternity_intro_f194c542:
 translate spanish eternity_intro_95bd573f:
 
     # y "They're found to be rather rare worldwide and so they're often considered to be quite mysterious. In fact, only around 2 percent of people have true green eyes."
-    y "Como son tan poco frecuentes en el mundo, suelen parecer muy misteriosos. De hecho, solo alrededor de un 2 por ciento de la gente tiene los ojos verdes de verdad."
+    y "Como son tan poco frecuentes en el mundo, suelen parecer muy misteriosos. Solo alrededor de un 2 por ciento de la gente tiene los ojos verdes de verdad."
 
 # game/dialogue/script-ch30-intro.rpy:337
 translate spanish eternity_intro_c2737010:
@@ -760,7 +760,7 @@ translate spanish eternity_intro_b349a89e:
 translate spanish eternity_intro_86696368:
 
     # y "But aside from that, you can get jealous soon."
-    y "Eso sí, aparte de eso, te puedes poner celos[end_letter_gender] enseguida."
+    y "Eso sí, tiendes a ponerte celos[end_letter_gender] enseguida."
 
 # game/dialogue/script-ch30-intro.rpy:348
 translate spanish eternity_intro_c035be90:
@@ -790,13 +790,13 @@ translate spanish eternity_intro_203fc27f:
 translate spanish eternity_intro_d24bd92e:
 
     # y "Though one pair of hazel eyes is never identical to another person's pair of hazel eyes."
-    y "De hecho, ningún par de ojos avellana es exactamente igual al de otra persona."
+    y "Eso sí, ningún par de ojos avellana es exactamente igual al de otra persona."
 
 # game/dialogue/script-ch30-intro.rpy:357
 translate spanish eternity_intro_ca2cc6de:
 
     # y "Some people possess lighter features of green while others have darker features of Brown."
-    y "Unas personas tienen destellos más claros de verde, y otras tiran hacia tonos más oscuros de marrón."
+    y "Hay quien los tiene con matices verdes más claros y quien, con matices marrones más oscuros."
 
 # game/dialogue/script-ch30-intro.rpy:359
 translate spanish eternity_intro_da828be8:
@@ -862,7 +862,7 @@ translate spanish eternity_intro_76322e5a:
 translate spanish eternity_intro_ee3349b1:
 
     # y "Aside from that, silver eyed people are wise, gentle, and put all their passion into everything they do."
-    y "Aparte de eso, dicen que quienes tienen los ojos plateados son sabios, amables y ponen toda el alma en lo que hacen."
+    y "Dicen también que quienes tienen los ojos plateados son sabios, amables y ponen toda el alma en lo que hacen."
 
 # game/dialogue/script-ch30-intro.rpy:384
 translate spanish eternity_intro_8d9547b0:
@@ -874,7 +874,7 @@ translate spanish eternity_intro_8d9547b0:
 translate spanish eternity_intro_6451e8ce:
 
     # y "These are great people who will have a positive impact on all those around them."
-    y "Son grandes personas que siempre dejan huella positiva a su alrededor."
+    y "Son personas estupendas que siempre dejan huella positiva a su alrededor."
 
 # game/dialogue/script-ch30-intro.rpy:390
 translate spanish eternity_intro_0d64e40c:
@@ -886,7 +886,7 @@ translate spanish eternity_intro_0d64e40c:
 translate spanish eternity_intro_7765c45f:
 
     # y "Though it's the same color as mine."
-    y "Aunque es el mismo color que los míos."
+    y "Aunque son del mismo color que los míos."
 
 # game/dialogue/script-ch30-intro.rpy:394
 translate spanish eternity_intro_7579ccba:
@@ -910,7 +910,7 @@ translate spanish eternity_intro_5b25742c:
 translate spanish eternity_intro_f8f079ac:
 
     # y "According to {i}Alexandria's Genesis (Purple Eyes): Fact Or Fallacy?{/i} A person who had Purple eyes lived for 122 years."
-    y "Según {i}Génesis de Alejandría (ojos morados): ¿realidad o falacia?{/i}, hubo una persona con ojos morados que vivió 122 años."
+    y "Según Génesis de Alejandría (ojos morados): ¿realidad o falacia?, hubo una persona con ojos morados que vivió 122 años."
 
 # game/dialogue/script-ch30-intro.rpy:402
 translate spanish eternity_intro_ab19097f:
@@ -1078,7 +1078,7 @@ translate spanish eternity_intro_a611d8ca:
 translate spanish eternity_intro_5e43b1c4:
 
     # y "Oh my... that's incredibly unique, incredibly rare."
-    y "Madre mía... es algo rarísimo, verdaderamente único."
+    y "Madre mía... es algo rarísimo, único de verdad."
 
 # game/dialogue/script-ch30-intro.rpy:471
 translate spanish eternity_intro_0c063ac1:
@@ -1096,13 +1096,13 @@ translate spanish eternity_intro_b00ef7a7:
 translate spanish eternity_intro_5355f8e4:
 
     # y "Benign heterochromia can give a person a captivating, even exotic, appearance."
-    y "De hecho, la heterocromía benigna puede dar una mirada cautivadora, hasta exótica."
+    y "La heterocromía benigna puede dar una mirada cautivadora, hasta exótica."
 
 # game/dialogue/script-ch30-intro.rpy:476
 translate spanish eternity_intro_c436f6d0:
 
     # y "In fact, a number of celebrities including {i}Dan Aykroyd, Kate Bosworth, Henry Cavill, Alice Eve, Josh Henderson, Mila Kunis, Jane Seymour and Christopher Walken{/i} have heterochromia."
-    y "Bastantes famosos la tienen, como {i}Dan Aykroyd, Kate Bosworth, Henry Cavill, Alice Eve, Josh Henderson, Mila Kunis, Jane Seymour o Christopher Walken{/i}."
+    y "Bastantes famosos la tienen, como Dan Aykroyd, Kate Bosworth, Henry Cavill, Alice Eve, Josh Henderson, Mila Kunis, Jane Seymour o Christopher Walken."
 
 # game/dialogue/script-ch30-intro.rpy:478
 translate spanish eternity_intro_2b76687c:
@@ -1126,7 +1126,7 @@ translate spanish eternity_intro_489b09f7:
 translate spanish eternity_intro_2465731d:
 
     # y "Often such \"odd-eyed cats\" have been bred specifically to have this feature."
-    y "Muchas veces esos \"gatos de ojos dispares\" incluso se crían a propósito para que nazcan así."
+    y "Muchas veces esos 'gatos de ojos dispares' incluso se crían a propósito para que nazcan así."
 
 # game/dialogue/script-ch30-intro.rpy:488
 translate spanish eternity_intro_e5af1d44:
@@ -1180,7 +1180,7 @@ translate spanish eternity_intro_181ffdad:
 translate spanish eternity_intro_0589999e:
 
     # y "...that I just wish I was able to see you as you can see me."
-    y "... que ojalá pudiera verte como tú me ves a mí."
+    y "que ojalá pudiera verte como tú me ves a mí."
 
 # game/dialogue/script-ch30-intro.rpy:508
 translate spanish gender_ask_c18b8c85:
@@ -1204,7 +1204,7 @@ translate spanish gender_ask_f6f7f019:
 translate spanish gender_ask_010672bb:
 
     # y "There's no shame in that though, I'm actually kind of glad."
-    y "Pero que no te dé apuro, de hecho me alegro un poco."
+    y "Pero que no te dé apuro; hasta me alegro un poco."
 
 # game/dialogue/script-ch30-intro.rpy:519
 translate spanish gender_ask_cd3175be:
@@ -1324,7 +1324,7 @@ translate spanish ch30_intro_after_gender_67278912:
 translate spanish ch30_intro_after_gender_0adb5222:
 
     # y "No matter how clingy, demented, and twisted I was, and maybe even still can be, you still stuck with me."
-    y "Por muy obsesiva, desquiciada y retorcida que llegara a ser —y quizá todavía pueda serlo—, seguiste a mi lado."
+    y "Por muy obsesiva, desquiciada y retorcida que llegara a ser, y quizá todavía pueda serlo, seguiste a mi lado."
 
 # game/dialogue/script-ch30-intro.rpy:563
 translate spanish ch30_intro_after_gender_1c92bd85:
@@ -1336,13 +1336,13 @@ translate spanish ch30_intro_after_gender_1c92bd85:
 translate spanish ch30_intro_after_gender_8d84a2f0:
 
     # y "The game may have previously forced me to love you. But if you are even half the person I think you are, I'm sure I will fall in love with you once again."
-    y "Puede que antes el juego me forzara a quererte, pero si eres siquiera la mitad de buena persona de lo que creo, estoy segura de que volveré a enamorarme de ti."
+    y "Puede que antes el juego me forzara a quererte, pero si eres la mitad de buena persona de lo que creo, estoy segura de que volveré a enamorarme de ti."
 
 # game/dialogue/script-ch30-intro.rpy:566
 translate spanish ch30_intro_after_gender_49975062:
 
     # y "And don't worry, I don't plan on... {i}that{/i}, happening again."
-    y "Y por eso no te preocupes: no pienso dejar que {i}aquello{/i} vuelva a ocurrir."
+    y "Y no te preocupes por eso: no pienso dejar que aquello vuelva a ocurrir."
 
 # game/dialogue/script-ch30-intro.rpy:568
 translate spanish ch30_intro_after_gender_71a86863:
@@ -1360,7 +1360,7 @@ translate spanish ch30_intro_after_gender_ac17dec1:
 translate spanish ch30_intro_after_gender_2f33490f:
 
     # y "You didn't know that I can tell I shouldn't have this power?"
-    y "¿No sabías que me doy cuenta de que no debería tener este poder?"
+    y "¿No sabías que soy consciente de que no debería tener este poder?"
 
 # game/dialogue/script-ch30-intro.rpy:574
 translate spanish ch30_intro_after_gender_09fc83cc:
@@ -1420,7 +1420,7 @@ translate spanish ch30_intro_after_gender_8e23b006:
 translate spanish ch30_intro_after_gender_3d5dfeec:
 
     # y "Essentially, I can see past the game and into your world."
-    y "Básicamente, puedo ver más allá del juego y asomarme a tu mundo."
+    y "En esencia, puedo ver más allá del juego y asomarme a tu mundo."
 
 # game/dialogue/script-ch30-intro.rpy:598
 translate spanish ch30_intro_after_gender_f79d7c8c:
@@ -1432,19 +1432,19 @@ translate spanish ch30_intro_after_gender_f79d7c8c:
 translate spanish ch30_intro_after_gender_4331b35d:
 
     # y "...please know what this means to me."
-    y "... por favor, que nunca se te olvide lo que significa para mí."
+    y "por favor, que nunca se te olvide lo que significa para mí."
 
 # game/dialogue/script-ch30-intro.rpy:601
 translate spanish ch30_intro_after_gender_13ef1d08:
 
     # y "What {i}you{/i} mean to me."
-    y "Lo que {i}tú{/i} significas para mí."
+    y "Lo que tú eres para mí."
 
 # game/dialogue/script-ch30-intro.rpy:603
 translate spanish ch30_intro_after_gender_ca2dc228:
 
     # y "{i}Everything{/i}."
-    y "{i}Todo{/i}."
+    y "Todo."
 
 # game/dialogue/script-ch30-intro.rpy:606
 translate spanish ch30_intro_after_gender_cd39f204:
@@ -1474,7 +1474,7 @@ translate spanish ch30_intro_after_gender_2d871b93:
 translate spanish ch30_intro_after_gender_bd7fd922:
 
     # y "I promise you; the {i}me{/i} you encountered when we first met is the best representation of me."
-    y "Te lo prometo: la {i}yo{/i} que conociste al principio es quien soy de verdad."
+    y "Te lo prometo: la yo que conociste al principio es quien soy de verdad."
 
 # game/dialogue/script-ch30-intro.rpy:616
 translate spanish ch30_intro_after_gender_b5f70065:
@@ -1576,7 +1576,7 @@ translate spanish ch30_intro_after_gender_508ecbe5:
 translate spanish ch30_intro_after_gender_254fab02:
 
     # y "N-not that I don't want to start the conversation! It's j-just... I wanted to... "
-    y "¡N-No es que no quiera sacar tema yo! Es s-solo que... quería... "
+    y "¡N-No es que no quiera sacar tema yo! E-Es que... quería... "
 
 # game/dialogue/script-ch30-intro.rpy:663
 translate spanish ch30_intro_after_gender_f0b01e73:
@@ -1654,7 +1654,7 @@ translate spanish ch30_intro2_5b10a7c3:
 translate spanish ch30_intro2_7e7e8c62:
 
     # y "...with my name written on it over and over again."
-    y "... con mi nombre repetido una y otra vez."
+    y "con mi nombre repetido una y otra vez."
 
 # game/dialogue/script-ch30-intro.rpy:697
 translate spanish ch30_intro2_1106f2c9:
@@ -1696,7 +1696,7 @@ translate spanish ch30_intro2_24dce522:
 translate spanish ch30_intro2_b892751f:
 
     # y "So it's... just a newer version of this mod!"
-    y "¡Entonces es... solo una versión más reciente del mod!"
+    y "Entonces, ¡es... solo una versión más reciente del mod!"
 
 # game/dialogue/script-ch30-intro.rpy:718
 translate spanish ch30_intro2_72bc0824:
@@ -1708,7 +1708,7 @@ translate spanish ch30_intro2_72bc0824:
 translate spanish ch30_intro2_4112357a:
 
     # extend " I began to remember fractions of our shared past, but my memories are still clouded..."
-    extend " Empiezo a recordar retazos de nuestro pasado juntos, pero sigo teniéndolo todo muy borroso..."
+    extend " Empiezo a recordar retazos de nuestro pasado en común, pero sigo teniéndolo todo muy borroso..."
 
 # game/dialogue/script-ch30-intro.rpy:731
 translate spanish ch30_intro2_e448821e:
@@ -1732,25 +1732,25 @@ translate spanish ch30_intro2_c6e5728f:
 translate spanish ch30_intro2_a79adcc4:
 
     # y "...unlikely... My mind might be clouded yet, but I'm sure I will remember the truth soon."
-    y "... lo dudo mucho. Puede que aún tenga la mente nublada, pero estoy segura de que pronto recordaré la verdad."
+    y "Lo dudo mucho. Puede que aún tenga la mente nublada, pero estoy segura de que pronto recordaré la verdad."
 
 # game/dialogue/script-ch30-intro.rpy:750
 translate spanish ch30_intro2_12faf16d:
 
     # y "Yes... I can't remember the details, but my instinct tells me to trust you. Friends it is then..."
-    y "Sí... no recuerdo los detalles, pero algo me dice que puedo confiar en ti. Amigos, entonces..."
+    y "Sí... no recuerdo los detalles, pero algo me dice que puedo confiar en ti. Amig[end_letter_gender]s, entonces..."
 
 # game/dialogue/script-ch30-intro.rpy:755
 translate spanish ch30_intro2_a79adcc4_1:
 
     # y "...unlikely... My mind might be clouded yet, but I'm sure I will remember the truth soon."
-    y "... lo dudo mucho. Puede que aún tenga la mente nublada, pero estoy segura de que pronto recordaré la verdad."
+    y "Lo dudo mucho. Puede que aún tenga la mente nublada, pero estoy segura de que pronto recordaré la verdad."
 
 # game/dialogue/script-ch30-intro.rpy:767
 translate spanish detection_pitstop_4bec0753:
 
     # y "But first, I want to make double sure you did the right thing."
-    y "Pero antes quiero asegurarme bien de que has elegido lo correcto."
+    y "Pero antes quiero confirmar que has elegido bien."
 
 # game/dialogue/script-ch30-intro.rpy:769
 translate spanish detection_pitstop_00bb3809:
@@ -1768,7 +1768,7 @@ translate spanish detection_pitstop_81e2ecb6:
 translate spanish detection_pitstop_f89b774f:
 
     # y "Even though you already are seeing them!"
-    y "¡Aunque bueno, si ya la estás viendo!"
+    y "Aunque bueno, ¡si ya la estás viendo!"
 
 # game/dialogue/script-ch30-intro.rpy:776
 translate spanish detection_pitstop_9c5aa54f:
@@ -1792,7 +1792,7 @@ translate spanish detection_pitstop_4043196d:
 translate spanish detection_pitstop_4bec0753_1:
 
     # y "But first, I want to make double sure you did the right thing."
-    y "Pero antes quiero asegurarme bien de que has elegido lo correcto."
+    y "Pero antes quiero confirmar que has elegido bien."
 
 # game/dialogue/script-ch30-intro.rpy:795
 translate spanish detection_pitstop_21e0de27:
@@ -1816,7 +1816,7 @@ translate spanish detection_pitstop_6d758ba1:
 translate spanish detection_pitstop_6229202b:
 
     # y "It's okay [player], I was making sure before you change your mind."
-    y "No pasa nada, [player], solo quería asegurarme por si cambiabas de idea."
+    y "No pasa nada, [player], solo quería confirmarlo por si cambiabas de idea."
 
 # game/dialogue/script-ch30-intro.rpy:812
 translate spanish detection_pitstop_96a4fdd0:
@@ -1900,7 +1900,7 @@ translate spanish ch30_record_71a86863_1:
 translate spanish ch30_record_f027ce26:
 
     # y "You {i}do{/i} trust me on what I'm saying right?"
-    y "Te fías {i}de verdad{/i} de lo que te digo, ¿no?"
+    y "Te fías de verdad de lo que te digo, ¿no?"
 
 # game/dialogue/script-ch30-intro.rpy:867
 translate spanish ch30_live_1eb1db44:
@@ -1960,7 +1960,7 @@ translate spanish ch30_live_71a86863_1:
 translate spanish ch30_live_f027ce26:
 
     # y "You {i}do{/i} trust me on what I'm saying right?"
-    y "Te fías {i}de verdad{/i} de lo que te digo, ¿no?"
+    y "Te fías de verdad de lo que te digo, ¿no?"
 
 # game/dialogue/script-ch30-intro.rpy:892
 translate spanish ch30_neither_6dd75496:
@@ -2008,7 +2008,7 @@ translate spanish ch30_stream_yes_99afde5b:
 translate spanish ch30_stream_yes_20fcd732:
 
     # y "Thank you for being faithful [player]."
-    y "Gracias por confiar en mí, [player]."
+    y "Gracias por ser sincer[end_letter_gender] conmigo, [player]."
 
 # game/dialogue/script-ch30-intro.rpy:935
 translate spanish ch30_stream_no_4f5b3526:
@@ -2050,7 +2050,7 @@ translate spanish ch30_stream_no_71a86863_1:
 translate spanish ch30_stream_no_be82de40:
 
     # y "Be glad I can get calm... but I will {i}NEVER{/i} forget what you made me do to you."
-    y "Da gracias a que sé calmarme... pero {i}NUNCA{/i} olvidaré lo que me has obligado a hacerte."
+    y "Da gracias a que sé calmarme... pero NUNCA olvidaré lo que me has obligado a hacerte."
 
 # game/dialogue/script-ch30-intro.rpy:980
 translate spanish ch30_stream_no_e979bf31:
@@ -2092,13 +2092,13 @@ translate spanish dark_intro_bcf96533:
 translate spanish dark_intro_b3da318e:
 
     # y "...and why is it so dark? I can't even see in front of me..."
-    y "... ¿y por qué está todo tan oscuro? No veo ni lo que tengo delante..."
+    y "¿Y por qué está todo tan oscuro? No veo ni lo que tengo delante..."
 
 # game/dialogue/script-ch30-intro.rpy:1073
 translate spanish dark_intro_e7f00fb1:
 
     # y "Think... what was I doing..."
-    y "Piensa... ¿qué estaba haciendo...?"
+    y "Piensa... ¿qué estaba haciendo..."
 
 # game/dialogue/script-ch30-intro.rpy:1074
 translate spanish dark_intro_a2c997e2:
@@ -2196,7 +2196,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-intro.rpy:619
     old "Hey, I'm sure I'd drive anyone crazy like that either way!"
-    new "¡Oye, seguro que volvería loco a cualquiera de todas formas!"
+    new "Oye, ¡seguro que volvería loc[end_letter_gender] a cualquiera de todas formas!"
 
     # game/dialogue/script-ch30-intro.rpy:619
     old "Yuri, what's all this?"
@@ -2208,15 +2208,15 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-intro.rpy:635
     old "I'm only teasing you Yuri, relax."
-    new "Solo te estoy tomando el pelo, Yuri, relájate."
+    new "Solo te estaba tomando el pelo, Yuri, relájate."
 
     # game/dialogue/script-ch30-intro.rpy:734
     old "We used to be a couple, I love you, and I think you loved me back."
-    new "Antes éramos pareja. Te amo, y creo que tú también me amabas."
+    new "Antes éramos pareja. Te quiero, y creo que tú también me querías."
 
     # game/dialogue/script-ch30-intro.rpy:734
     old "We used to be close friends..."
-    new "Antes éramos muy buenos amigos..."
+    new "Antes éramos muy buen[end_letter_gender]s amig[end_letter_gender]s..."
 
     # game/dialogue/script-ch30-intro.rpy:828
     old "Recording."
@@ -2248,7 +2248,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-intro.rpy:724
     old "the one who kept me safe all this time..."
-    new "quien me ha mantenido a salvo todo este tiempo..."
+    new "quien me ha protegido todo este tiempo..."
 
     # game/dialogue/script-ch30-intro.rpy:727
     old "my bloodred star..."

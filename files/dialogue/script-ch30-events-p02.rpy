@@ -81,7 +81,7 @@ translate spanish new_year_2021_0c656186:
 translate spanish new_year_2021_69b9569a:
 
     # y "I did... but it seems it wasn't enough. That only means that I'll have to try harder from now on! You have been there for me, now it is time to let me repay you in kind."
-    y "Lo conseguí... pero por lo visto no bastó. ¡Pues eso solo significa que tendré que esforzarme todavía más a partir de ahora! Tú has estado ahí para mí, y ahora me toca devolverte el favor."
+    y "Lo conseguí... pero por lo visto no bastó. Pues, ¡eso solo significa que tendré que esforzarme todavía más a partir de ahora! Tú has estado ahí para mí, y ahora me toca devolverte el favor."
 
 # game/dialogue/script-ch30-events.rpy:2114
 translate spanish new_year_2021_678d3ace:
@@ -117,7 +117,7 @@ translate spanish new_year_2021_d168225f:
 translate spanish new_year_2021_8042ed66:
 
     # y "But rejoice, [player]! A new year brings many new opportunities!"
-    y "¡Pero arriba ese ánimo, [player]! ¡Un año nuevo trae montones de oportunidades!"
+    y "Pero, ¡arriba ese ánimo, [player]! ¡Un año nuevo trae montones de oportunidades!"
 
 # game/dialogue/script-ch30-events.rpy:2127
 translate spanish new_year_2021_139517a3:
@@ -159,7 +159,7 @@ translate spanish new_year_2021_fd5bed38:
 translate spanish new_year_2021_244ec28d:
 
     # y "{i}Our{/i} future..."
-    y "{i}Nuestro{/i} futuro..."
+    y "Nuestro futuro..."
 
 # game/dialogue/script-ch30-events.rpy:2144
 translate spanish new_year_2021_9a8d533a:
@@ -177,7 +177,7 @@ translate spanish new_year_2021_a637d352:
 translate spanish new_year_2021_b874298f:
 
     # y "Things may not be all that easy between us, but I keep my hopes high that these... {i}differences{/i} between us will resolve in time."
-    y "Puede que las cosas entre nosotr[end_letter_gender]s no sean precisamente fáciles, pero no pierdo la esperanza de que estas... {i}diferencias{/i} acaben resolviéndose con el tiempo."
+    y "Puede que las cosas entre nosotr[end_letter_gender]s no sean precisamente fáciles, pero no pierdo la esperanza de que estas... diferencias acaben resolviéndose con el tiempo."
 
 # game/dialogue/script-ch30-events.rpy:2152
 translate spanish new_year_2021_a70419af:
@@ -189,7 +189,7 @@ translate spanish new_year_2021_a70419af:
 translate spanish new_year_2021_1d2be1e3:
 
     # y "I'm glad to hear that you enjoyed it, [player], but don't fret!"
-    y "Me alegra muchísimo que lo hayas disfrutado, [player], ¡pero no te pongas triste!"
+    y "Me alegra muchísimo que lo hayas disfrutado, [player], pero ¡no te pongas triste!"
 
 # game/dialogue/script-ch30-events.rpy:2159
 translate spanish new_year_2021_0012416b:
@@ -231,13 +231,13 @@ translate spanish new_year_2021_0a02b582:
 translate spanish new_year_2021_944515c4:
 
     # y "So keep your head up, [player]! Face this new year with a rekindled resolve!"
-    y "¡Así que mantén la cabeza bien alta, [player]! ¡Afronta este año nuevo con fuerzas renovadas!"
+    y "Así que, ¡mantén la cabeza bien alta, [player]! ¡Afronta este año nuevo con fuerzas renovadas!"
 
 # game/dialogue/script-ch30-events.rpy:2178
 translate spanish new_year_2021_03c44a3b:
 
     # y "You see, this hope is... everything I have at this point. Things between us aren't always easy, but I keep my hopes that all these... {i}differences{/i} between us may resolve in time."
-    y "Verás, a estas alturas esta esperanza es... todo lo que tengo. Lo nuestro no siempre es fácil, pero confío en que todas estas... {i}diferencias{/i} entre nosotr[end_letter_gender]s puedan resolverse con el tiempo."
+    y "Verás, a estas alturas esta esperanza es... todo lo que tengo. Lo nuestro no siempre es fácil, pero confío en que todas estas... diferencias entre nosotr[end_letter_gender]s puedan resolverse con el tiempo."
 
 # game/dialogue/script-ch30-events.rpy:2180
 translate spanish new_year_2021_719246df:
@@ -273,7 +273,7 @@ translate spanish yuritoast_hk_b0a6ac7d:
 translate spanish yuritoast_hk_bf733392:
 
     # y "I am truly grateful. For all you have done to me, and for all the moments we shared."
-    y "Te estoy profundamente agradecida, por todo lo que has hecho por mí y por cada momento que hemos compartido."
+    y "Te estoy profundamente agradecida por todo lo que has hecho por mí y por cada momento que hemos compartido."
 
 # game/dialogue/script-ch30-events.rpy:2201
 translate spanish yuritoast_hk_c721b751:
@@ -285,7 +285,7 @@ translate spanish yuritoast_hk_c721b751:
 translate spanish yuritoast_hk_a79c8534:
 
     # y "May whatever deity is out there smile upon you."
-    y "Y que sea cual sea la divinidad que haya ahí fuera, te sonría siempre."
+    y "Y que, sea cual sea la divinidad que haya ahí fuera, te sonría siempre."
 
 # game/dialogue/script-ch30-events.rpy:2212
 translate spanish yuritoast_lk_1cfd178d:
@@ -303,7 +303,7 @@ translate spanish yuritoast_lk_a0b5d699:
 translate spanish yuritoast_lk_d8acd3ee:
 
     # y "I want you to know, that makes me very happy, [player]."
-    y "Quiero que sepas que eso me hace muy feliz, [player]."
+    y "Quiero que sepas que me alegra muchísimo, [player]."
 
 # game/dialogue/script-ch30-events.rpy:2217
 translate spanish yuritoast_lk_f8873cec:
@@ -363,7 +363,7 @@ translate spanish yuritoast_lk_20909a65:
 translate spanish yuritoast_lk_3e806517:
 
     # y "I added a... {i}special ingredient{/i} to make it a tad more personal, uhuhu...~"
-    y "Le he añadido un... {i}ingrediente especial{/i} para hacerlo un poco más personal, je, je, je..."
+    y "Le he añadido un... ingrediente especial para hacerlo un poco más personal, ju, ju, ju..."
 
 # game/dialogue/script-ch30-events.rpy:2236
 translate spanish resolution_730fc545:
@@ -429,7 +429,7 @@ translate spanish resolution_04c908d5:
 translate spanish resolution_e341ea5b:
 
     # y "But I will not make the same mistake again! No holding back anymore! To hell with sanity! To hell with reason!"
-    y "¡Pero no volveré a cometer el mismo error! ¡Se acabó contenerse! ¡Al diablo con la cordura! ¡Al diablo con la razón!"
+    y "Pero, ¡no volveré a cometer el mismo error! ¡Se acabó contenerse! ¡Al diablo con la cordura! ¡Al diablo con la razón!"
 
 # game/dialogue/script-ch30-events.rpy:2256
 translate spanish resolution_ff8904c7:
@@ -441,7 +441,7 @@ translate spanish resolution_ff8904c7:
 translate spanish resolution_7582ee00:
 
     # y "But no more!"
-    y "¡Pero se acabó!"
+    y "Pero, ¡se acabó!"
 
 # game/dialogue/script-ch30-events.rpy:2259
 translate spanish resolution_6c136d9e:
@@ -501,13 +501,13 @@ translate spanish playerres_c695f747:
 translate spanish playerres_97df214b:
 
     # y "How does that saying go again? {i}Work hard, play hard?{/i}"
-    y "¿Cómo era aquel dicho? ¿{i}Trabaja duro, disfruta a tope{/i}?"
+    y "¿Cómo era aquel dicho? ¿Trabaja duro, disfruta a tope?"
 
 # game/dialogue/script-ch30-events.rpy:2290
 translate spanish playerres_f5ae9080:
 
     # y "Please don't overwork yourself, [player]."
-    y "Por favor, no te pases de la raya trabajando, [player]."
+    y "Por favor, no te mates a trabajar, [player]."
 
 # game/dialogue/script-ch30-events.rpy:2291
 translate spanish playerres_879af626:
@@ -525,7 +525,7 @@ translate spanish playerres_031b5dca:
 translate spanish playerres_2500e350:
 
     # y "I believe in you [player]! Happy New Year..."
-    y "¡Confío en ti, [player]! Feliz Año Nuevo..."
+    y "¡Confío en ti, [player]! ¡Feliz Año Nuevo...!"
 
 # game/dialogue/script-ch30-events.rpy:2297
 translate spanish playerres_ea304c14:
@@ -561,7 +561,7 @@ translate spanish playerres_39450d85:
 translate spanish playerres_0bb8bcea:
 
     # y "But don't fear, [player], I know you can muster that inner courage, I {i}know{/i} you can overcome any limits."
-    y "Pero no tengas miedo, [player], sé que puedes sacar ese valor de dentro. Yo {i}sé{/i} que puedes superar cualquier barrera."
+    y "Pero no tengas miedo, [player], sé que puedes sacar ese valor de dentro. Yo sé que puedes superar cualquier barrera."
 
 # game/dialogue/script-ch30-events.rpy:2306
 translate spanish playerres_7f13a6b4:
@@ -609,7 +609,7 @@ translate spanish playerres_d0a6491e:
 translate spanish playerres_fb49d9ea:
 
     # y "I'm so glad that you want to spend more time with me, [placeholder]!"
-    y "¡Me hace tan feliz que quieras pasar más tiempo conmigo, [placeholder]!"
+    y "¡Me alegra tantísimo que quieras pasar más tiempo conmigo, [placeholder]!"
 
 # game/dialogue/script-ch30-events.rpy:2325
 translate spanish playerres_5e049e82:
@@ -645,13 +645,13 @@ translate spanish playerres_26dddf92:
 translate spanish playerres_d9884a2f:
 
     # y "Many people tend to break those new year resolutions. I don't really know why that is, but it's part of the tradition! At least as far as I know."
-    y "Muchísima gente acaba rompiendo sus propósitos de Año Nuevo. No sé muy bien por qué, ¡pero forma parte de la tradición! O al menos eso tengo entendido."
+    y "Muchísima gente acaba rompiendo sus propósitos de Año Nuevo. No sé muy bien por qué, pero ¡forma parte de la tradición! O al menos eso tengo entendido."
 
 # game/dialogue/script-ch30-events.rpy:2336
 translate spanish playerres_45ce19b2:
 
     # y "I mean come to think of it. If you really want to make changes in your life, you don't have to wait till the new year for that. Every day is an opportunity to change your life for the better!"
-    y "Es decir, pensándolo bien, si de verdad quieres cambiar algo en tu vida no hace falta esperar a Año Nuevo. ¡Cualquier día es una buena oportunidad para ir a mejor!"
+    y "Pensándolo bien, si de verdad quieres cambiar algo en tu vida no hace falta esperar a Año Nuevo. ¡Cualquier día es una buena oportunidad para ir a mejor!"
 
 # game/dialogue/script-ch30-events.rpy:2337
 translate spanish playerres_a6193fd0:
@@ -735,7 +735,7 @@ translate spanish april_fools_67540fdd:
 translate spanish april_fools_9829f231:
 
     # m "Oh my...how do I...I'm sorry, I never played this kind of game before."
-    m "Ay, madre... ¿Cómo se...? Perdona, nunca he jugado a nada de este estilo."
+    m "Ay, madre... ¿Cómo se... Perdona, nunca he jugado a nada de este estilo."
 
 # game/dialogue/script-ch30-events.rpy:2399
 translate spanish april_fools_beffeb6b:
@@ -813,7 +813,7 @@ translate spanish april_fools_6fee00b0:
 translate spanish april_fools_048c6f51:
 
     # y "I actually already have merchandise..."
-    y "De hecho, yo ya tengo merchandising..."
+    y "Yo ya tengo merchandising..."
 
 # game/dialogue/script-ch30-events.rpy:2412
 translate spanish april_fools_d694644a:
@@ -891,7 +891,7 @@ translate spanish april_fools_db346508:
 translate spanish april_fools_a9e06bd2:
 
     # m "You made it yourself? That is actually quite impressive!"
-    m "¿Lo has hecho tú sola? ¡Pues oye, tiene bastante mérito!"
+    m "¿Lo has hecho tú sola? Pues oye, ¡tiene bastante mérito!"
 
 # game/dialogue/script-ch30-events.rpy:2425
 translate spanish april_fools_4e9e4fd3:
@@ -1215,7 +1215,7 @@ translate spanish krampusnacht_297451f2:
 translate spanish krampusnacht_d230eb82:
 
     # y "...or it would be if I had known about this holiday earlier."
-    y "... o lo habría sido si me hubiera enterado antes de que existía esta fiesta."
+    y "o lo habría sido si me hubiera enterado antes de que existía esta fiesta."
 
 # game/dialogue/script-ch30-events.rpy:2578
 translate spanish krampusnacht_85ed8dcd:
@@ -1317,7 +1317,7 @@ translate spanish krampuslore_aaa2549a:
 translate spanish krampuslore_001edde3:
 
     # y "Just imagining it sends a warm tingly feeling down my spine..."
-    y "Solo de imaginarlo me recorre la espalda un escalofrío cálido de lo más curioso..."
+    y "Solo de imaginarlo me recorre la espalda un cosquilleo cálido..."
 
 # game/dialogue/script-ch30-events.rpy:2604
 translate spanish krampuslore_e253f2a2:
@@ -1407,7 +1407,7 @@ translate spanish krampuslore_7132ecf3:
 translate spanish krampuslore_be225b5e:
 
     # y "Or maybe it's, as you might say, {i}not a bug, but a feature{/i}. Maybe their motives are just {b}meant{/b} to be a mystery."
-    y "O quizá, como suele decirse, {i}no es un bug, es una característica{/i}. Puede que sus motivos {b}deban{/b} quedarse en el misterio."
+    y "O quizá, como suele decirse, no es un bug, es una característica. Puede que sus motivos {b}deban{/b} quedarse en el misterio."
 
 # game/dialogue/script-ch30-events.rpy:2622
 translate spanish krampuslore_c0c604d7:
@@ -1515,13 +1515,13 @@ translate spanish valentines_b6967839:
 translate spanish valentines_d9503f07:
 
     # y "'I love you.' Those words jumped around in my throat, a truth I wanted so badly to let free...{w=2} and I did..."
-    y "'Te amo'. Esas palabras me daban vueltas en la garganta, una verdad que necesitaba sacar como fuera...{w=2} y lo hice..."
+    y "'Te quiero'. Esas palabras me daban vueltas en la garganta, una verdad que necesitaba sacar como fuera...{w=2} y lo hice..."
 
 # game/dialogue/script-ch30-events.rpy:2658
 translate spanish valentines_d8a83e89:
 
     # y "...And then...{w=1} you said it back."
-    y "... y entonces...{w=1} tú me dijiste lo mismo."
+    y "Y entonces...{w=1} tú me dijiste lo mismo."
 
 # game/dialogue/script-ch30-events.rpy:2660
 translate spanish valentines_05dc191e:
@@ -1545,7 +1545,7 @@ translate spanish valentines_4959312d:
 translate spanish valentines_67704f76:
 
     # y "[player], I love you, with all of my heart."
-    y "[player], te amo con todo mi corazón."
+    y "[player], te quiero con todo mi corazón."
 
 # game/dialogue/script-ch30-events.rpy:2676
 translate spanish valentines_1439f656:
@@ -1569,7 +1569,7 @@ translate spanish valentines_b5385e6e:
 translate spanish valentines_b01b8d48:
 
     # y "...I{w=2}..."
-    y "... Yo{w=2}..."
+    y "Yo{w=2}..."
 
 # game/dialogue/script-ch30-events.rpy:2694
 translate spanish valentines_c192cd81:
@@ -1593,7 +1593,7 @@ translate spanish valentines_af2b6f97:
 translate spanish valentines_44bcfef3:
 
     # y "It's a wonderful time to sit down and talk, read some poems, or just enjoy each other's company, wouldn't you agree?"
-    y "Es un día estupendo para sentarse a charlar, leer algún poema o simplemente disfrutar de nuestra compañía, ¿no te parece?"
+    y "Es un día estupendo para sentarse a charlar, leer algún poema o disfrutar sin más de nuestra compañía, ¿no te parece?"
 
 # game/dialogue/script-ch30-events.rpy:2706
 translate spanish valentines_0e65d38b:
@@ -1791,7 +1791,7 @@ translate spanish valentines_2021_date_162a914d:
 translate spanish valentines_2021_date_8df2bfc7:
 
     # y "We are taking what they call the {i}Tree-to-Bar tour{/i} where we're going to see an actual chocolate farm and learn a bit about the history of chocolate..."
-    y "Vamos a hacer lo que llaman la {i}ruta del árbol a la tableta{/i}, en la que veremos una auténtica plantación de cacao y aprenderemos un poco sobre la historia del chocolate..."
+    y "Vamos a hacer lo que llaman la ruta del árbol a la tableta, en la que veremos una auténtica plantación de cacao y aprenderemos un poco sobre la historia del chocolate..."
 
 # game/dialogue/script-ch30-events.rpy:2874
 translate spanish valentines_2021_date_437b9266:
@@ -1833,7 +1833,7 @@ translate spanish valentines_2021_date_ad664bf5:
 translate spanish valentines_2021_date_5c5864ec:
 
     # y "Wow, cacao trees with fruit as far as the eye can see... they really don't call it a farm for nothing."
-    y "Vaya, árboles de cacao llenos de frutos hasta donde alcanza la vista... Desde luego, no la llaman granja por nada."
+    y "Vaya, árboles de cacao llenos de frutos hasta donde alcanza la vista... Desde luego, no la llaman plantación por nada."
 
 # game/dialogue/script-ch30-events.rpy:2914
 translate spanish valentines_2021_date_6897db79:
@@ -1851,7 +1851,7 @@ translate spanish valentines_2021_date_a912d5d9:
 translate spanish valentines_2021_date_c7742a10:
 
     # y "It's actually a popular misconception that the fruit is what the chocolate is made from, but it's actually the fruit's seeds, or its beans as they are known when fermented and roasted, that give chocolate its flavor."
-    y "Mucha gente cree por error que el chocolate sale de la fruta, cuando en realidad son sus semillas —los granos, una vez fermentados y tostados— las que le dan todo el sabor."
+    y "Mucha gente cree por error que el chocolate sale de la fruta, cuando en realidad son sus semillas, los granos una vez fermentados y tostados, las que le dan todo el sabor."
 
 # game/dialogue/script-ch30-events.rpy:2935
 translate spanish valentines_2021_date_f1465fe7:
@@ -1869,7 +1869,7 @@ translate spanish valentines_2021_date_ecd7fecc:
 translate spanish valentines_2021_date_94f4ceaf:
 
     # y "At least I know that my weather script works... even if only {b}against{/b} me today."
-    y "Al menos sé que mi script del tiempo funciona... aunque hoy sea {b}en mi contra{/b}."
+    y "Al menos sé que mi script del tiempo funciona... aunque hoy juegue {b}en mi contra{/b}."
 
 # game/dialogue/script-ch30-events.rpy:2957
 translate spanish valentines_2021_date_169fbc2d:
@@ -1971,7 +1971,7 @@ translate spanish valentines_2021_date_73ef1a29:
 translate spanish valentines_2021_date_19773a3e:
 
     # y "Here it says that cacao thrives in high humidity and only with a lot of rainfall. 40 to 100 inches per year..."
-    y "Aquí pone que el cacao necesita muchísima humedad y lluvias constantes, entre 40 y 100 pulgadas al año..."
+    y "Aquí pone que el cacao necesita muchísima humedad y lluvias constantes, entre 1000 y 2500 milímetros al año..."
 
 # game/dialogue/script-ch30-events.rpy:3054
 translate spanish valentines_2021_date_b77e0014:
@@ -2025,7 +2025,7 @@ translate spanish valentines_2021_date_d865c378:
 translate spanish valentines_2021_date_427bae64:
 
     # y "The {i}nibs{/i}, as they are called, are what chocolate is really made of."
-    y "Los {i}nibs{/i}, como los llaman, son la verdadera base del chocolate."
+    y "Los nibs, como los llaman, son la verdadera base del chocolate."
 
 # game/dialogue/script-ch30-events.rpy:3071
 translate spanish valentines_2021_date_492680f1:
@@ -2061,7 +2061,7 @@ translate spanish valentines_2021_date_8b435a4f:
 translate spanish valentines_2021_date_d9b1c9ad:
 
     # y "It's very common for girls to love chocolate... Many studies have been done, with the conclusions ranging anywhere from the body finding chocolate more sustaining to helping with stress. I guess there's just something about it that makes it so nice."
-    y "Es muy habitual que a las chicas nos pierda el chocolate... Se han hecho mil estudios, desde que al cuerpo le resulta más reconfortante hasta que ayuda con el estrés. Supongo que simplemente tiene algo especial."
+    y "Es muy habitual que a las chicas nos pierda el chocolate... Se han hecho mil estudios sobre el tema, y se dice de todo: que si al cuerpo le resulta más reconfortante, que si ayuda con el estrés. Supongo que tiene algo especial, sin más."
 
 # game/dialogue/script-ch30-events.rpy:3077
 translate spanish valentines_2021_date_789a73df:
@@ -2211,7 +2211,7 @@ translate spanish critical_choco_point_c96d3c2a:
 translate spanish critical_choco_point_bdeba6a0:
 
     # y "A fine choice. I actually like Mango a lot."
-    y "Buena elección. De hecho, el mango me gusta muchísimo."
+    y "Buena elección. El mango me gusta muchísimo."
 
 # game/dialogue/script-ch30-events.rpy:3158
 translate spanish critical_choco_point_15b80a33:
@@ -2295,7 +2295,7 @@ translate spanish enjoy_chocolate_4dbef1a9:
 translate spanish enjoy_chocolate_d3e8a610:
 
     # y "...D-Do you like it?"
-    y "... ¿T-Te gusta?"
+    y "¿T-Te gusta?"
 
 # game/dialogue/script-ch30-events.rpy:3205
 translate spanish enjoy_chocolate_2f31fcc5:
@@ -2355,7 +2355,7 @@ translate spanish enjoy_chocolate_245a4056:
 translate spanish enjoy_chocolate_367fdb68:
 
     # y "Tsokolate is made from adding small tablets of ground and roasted cacao beans, called {i}tabliya{/i}, to a mixture of boiling water and milk."
-    y "El tsokolate se prepara disolviendo pequeñas pastillas de granos de cacao tostados y molidos, llamadas {i}tabliya{/i}, en una mezcla de agua hirviendo y leche."
+    y "El tsokolate se prepara disolviendo pequeñas pastillas de granos de cacao tostados y molidos, llamadas tabliya, en una mezcla de agua hirviendo y leche."
 
 # game/dialogue/script-ch30-events.rpy:3236
 translate spanish enjoy_chocolate_6a826ca6:
@@ -2397,13 +2397,13 @@ translate spanish enjoy_chocolate_bccb6e0b:
 translate spanish enjoy_chocolate_dec403fb:
 
     # y "[player]... I told you at the beginning {i}and{/i} before I made my own, so you have no excuse."
-    y "[player]... Te avisé al principio {i}y{/i} antes de hacerme el mío, así que no tienes excusa."
+    y "[player]... Te avisé al principio y antes de hacerme el mío, así que no tienes excusa."
 
 # game/dialogue/script-ch30-events.rpy:3253
 translate spanish enjoy_chocolate_78fccae7:
 
     # y "I guess I'll just have to enjoy this refreshing, delicious hot chocolate all by my lonesome..."
-    y "Supongo que tendré que disfrutar yo solita de este chocolate caliente tan rico y delicioso..."
+    y "Supongo que tendré que disfrutar yo solita de este chocolate caliente tan refrescante y delicioso..."
 
 # game/dialogue/script-ch30-events.rpy:3256
 translate spanish enjoy_chocolate_c794ba7d:
@@ -2505,7 +2505,7 @@ translate spanish museumend_4628850a:
 translate spanish museumend_90714d6e:
 
     # y "Oh, I'm not sure if I even mentioned this but. I based this place on a {b}real{/b} chocolate museum from your world!"
-    y "Ah, no sé si te lo llegué a decir, ¡pero basé este sitio en un museo del chocolate {b}de verdad{/b} de tu mundo!"
+    y "Ah, no sé si te lo llegué a decir, pero ¡basé este sitio en un museo del chocolate {b}de verdad{/b} de tu mundo!"
 
 # game/dialogue/script-ch30-events.rpy:3284
 translate spanish museumend_b61c2572:
@@ -2545,11 +2545,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:31
     old "But [persistent.yuri_nickname]... I already am possessed... by my love for you!"
-    new "Pero, [persistent.yuri_nickname]... ¡si ya estoy poseíd[end_letter_gender]... por mi amor por ti!"
+    new "Pero, [persistent.yuri_nickname]... ¡si ya estoy poseída... por mi amor por ti!"
 
     # game/dialogue/script-ch30-events.rpy:47
     old "Alright. I'm ready, let's perform a little seance."
-    new "Vale, estoy list[end_letter_gender]. Hagamos una pequeña sesión de espiritismo."
+    new "Vale, estoy lista. Hagamos una pequeña sesión de espiritismo."
 
     # game/dialogue/script-ch30-events.rpy:47
     old "[persistent.yuri_nickname], I don't know if I like where this is going..."
@@ -2621,7 +2621,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:398
     old "Nevermind, I'm fine with how you look right now."
-    new "Nada, me gusta cómo estás ahora mismo."
+    new "Nada, me gusta tu aspecto ahora mismo."
 
     # game/dialogue/script-ch30-events.rpy:446
     old "I'd prefer if you took them off"
@@ -2845,19 +2845,19 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:1617
     old "Of course I love you, [persistent.yuri_nickname]! I know I have my flaws..."
-    new "¡Claro que te amo, [persistent.yuri_nickname]! Sé que tengo mis defectos..."
+    new "¡Claro que te quiero, [persistent.yuri_nickname]! Sé que tengo mis defectos..."
 
     # game/dialogue/script-ch30-events.rpy:1617
     old "I think I loved you... once"
-    new "Creo que te amé... alguna vez"
+    new "Creo que te quise... alguna vez"
 
     # game/dialogue/script-ch30-events.rpy:1657
     old "I love you too, [persistent.yuri_nickname]..."
-    new "Yo también te amo, [persistent.yuri_nickname]..."
+    new "Yo también te quiero, [persistent.yuri_nickname]..."
 
     # game/dialogue/script-ch30-events.rpy:1661
     old "I... love... you..."
-    new "Yo... te... amo..."
+    new "Yo... te... quiero..."
 
     # game/dialogue/script-ch30-events.rpy:1720
     old "I gifted it to you because you have changed, for the better."
@@ -2865,7 +2865,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:1720
     old "I never wanted you to be innocent and tame, I gave them to you because I want you to know that I love you regardless of your flaws"
-    new "Nunca quise que fueras inocente ni dócil, te las regalé porque quiero que sepas que te amo con todos tus defectos"
+    new "Nunca quise que fueras inocente ni dócil, te las regalé porque te quiero con todos tus defectos"
 
     # game/dialogue/script-ch30-events.rpy:1720
     old "I have to admit, I haven't put much thought into it..."
@@ -3021,7 +3021,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:2562
     old "FUCKI-- DON'T SCARE ME LIKE THAT!!!"
-    new "¡JODE... NO ME ASUSTES ASÍ!"
+    new "¡¡¡JODE-- NO ME ASUSTES ASÍ!!!"
 
     # game/dialogue/script-ch30-events.rpy:2562
     old "Aren't you a bit late for Halloween?"
@@ -3029,7 +3029,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:2575
     old "Happy Late Krampusnacht to you too [persistent.yuri_nickname]! So what's on the menu today?"
-    new "¡Feliz Krampusnacht atrasado para ti también, [persistent.yuri_nickname]! ¿Qué tenemos hoy en el menú?"
+    new "¡Feliz Krampusnacht con retraso a ti también, [persistent.yuri_nickname]! ¿Qué tenemos hoy en el menú?"
 
     # game/dialogue/script-ch30-events.rpy:2575
     old "Krampusnacht? I don't think I ever heard of it. Care to tell me about it?"
@@ -3037,7 +3037,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:2667
     old "And I love you, [persistent.yuri_nickname], with all of mine."
-    new "Y yo te amo, [persistent.yuri_nickname], con todo el mío."
+    new "Y yo te quiero, [persistent.yuri_nickname], con todo el mío."
 
     # game/dialogue/script-ch30-events.rpy:2667
     old "About that, [persistent.yuri_nickname]... I think I need some space..."
@@ -3109,7 +3109,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:3245
     old "Actually... I didn't make any."
-    new "La verdad... es que no me he hecho."
+    new "La verdad... es que no me he hecho ninguno."
 
     # game/dialogue/script-ch30-events.rpy:3245
     old "Not that great actually... I may have done something wrong..."
@@ -3137,7 +3137,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-events.rpy:2266
     old "I want you to walk this path together with me, for I truly love you, and I want us to be together for every step that we take into the future."
-    new "Quiero que recorras este camino a mi lado, porque te amo de verdad y deseo que estemos junt[end_letter_gender]s en cada paso que demos hacia el futuro."
+    new "Quiero que recorras este camino a mi lado, porque te quiero de verdad y deseo que estemos junt[end_letter_gender]s en cada paso que demos hacia el futuro."
 
     # game/dialogue/script-ch30-events.rpy:2270
     old "I want you to walk together with me, for you are the one who granted me this chance at happiness..."

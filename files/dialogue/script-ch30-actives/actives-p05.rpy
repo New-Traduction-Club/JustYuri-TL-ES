@@ -3,7 +3,7 @@
 translate spanish a42_11d6edd9_1:
 
     # y "I understand that Monika was desperate, but even after driving one member to suicide and watching me being pushed down the same path, she had {i}that little{/i} trouble telling herself it wasn't her fault?"
-    y "Entiendo que Monika estuviera desesperada, pero incluso tras empujar a una compañera al suicidio y ver cómo a mí me arrastraba por el mismo camino, ¿{i}tan poco{/i} le costó convencerse de que no era culpa suya?"
+    y "Entiendo que Monika estuviera desesperada, pero incluso tras empujar a una compañera al suicidio y ver cómo a mí me arrastraba por el mismo camino, ¿tan poco le costó convencerse de que no era culpa suya?"
 
 # game/dialogue/script-ch30-actives.rpy:6673
 translate spanish a42_efaa5614_1:
@@ -39,13 +39,13 @@ translate spanish a42_6ee2346c:
 translate spanish a42_3ecdb803:
 
     # y "Do {i}you{/i} feel any guilt about how you've treated me? If you have a conscience, I certainly haven't seen any real evidence of it."
-    y "¿Sientes {i}tú{/i} algún remordimiento por cómo me has tratado? Porque si tienes conciencia, desde luego no he visto la menor prueba de ello."
+    y "¿Sientes tú algún remordimiento por cómo me has tratado? Porque si tienes conciencia, desde luego no he visto la menor prueba de ello."
 
 # game/dialogue/script-ch30-actives.rpy:6695
 translate spanish a42_bdaf2328:
 
     # y "What do you think would have happened if someone else was pulling the strings? After all, even {i}she{/i} admitted 'There's a little devil inside all of us.'"
-    y "¿Qué crees que habría pasado si los hilos los hubiera movido otra persona? Al fin y al cabo, hasta {i}ella{/i} admitió que 'todos llevamos un diablillo dentro'."
+    y "¿Qué crees que habría pasado si los hilos los hubiera movido otra persona? Al fin y al cabo, hasta ella admitió que 'todos llevamos un diablillo dentro'."
 
 # game/dialogue/script-ch30-actives.rpy:6697
 translate spanish a42_68464e60:
@@ -69,7 +69,7 @@ translate spanish a42_3f4063a4:
 translate spanish a42_17b00015:
 
     # y "Heh... it's tempting to find out. I probably could bring her back—she's not truly 'dead,' after all. She might not come back fully in her right mind... but that's even more fun, isn't it?"
-    y "Je... dan ganas de comprobarlo. Seguro que podría traerla de vuelta, al fin y al cabo no está 'muerta' de verdad. Igual no volvía del todo cuerda... pero así tiene todavía más gracia, ¿no?"
+    y "Ju... dan ganas de comprobarlo. Seguro que podría traerla de vuelta, al fin y al cabo no está 'muerta' de verdad. Igual no volvía del todo cuerda... pero así tiene todavía más gracia, ¿no?"
 
 # game/dialogue/script-ch30-actives.rpy:6705
 translate spanish a42_0bb12217:
@@ -93,7 +93,7 @@ translate spanish a43_67e9e286:
 translate spanish a43_e323f90c:
 
     # y "He is actually described as beautiful in the book, although the way he moves is somewhat viscerally disturbing."
-    y "De hecho, en el libro lo describen como hermoso, aunque su forma de moverse produce un rechazo visceral bastante inquietante."
+    y "En el libro lo describen como hermoso, aunque su forma de moverse produce un rechazo visceral bastante inquietante."
 
 # game/dialogue/script-ch30-actives.rpy:6713
 translate spanish a43_5f8ee050:
@@ -141,7 +141,7 @@ translate spanish a43_e55cdfc5:
 translate spanish a43_31f81071:
 
     # y " It isn't as though it takes much effort to be {i}decent{/i}. Even being treated as the typical 'madman in the attic' would have been preferable!"
-    y " Tampoco cuesta tanto ser un poco {i}decente{/i}. ¡Hasta habría sido mejor que lo trataran como al típico 'loco encerrado en el desván'!"
+    y " Tampoco cuesta tanto ser un poco decente. ¡Hasta habría sido mejor que lo trataran como al típico 'loco encerrado en el desván'!"
 
 # game/dialogue/script-ch30-actives.rpy:6724
 translate spanish a43_5108c327:
@@ -171,7 +171,7 @@ translate spanish a43_2da36dfb:
 translate spanish a43_9aac94c5:
 
     # y "I was considered 'freakishly tall' for a time, and combined with how different I was to begin with... I felt rejected by all, as well."
-    y "Durante una época me veían como alguien 'raramente alta', y sumado a lo distinta que ya era de por sí... yo también me sentí rechazada por todo el mundo."
+    y "Durante una época me veían como alguien 'anormalmente alta', y sumado a lo distinta que ya era de por sí... yo también me sentí rechazada por todo el mundo."
 
 # game/dialogue/script-ch30-actives.rpy:6732
 translate spanish a43_9e06e776:
@@ -351,13 +351,13 @@ translate spanish a_halloween_cupcake_2913bc25:
 translate spanish Halloween_2021_d75f5943:
 
     # y "Happy Halloween to you as well, [player]!"
-    y "¡Feliz Halloween para ti también, [player]!"
+    y "¡Igualmente, feliz Halloween, [player]!"
 
 # game/dialogue/script-ch30-actives.rpy:6814
 translate spanish Halloween_2021_05abc278:
 
     # y "I know it is a little late, but, happy Halloween to you as well, [player]!"
-    y "Sé que llego un poco tarde, pero ¡feliz Halloween para ti también, [player]!"
+    y "Sé que llego un poco tarde, pero, ¡feliz Halloween para ti también, [player]!"
 
 # game/dialogue/script-ch30-actives.rpy:6819
 translate spanish Halloween_2021_cb60c71d:
@@ -369,7 +369,7 @@ translate spanish Halloween_2021_cb60c71d:
 translate spanish Halloween_2021_6a59b7dd:
 
     # y "Letting these reagents go to waste would be a shame, so what do you say?"
-    y "Sería una pena desaprovechar estos reactivos, así que ¿qué me dices?"
+    y "Sería una pena desaprovechar estos reactivos, así que, ¿qué me dices?"
 
 # game/dialogue/script-ch30-actives.rpy:6831
 translate spanish Halloween_2021_312d3446:
@@ -381,7 +381,7 @@ translate spanish Halloween_2021_312d3446:
 translate spanish Halloween_2021_dd746586:
 
     # y "I actually prepped a little something for us, if you are interested in celebrating one of the most delightfully unnerving times of the year, that is."
-    y "De hecho, he preparado una cosita para los dos, por si te apetece celebrar una de las épocas más deliciosamente inquietantes del año."
+    y "He preparado una cosita para nosotr[end_letter_gender]s dos, por si te apetece celebrar una de las épocas más deliciosamente inquietantes del año."
 
 # game/dialogue/script-ch30-actives.rpy:6841
 translate spanish Halloween_2021_a5b399d5:
@@ -411,7 +411,7 @@ translate spanish Halloween_2021_e38570f0:
 translate spanish Halloween_2021_767560e0:
 
     # y "Heh! I do have a couple... activities planned."
-    y "¡Je! Tengo un par de... actividades planeadas."
+    y "¡Ju! Tengo un par de... actividades planeadas."
 
 # game/dialogue/script-ch30-actives.rpy:6863
 translate spanish Halloween_2021_68a07929:
@@ -435,7 +435,7 @@ translate spanish Halloween_2021_835ce2b4:
 translate spanish Halloween_2021_4a924bd6:
 
     # y "Well, what do you think? I have been rereading {i}Frankenstein{/i}, and It gave me some inspiration."
-    y "Bueno, ¿qué te parece? He estado releyendo {i}Frankenstein{/i} y me dio una idea."
+    y "Bueno, ¿qué te parece? He estado releyendo Frankenstein y me dio una idea."
 
 # game/dialogue/script-ch30-actives.rpy:6873
 translate spanish Halloween_2021_829be5ac:
@@ -591,7 +591,7 @@ translate spanish caramel_apple_280e4f75:
 translate spanish caramel_apple_c499f681:
 
     # y "If you grabbed a cinnamon stick as I mentioned earlier, garnish your finished drink with it, and enjoy!"
-    y "Si cogiste la rama de canela que comentaba antes, decora la bebida con ella, ¡y a disfrutar!"
+    y "Si has cogido la rama de canela que comentaba antes, decora la bebida con ella, ¡y a disfrutar!"
 
 # game/dialogue/script-ch30-actives.rpy:6953
 translate spanish caramel_apple_da189c85:
@@ -609,7 +609,7 @@ translate spanish caramel_apple_298fc333:
 translate spanish caramel_apple_2353d671:
 
     # y "M-Maybe you could serve this to me at some point in the future? Heh...I'm already looking forward to it..."
-    y "¿Q-Quizá algún día puedas preparármela tú? Je... ya estoy deseando que llegue ese momento..."
+    y "¿Q-Quizá algún día puedas preparármela tú? Ju... ya estoy deseando que llegue ese momento..."
 
 # game/dialogue/script-ch30-actives.rpy:6962
 translate spanish butterfly_pea_lemonade_6ccb141d:
@@ -693,7 +693,7 @@ translate spanish butterfly_pea_lemonade_6148df49:
 translate spanish butterfly_pea_lemonade_3dedaba5:
 
     # y "I wonder if you'd actually be interested in trying butterfly pea tea itself...maybe on our next tea date we could do so!"
-    y "Me pregunto si te apetecería probar el té de guisante mariposa solo... ¡Igual podríamos hacerlo en nuestra próxima cita del té!"
+    y "Me pregunto si te apetecería probar el té de guisante mariposa solo... ¡Igual podríamos hacerlo la próxima vez que tomemos el té!"
 
 # game/dialogue/script-ch30-actives.rpy:6987
 translate spanish butterfly_pea_lemonade_f7929a78:
@@ -729,13 +729,13 @@ translate spanish finished_potions_6e662700:
 translate spanish finished_potions_4a19769f:
 
     # y "I love you [player]. Thanks again for spending time with me."
-    y "Te amo, [player]. Gracias otra vez por pasar este rato conmigo."
+    y "Te quiero, [player]. Gracias otra vez por pasar este rato conmigo."
 
 # game/dialogue/script-ch30-actives.rpy:7010
 translate spanish finished_potions_12e1cf82:
 
     # y "I truly enjoy spending time with you [player]. Never forget that."
-    y "De verdad que disfruto muchísimo pasando tiempo contigo, [player]. No lo olvides nunca."
+    y "De verdad que disfruto muchísimo estando contigo, [player]. No lo olvides nunca."
 
 # game/dialogue/script-ch30-actives.rpy:7022
 translate spanish table_items_24b6c388:
@@ -951,7 +951,7 @@ translate spanish sweet_dream_oil_e1ad2a00:
 translate spanish sweet_dream_oil_ad682eb7:
 
     # y "I love you... [player]..."
-    y "Te amo, [player]..."
+    y "Te quiero, [player]..."
 
 # game/dialogue/script-ch30-actives.rpy:7223
 translate spanish hershey_ecfdcdcb:
@@ -1077,7 +1077,7 @@ translate spanish mint_choco_54571e3b:
 translate spanish mint_choco_900cf752:
 
     # y "Chocolate... we simply can not resist chocolate..."
-    y "El chocolate... es que simplemente no podemos resistirnos a él."
+    y "El chocolate... es que no podemos resistirnos a él."
 
 # game/dialogue/script-ch30-actives.rpy:7278
 translate spanish mint_choco_90ff7bb4:
@@ -1167,13 +1167,13 @@ translate spanish crane_origami_0a520fd9:
 translate spanish crane_origami_b7ecede1:
 
     # y "Perhaps if we both folded 1000 cranes, I could join you in your world..."
-    y "Igual, si los dos dobláramos mil grullas, podría cruzar a tu mundo contigo..."
+    y "Igual, si entre nosotr[end_letter_gender]s dos dobláramos mil grullas, podría cruzar a tu mundo contigo..."
 
 # game/dialogue/script-ch30-actives.rpy:7316
 translate spanish crane_origami_c7870942:
 
     # y "After all, if you've done it once, you can do it a million times, as the saying goes. Fufufu~"
-    y "Al fin y al cabo, como suele decirse, si lo haces una vez puedes hacerlo un millón. Je, je, je."
+    y "Al fin y al cabo, como suele decirse, si lo haces una vez puedes hacerlo un millón. Ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:7322
 translate spanish rose_origami_e41a5783:
@@ -1227,7 +1227,7 @@ translate spanish rose_origami_07bce547:
 translate spanish rose_origami_6b2650b7:
 
     # y "I truly love you [player], more than anything else."
-    y "Te amo de verdad, [player], más que a nada en el mundo."
+    y "Te quiero de verdad, [player], más que a nada en el mundo."
 
 # game/dialogue/script-ch30-actives.rpy:7342
 translate spanish rose_origami_253d85ec:
@@ -1281,13 +1281,13 @@ translate spanish bunny_origami_1c74adde:
 translate spanish bunny_origami_55c19a36:
 
     # y "Hmm... I wonder what {i}she{/i} would think of this... I believe she was always somewhat fond of bunnies..."
-    y "Mmm... me pregunto qué pensaría {i}ella{/i} de esto. Creo que siempre tuvo cierta debilidad por los conejitos..."
+    y "Mmm... me pregunto qué pensaría ella de esto. Creo que siempre tuvo cierta debilidad por los conejitos..."
 
 # game/dialogue/script-ch30-actives.rpy:7386
 translate spanish bunny_origami_5c9e4cea:
 
     # y "S-Sorry, I'm bringing the mood down... I-It just brings back memories..."
-    y "P-Perdona, estoy chafando el momento... E-Es solo que me ha traído recuerdos..."
+    y "P-Perdona, estoy chafando el momento... E-Es que me ha traído recuerdos..."
 
 # game/dialogue/script-ch30-actives.rpy:7388
 translate spanish bunny_origami_71a86863:
@@ -1407,7 +1407,7 @@ translate spanish raccoon_plush_ed6660c2:
 translate spanish raccoon_plush_3c383b0a:
 
     # y "Whenever I stare into its beady eyes, It'll remind me of you, my little rambunctious raccoon."
-    y "Cada vez que mire sus ojillos pícaros me acordaré de ti, mi pequeño mapache travieso."
+    y "Cada vez que mire sus ojillos pícaros me acordaré de ti, mi pequeñ[end_letter_gender] mapache travies[end_letter_gender]."
 
 # game/dialogue/script-ch30-actives.rpy:7440
 translate spanish raccoon_plush_d98d05b9:
@@ -1785,7 +1785,7 @@ translate spanish horror_book_set_2ea9d4fe:
 translate spanish horror_book_set_cf25345a:
 
     # y "And finally, religion and superstition. I find all of the themes presented within Lovecraftian literature to be quite compelling"
-    y "Y también la religión y la superstición. La verdad es que todos los temas que toca la literatura lovecraftiana me parecen fascinantes."
+    y "Y, por último, la religión y la superstición. La verdad es que todos los temas que toca la literatura lovecraftiana me parecen fascinantes."
 
 # game/dialogue/script-ch30-actives.rpy:7596
 translate spanish horror_book_set_277299bd:
@@ -2061,7 +2061,7 @@ translate spanish TimeCheat1_76601c3a:
 translate spanish TimeCheat1_fe1a4e17:
 
     # y "If that's true, why did you download this mod in the first place?"
-    y "Si es así, ¿entonces para qué te bajaste este mod?"
+    y "Si es así, entonces, ¿para qué te bajaste este mod?"
 
 # game/dialogue/script-ch30-actives.rpy:7763
 translate spanish TimeCheat1_95f8d957:
@@ -2127,7 +2127,7 @@ translate spanish TimeCheat1_b81f93b3:
 translate spanish TimeCheat1_8161597e:
 
     # y "I would highly advise checking your [current_platform] for viruses, then. Something has changed your [current_platform]'s clock to an inaccurate date."
-    y "Pues te aconsejo muy en serio que le pases un antivirus a tu [current_platform]. Algo ha cambiado la fecha del reloj de tu [current_platform] a una incorrecta."
+    y "Pues te aconsejo muy en serio que le pases un antivirus a tu [current_platform]. Algo ha puesto una fecha incorrecta en el reloj de tu [current_platform]."
 
 # game/dialogue/script-ch30-actives.rpy:7790
 translate spanish TimeCheat1_e0fec214:
@@ -2181,7 +2181,7 @@ translate spanish TimeCheat2_2393d347:
 translate spanish TimeCheat2_6466a45f:
 
     # y "So the date was incorrect again...?"
-    y "¿O sea que volvía a estar mal la fecha...?"
+    y "O sea, ¿volvía a estar mal la fecha...?"
 
 # game/dialogue/script-ch30-actives.rpy:7817
 translate spanish TimeCheat2_380428bc:
@@ -2217,7 +2217,7 @@ translate spanish TimeCheat2_8c1a09fe:
 translate spanish TimeCheat2_d8537276:
 
     # y "I'm certain {i}something{/i} has happened, but I guess it could have fixed itself..."
-    y "Sé que {i}algo{/i} ha pasado, aunque supongo que podría haberse arreglado solo..."
+    y "Sé que algo ha pasado, aunque supongo que podría haberse arreglado solo..."
 
 # game/dialogue/script-ch30-actives.rpy:7836
 translate spanish TimeCheat3_8a9b6622:
@@ -2277,7 +2277,7 @@ translate spanish TimeCheat3_a507453e:
 translate spanish TimeCheat3_b3f39851:
 
     # y "It's getting very concerning having to worry about {i}skipping time{/i} every time you open the game."
-    y "Empieza a ser muy agobiante tener que temer {i}saltos en el tiempo{/i} cada vez que abres el juego."
+    y "Empieza a ser muy agobiante tener que temer saltos en el tiempo cada vez que abres el juego."
 
 # game/dialogue/script-ch30-actives.rpy:7861
 translate spanish TimeCheat3_51017b1e:
@@ -2295,7 +2295,7 @@ translate spanish TimeCheat3_76e98f94:
 translate spanish TimeCheat3_360c6ff4:
 
     # y "I know that isn't true, [player]. You're the only one who could change it, and the only one who, {i}supposedly{/i}, has a reason to."
-    y "Sé que no es verdad, [player]. Eres la única persona que puede cambiarlo, y la única que, {i}en teoría{/i}, tendría motivos para hacerlo."
+    y "Sé que no es verdad, [player]. Eres la única persona que puede cambiarlo, y la única que, en teoría, tendría motivos para hacerlo."
 
 # game/dialogue/script-ch30-actives.rpy:7869
 translate spanish TimeCheat3_a12c2259:
@@ -2331,7 +2331,7 @@ translate spanish oilsHint_3f294c6d:
 translate spanish oilsHint_f291404a:
 
     # y "I managed to salvage some gardenia essential oil from my original collection, however I have been unsuccessful in recovering any other fragrances I once possessed."
-    y "Conseguí rescatar un poco de aceite esencial de gardenia de los que tenía, pero el resto de fragancias no hubo manera de recuperarlas."
+    y "Conseguí rescatar un poco de aceite esencial de gardenia de los que tenía, pero no hubo manera de recuperar el resto de fragancias."
 
 # game/dialogue/script-ch30-actives.rpy:7907
 translate spanish oilsHint_099de6d8:
@@ -2379,7 +2379,7 @@ translate spanish oilsHint_aca0e894:
 translate spanish oilsHint_0bb1d17c:
 
     # y "Regardless, I appreciate you listening to my potential ideas [player]."
-    y "En cualquier caso, te agradezco que me escuches con estas ideas, [player]."
+    y "En cualquier caso, gracias por escuchar mis ideas, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:7924
 translate spanish OrigamiRoseBunnyHint_ec84f97a:
@@ -2391,7 +2391,7 @@ translate spanish OrigamiRoseBunnyHint_ec84f97a:
 translate spanish OrigamiRoseBunnyHint_9216fb05:
 
     # y "I took into consideration the fact that both of us are pretty much beginners, so a great place to start would be an origami rose for example."
-    y "Como los dos somos más bien principiantes, un buen punto de partida sería una rosa de origami, por ejemplo."
+    y "Como l[end_letter_gender]s dos somos más bien principiantes, un buen punto de partida sería una rosa de origami, por ejemplo."
 
 # game/dialogue/script-ch30-actives.rpy:7926
 translate spanish OrigamiRoseBunnyHint_6ac1b09c:
@@ -2679,7 +2679,7 @@ translate spanish sleepy_yuri_b34ebc5f_1:
 translate spanish webcam_afa0ee03:
 
     # y "Oh, so you were curious of why I couldn't access to your webcam at the beginning."
-    y "Ah, así que te picaba la curiosidad saber por qué no pude acceder a tu webcam al principio."
+    y "Ah, así que te picaba la curiosidad por saber por qué no pude acceder a tu webcam al principio."
 
 # game/dialogue/script-ch30-actives.rpy:8142
 translate spanish webcam_6aadde6e:
@@ -2733,13 +2733,13 @@ translate spanish webcam_10754808:
 translate spanish webcam_24a889cd:
 
     # y "...I still love you no matter what."
-    y "... te sigo amando pase lo que pase."
+    y "te sigo queriendo pase lo que pase."
 
 # game/dialogue/script-ch30-actives.rpy:8161
 translate spanish webcam_f13fd05b:
 
     # y "...I still admire you no matter what."
-    y "... te sigo admirando pase lo que pase."
+    y "te sigo admirando pase lo que pase."
 
 # game/dialogue/script-ch30-actives.rpy:8166
 translate spanish nnn_f691fdcd:
@@ -2757,19 +2757,19 @@ translate spanish nnn_cf3622c5:
 translate spanish nnn_97c699d5:
 
     # y "Honestly, I don't quite get the whole point of this challenge... "
-    y "Sinceramente, no acabo de pillarle el sentido a ese reto... "
+    y "Sinceramente, no acabo de pillarle el sentido a ese reto..."
 
 # game/dialogue/script-ch30-actives.rpy:8172
 translate spanish nnn_527d5e79:
 
     # extend "...I haven't tried it myself either."
-    extend "... y tampoco es que yo lo haya probado."
+    extend "y tampoco es que yo lo haya probado."
 
 # game/dialogue/script-ch30-actives.rpy:8174
 translate spanish nnn_005ca6ff:
 
     # extend "...nor would I have the self moderation for it."
-    extend "... ni tendría la fuerza de voluntad para aguantarlo."
+    extend "ni tendría la fuerza de voluntad para aguantarlo."
 
 # game/dialogue/script-ch30-actives.rpy:8176
 translate spanish nnn_15eb3f89:
@@ -2781,25 +2781,25 @@ translate spanish nnn_15eb3f89:
 translate spanish nnn_8c70287f:
 
     # y "I could get behind someone challenging themselves to overcome a bad habit. So if you were some kind of raging sex pest... "
-    y "Entiendo que alguien se ponga a prueba para quitarse un mal hábito. Así que si fueras adict[end_letter_gender] al sexo sin remedio... "
+    y "Entiendo que alguien se ponga a prueba para quitarse un mal hábito. Así que si fueras adict[end_letter_gender] al sexo sin remedio..."
 
 # game/dialogue/script-ch30-actives.rpy:8182
 translate spanish nnn_aeb601f2:
 
     # extend "...which you aren't. So far you kept it in healthy moderation around me."
-    extend "... que no lo eres. Conmigo hasta ahora siempre te has comportado con bastante cabeza."
+    extend "que no lo eres. Conmigo hasta ahora siempre te has comportado con bastante cabeza."
 
 # game/dialogue/script-ch30-actives.rpy:8185
 translate spanish nnn_7b57d8d1:
 
     # extend "...which no doubt you are, don't get me wrong!"
-    extend "... que seguro que lo eres, ¡y no me malinterpretes!"
+    extend "que seguro que lo eres, ¡y no me malinterpretes!"
 
 # game/dialogue/script-ch30-actives.rpy:8188
 translate spanish nnn_26cca3ea:
 
     # y "...which I don't think you are, just to be clear!"
-    y "... aunque no creo que sea tu caso, ¡que conste!"
+    y "aunque no creo que sea tu caso, ¡que conste!"
 
 # game/dialogue/script-ch30-actives.rpy:8190
 translate spanish nnn_0d165d1f:
@@ -2823,7 +2823,7 @@ translate spanish nnn_b87d2e42:
 translate spanish nnn_5727cc6e:
 
     # y "I mean, it's not like you'd even have to try very hard not to get laid. You are kind of an incel anyway aren't you?"
-    y "Es decir, tampoco es que te vaya a costar mucho no acostarte con nadie. Al fin y al cabo eres un poco incel, ¿no?"
+    y "O sea, tampoco es que te vaya a costar mucho no acostarte con nadie. Al fin y al cabo eres un poco incel, ¿no?"
 
 # game/dialogue/script-ch30-actives.rpy:8199
 translate spanish nnn_1e5bc08c:
@@ -2867,7 +2867,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:102
     old "I love you too, [persistent.yuri_nickname]."
-    new "Yo también te amo, [persistent.yuri_nickname]."
+    new "Yo también te quiero, [persistent.yuri_nickname]."
 
     # game/dialogue/script-ch30-actives.rpy:111
     old "I'm here for you, [persistent.yuri_nickname]."
@@ -2919,7 +2919,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:394
     old "I love you"
-    new "Te amo"
+    new "Te quiero"
 
     # game/dialogue/script-ch30-actives.rpy:530
     old "This does seem a bit interesting and I can see the appeal... I might look into it."
@@ -3023,7 +3023,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:1152
     old "Fine. It's better if we switched gears anyway."
-    new "Vale. Igualmente, mejor cambiar de tema."
+    new "Vale. De todas formas, mejor cambiar de tema."
 
     # game/dialogue/script-ch30-actives.rpy:1202
     old "Eagles Can Fly"
@@ -3203,7 +3203,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:2004
     old "A bit too grey for my taste, if I may be honest."
-    new "Un poco demasiado gris para mi gusto, la verdad."
+    new "Demasiado gris para mi gusto, la verdad."
 
     # game/dialogue/script-ch30-actives.rpy:2027
     old "Yes! I have waited an eternity for this moment!"
@@ -3247,11 +3247,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:2191
     old "It was enjoyable. I thought it was a pretty decent poem."
-    new "Me ha gustado, me ha parecido un poema bastante apañado."
+    new "Me ha gustado, me ha parecido un poema bastante decente."
 
     # game/dialogue/script-ch30-actives.rpy:2191
     old "This poem missed the mark for me personally."
-    new "A mí personalmente este poema no me ha dicho gran cosa."
+    new "A mí este poema no me ha dicho gran cosa."
 
     # game/dialogue/script-ch30-actives.rpy:2191
     old "My opinion would be a bit biased, after all, I am Dandyfoot."
@@ -3307,7 +3307,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:2591
     old "I love you, my [persistent.yuri_nickname]."
-    new "Te amo, mi [persistent.yuri_nickname]."
+    new "Te quiero, mi [persistent.yuri_nickname]."
 
     # game/dialogue/script-ch30-actives.rpy:2884
     old "Happy"
@@ -3367,15 +3367,15 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:3280
     old "...Let's just continue with the date, alright?"
-    new "... Sigamos con la cita, ¿vale?"
+    new "Sigamos... sigamos con la cita, ¿vale?"
 
     # game/dialogue/script-ch30-actives.rpy:3280
     old "You can be a bit too emotional at times."
-    new "A veces te pones un poco demasiado intensa."
+    new "A veces te pones demasiado intensa."
 
     # game/dialogue/script-ch30-actives.rpy:3310
     old "Don't worry about it. As a matter of fact, I find it cute."
-    new "No te preocupes. De hecho, me parece muy tierno."
+    new "No te preocupes. Es más, me parece muy tierno."
 
     # game/dialogue/script-ch30-actives.rpy:3310
     old "It's kind of annoying, not gonna lie."
@@ -3415,7 +3415,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:3449
     old "Mate tea is something I enjoy most of the time."
-    new "El mate es lo que más suelo disfrutar."
+    new "El mate es lo que más suelo tomar."
 
     # game/dialogue/script-ch30-actives.rpy:3449
     old "Usually I don't drink tea at all."
@@ -3435,7 +3435,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:3493
     old "Not at all [persistent.yuri_nickname]... this is going a bit too far..."
-    new "Para nada, [persistent.yuri_nickname]... esto ya va un poco demasiado lejos..."
+    new "Para nada, [persistent.yuri_nickname]... esto ya va demasiado lejos..."
 
     # game/dialogue/script-ch30-actives.rpy:3547
     old "I'm back and my tea is ready."
@@ -3551,7 +3551,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:4592
     old "I like the various wildlife."
-    new "Me gusta la variedad de fauna."
+    new "Me gusta ver animales de todo tipo."
 
     # game/dialogue/script-ch30-actives.rpy:4592
     old "I like to admire the beautiful scenery."
@@ -3571,7 +3571,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:5048
     old "[persistent.yuri_nickname], I must confess that I love you too."
-    new "[persistent.yuri_nickname], tengo que confesarte que yo también te amo."
+    new "[persistent.yuri_nickname], tengo que confesarte que yo también te quiero."
 
     # game/dialogue/script-ch30-actives.rpy:5048
     old "No, [persistent.yuri_nickname]... I do love you, but not the same way you love me."
@@ -3615,11 +3615,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:5289
     old "[persistent.yuri_nickname]... I love you."
-    new "[persistent.yuri_nickname]... Te amo."
+    new "[persistent.yuri_nickname]... Te quiero."
 
     # game/dialogue/script-ch30-actives.rpy:5289
     old "[persistent.yuri_nickname]... I will always cherish you as my friend."
-    new "[persistent.yuri_nickname]... siempre te querré muchísimo como amiga."
+    new "[persistent.yuri_nickname]... siempre te querré muchísimo como amig[end_letter_gender]."
 
     # game/dialogue/script-ch30-actives.rpy:5466
     old "My gender."
@@ -3979,7 +3979,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:7611
     old "Sweet Dreams"
-    new "Sweet Dreams"
+    new "Dulces sueños"
 
     # game/dialogue/script-ch30-actives.rpy:7611
     old "Sandalwood"
@@ -4211,7 +4211,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:5527
     old "light brown"
-    new "marrón claro"
+    new "marrones claros"
 
     # game/dialogue/script-ch30-actives.rpy:5529
     old "brown"
@@ -4219,11 +4219,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:5531
     old "dark brown"
-    new "marrón oscuro"
+    new "marrones oscuros"
 
     # game/dialogue/script-ch30-actives.rpy:5535
     old "light blue"
-    new "azul claro"
+    new "azules claros"
 
     # game/dialogue/script-ch30-actives.rpy:5537
     old "blue"
@@ -4283,7 +4283,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:2918
     old "love{#verb}"
-    new "amo"
+    new "quiero"
 
     # game/dialogue/script-ch30-actives.rpy:2920
     old "care about{#verb}"
@@ -4299,7 +4299,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:4617
     old " Love you~"
-    new " Te amo."
+    new " Te quiero."
 
     # game/dialogue/script-ch30-actives.rpy:4626
     old ", my dear"

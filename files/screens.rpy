@@ -24,7 +24,7 @@ translate spanish strings:
 
     # game/screens.rpy:622
     old "New Game"
-    new "Nueva Partida"
+    new "Nueva partida"
 
     # game/screens.rpy:637
     old "Discord Server"
@@ -256,7 +256,7 @@ translate spanish strings:
 
     # game/screens.rpy:2236
     old "CURRENT CODE: [temp_code] , [spriteIterator], [position_marker]"
-    new "CÓDIGO ACTUAL: [temp_code] , [spriteIterator], [position_marker]"
+    new "CÓDIGO ACTUAL: [temp_code], [spriteIterator], [position_marker]"
 
     # game/screens.rpy:2239
     old "Head"

@@ -15,7 +15,7 @@ translate spanish idle_28_945e64c4:
 translate spanish idle_28_351d36c0:
 
     # y "It was only her obsession with you, {i}an innocent love{/i}, driving her to such grotesque acts. Not like she should be held accountable or anything, right?"
-    y "Solo era su obsesión contigo, {i}un amor inocente{/i}, lo que la llevó a cometer semejantes barbaridades. Tampoco es que haya que pedirle cuentas ni nada, ¿no?"
+    y "Solo era su obsesión contigo, un amor inocente, lo que la llevó a cometer semejantes barbaridades. Tampoco es que haya que pedirle cuentas ni nada, ¿no?"
 
 # game/dialogue/script-ch30-idles.rpy:1627
 translate spanish idle_28_57a1183b:
@@ -39,7 +39,7 @@ translate spanish idle_28_a560b320:
 translate spanish idle_28_7b681dce:
 
     # y "Of all the things to think about, she had the nerve to call me a... a YANDERE?"
-    y "Entre todo lo que podía habérsele pasado por la cabeza, ¿tuvo la desfachatez de llamarme... YANDERE?"
+    y "Entre todo lo que podía habérsele pasado por la cabeza, ¿tuvo la desfachatez de llamarme... una YANDERE?"
 
 # game/dialogue/script-ch30-idles.rpy:1634
 translate spanish idle_28_e6055c4d:
@@ -63,7 +63,7 @@ translate spanish idle_28_6a809282:
 translate spanish idle_28_2a89869c:
 
     # y "with absolutely no justification other than {i}I SAY HE'S MINE!{/i}!"
-    y "¡sin más motivo que {i}'¡PORQUE DIGO YO QUE ES MÍO!'{/i}!"
+    y "¡sin más motivo que '¡PORQUE DIGO YO QUE ES MÍO!'!"
 
 # game/dialogue/script-ch30-idles.rpy:1641
 translate spanish idle_28_e68baa06:
@@ -87,7 +87,7 @@ translate spanish idle_28_16ac741a:
 translate spanish idle_28_f83581bb:
 
     # y "Any {i}yandere{/i} traits I show are HER FAULT! SO HOW AM I THE ONE WHO--"
-    y "¡Cualquier rasgo de {i}yandere{/i} que tenga es CULPA SUYA! ¡¿ASÍ QUE CÓMO VOY A SER YO LA QUE...?!"
+    y "¡Cualquier rasgo de yandere que tenga es CULPA SUYA! Así que, ¡¿CÓMO VOY A SER YO LA QUE-?!"
 
 # game/dialogue/script-ch30-idles.rpy:1646
 translate spanish idle_28_8f54c2bd:
@@ -129,7 +129,7 @@ translate spanish idle_28_119a27d5:
 translate spanish idle_28_b4097f91:
 
     # y "I wanted to see it from her point of view. Driven to madness by loneliness, we'd all get a bit distorted right? I wanted to forgive her."
-    y "Quise verlo desde su punto de vista. Llevados a la locura por la soledad, cualquiera perdería un poco el norte, ¿verdad? De verdad quería perdonarla."
+    y "Quise verlo desde su punto de vista. Llevada a la locura por la soledad, cualquiera perdería un poco el norte, ¿verdad? De verdad quería perdonarla."
 
 # game/dialogue/script-ch30-idles.rpy:1655
 translate spanish idle_28_df56621c:
@@ -141,7 +141,7 @@ translate spanish idle_28_df56621c:
 translate spanish idle_28_b934ff17:
 
     # y "She kicked us while we were down, laughed as she ruined our lives. And for that, in my eyes, she'll always be just another villain."
-    y "Hizo leña del árbol caído y se rió mientras nos destrozaba la vida. Y por eso, para mí, siempre será una villana más."
+    y "Hizo leña del árbol caído y se rio mientras nos destrozaba la vida. Y por eso, para mí, siempre será una villana más."
 
 # game/dialogue/script-ch30-idles.rpy:1657
 translate spanish idle_28_8431de08:
@@ -243,13 +243,13 @@ translate spanish idle_30_2344e7c5:
 translate spanish idle_30_dde0e528:
 
     # y "While I do now appreciate their wide range of subject matter and idol backstories... I guess I just have different taste in music."
-    y "Aunque ahora aprecio la variedad de temas que tratan y las historias de las idols, supongo que simplemente tengo otros gustos."
+    y "Aunque ahora aprecio la variedad de temas que tratan y las historias de las idols, supongo que tengo otros gustos."
 
 # game/dialogue/script-ch30-idles.rpy:1689
 translate spanish idle_30_f44f1ebb:
 
     # y "A genre I have gotten into are old love songs."
-    y "Un género al que sí me he aficionado son las canciones de amor antiguas."
+    y "Un género al que sí me he aficionado es el de las canciones de amor antiguas."
 
 # game/dialogue/script-ch30-idles.rpy:1690
 translate spanish idle_30_34e6218c:
@@ -297,7 +297,7 @@ translate spanish idle_30_a9324f0f:
 translate spanish idle_30_2452d6ad:
 
     # y "How I feel when you're around..."
-    y "Cómo me siento cuando estás cerca..."
+    y "cómo me siento cuando estás cerca..."
 
 # game/dialogue/script-ch30-idles.rpy:1715
 translate spanish idle_31_17e839e8:
@@ -387,7 +387,7 @@ translate spanish idle_31_4d9d2a30:
 translate spanish idle_31_5ea5aa3d:
 
     # y "A good writer knows how to get the reader or player emotionally attached to the characters."
-    y "Un buen escritor sabe cómo hacer que el lector o el jugador le coja cariño a los personajes."
+    y "Un buen escritor sabe cómo hacer que el lector o el jugador les coja cariño a los personajes."
 
 # game/dialogue/script-ch30-idles.rpy:1742
 translate spanish idle_31_be5eb9b9:
@@ -459,13 +459,13 @@ translate spanish idle_31_4dcdb23e:
 translate spanish idle_31_99f41c6c:
 
     # y "Shhhhhh... it's alright... Sayori is safe... I have her .chr file in a safe place. Everything is okay, [player]..."
-    y "Shhh... ya está, tranquil[end_letter_gender]... Sayori está a salvo, tengo su archivo .chr bien guardado. Todo va bien, [player]..."
+    y "Chist... ya está, tranquil[end_letter_gender]... Sayori está a salvo, tengo su archivo .chr bien guardado. Todo va bien, [player]..."
 
 # game/dialogue/script-ch30-idles.rpy:1771
 translate spanish idle_31_1236fbce:
 
     # y "Would you mind if I... nibble on your ear a bit ?"
-    y "¿Te importaría si te... mordisqueo un poquito la oreja?"
+    y "¿Te importaría que te... mordisqueara un poquito la oreja?"
 
 # game/dialogue/script-ch30-idles.rpy:1773
 translate spanish idle_31_4a20eb9d:
@@ -477,7 +477,7 @@ translate spanish idle_31_4a20eb9d:
 translate spanish idle_31_26b4d59a:
 
     # y "Thank you... it means a lot to me that you shared your feelings with me. Let's save this topic for another day."
-    y "Gracias... Significa mucho para mí que me cuentes cómo te sientes. Dejemos este tema para otro día."
+    y "Gracias... Me importa mucho que me cuentes cómo te sientes. Dejemos este tema para otro día."
 
 # game/dialogue/script-ch30-idles.rpy:1782
 translate spanish idle_31_bb37aaac:
@@ -507,13 +507,13 @@ translate spanish idle_31_0229e899:
 translate spanish idle_31_03f9033d:
 
     # y "That's not the point!"
-    y "¡Ese no es el tema!"
+    y "¡No es eso!"
 
 # game/dialogue/script-ch30-idles.rpy:1791
 translate spanish idle_31_39e6707a:
 
     # y "Look, I know this isn't an easy topic. But that's exactly why I needed your input!"
-    y "A ver, ya sé que no es un tema fácil, ¡pero precisamente por eso necesitaba tu opinión!"
+    y "A ver, ya sé que no es un tema fácil, pero ¡precisamente por eso necesitaba tu opinión!"
 
 # game/dialogue/script-ch30-idles.rpy:1792
 translate spanish idle_31_00d78ff1:
@@ -525,7 +525,7 @@ translate spanish idle_31_00d78ff1:
 translate spanish idle_31_e6078761:
 
     # y "...again."
-    y "Otra vez."
+    y "otra vez."
 
 # game/dialogue/script-ch30-idles.rpy:1796
 translate spanish idle_31_71ac71b1:
@@ -543,7 +543,7 @@ translate spanish idle_32_4e164350:
 translate spanish idle_32_77c26c41:
 
     # y "It's just an interest I've had for a long time."
-    y "Es simplemente una afición que tengo desde hace mucho tiempo."
+    y "Es una afición que tengo desde hace mucho tiempo, sin más."
 
 # game/dialogue/script-ch30-idles.rpy:1805
 translate spanish idle_32_356e7ef9:
@@ -561,7 +561,7 @@ translate spanish idle_32_60b0e4c9:
 translate spanish idle_32_d60d1787:
 
     # y "Do you see the common theme? I'm the type of person that needs creative outlets, and knives are something that's just so..."
-    y "¿Ves el patrón? Soy de esas personas que necesitan vías creativas, y los cuchillos tienen algo tan..."
+    y "¿Ves el patrón? Soy de esas personas que necesitan expresarse de forma creativa, y los cuchillos tienen algo tan..."
 
 # game/dialogue/script-ch30-idles.rpy:1810
 translate spanish idle_32_c389de2c:
@@ -591,7 +591,7 @@ translate spanish idle_32_e8832e55:
 translate spanish idle_32_f8348c9a:
 
     # y "W-Why are you looking at me like that? You don't think I'm weird or think any less of me for this... do you, [player]?"
-    y "¿P-Por qué me miras así? No crees que sea rara ni me tienes en menos estima por esto... ¿verdad, [player]?"
+    y "¿P-Por qué me miras así? No crees que sea rara ni me valoras menos por esto... ¿verdad, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:1819
 translate spanish idle_32_47d164ce:
@@ -615,13 +615,13 @@ translate spanish idle_32_74353568:
 translate spanish idle_32_2a1cbf2c:
 
     # y "Okay, [player]. Anything for you. I promise it won't lead me down that path."
-    y "Vale, [player]. Lo que sea por ti. Te prometo que no volveré a caer por ese camino."
+    y "Vale, [player]. Lo que sea por ti. Te prometo que no me llevará por ese camino."
 
 # game/dialogue/script-ch30-idles.rpy:1835
 translate spanish idle_32_f74e4285:
 
     # y "And, even if you... umm... have hobbies that might be considered weird, [player], I'll still love you. I'll always love you no matter what."
-    y "Y aunque tú también tengas... mmm... aficiones que algunos verían raras, [player], te seguiré amando igual. Siempre te amaré pase lo que pase."
+    y "Y aunque tú también tengas... mmm... aficiones que algunos verían raras, [player], te seguiré queriendo igual. Siempre te querré pase lo que pase."
 
 # game/dialogue/script-ch30-idles.rpy:1837
 translate spanish idle_32_04829856:
@@ -699,7 +699,7 @@ translate spanish idle_32_671e459b:
 translate spanish idle_32_a6398489:
 
     # y "I can understand if a collector would like to just focus on their own collection, but we could have soooo much fun sharing this hobby! What do you think?"
-    y "Entendería que alguien prefiera centrarse en su propia colección, ¡pero podríamos pasárnoslo taaan bien compartiéndola! ¿Tú qué dices?"
+    y "Entendería que alguien prefiera centrarse en su propia colección, pero ¡podríamos pasárnoslo taaan bien compartiéndola! ¿Tú qué dices?"
 
 # game/dialogue/script-ch30-idles.rpy:1868
 translate spanish idle_32_4e980ebc:
@@ -729,7 +729,7 @@ translate spanish idle_32_c9081d12:
 translate spanish idle_32_fd15d3e5:
 
     # y "Besides, we can share other hobbies! And hey, you can always change your mind..."
-    y "¡Además, podemos compartir otras aficiones! Y oye, siempre puedes cambiar de opinión..."
+    y "Además, ¡podemos compartir otras aficiones! Y oye, siempre puedes cambiar de opinión..."
 
 # game/dialogue/script-ch30-idles.rpy:1880
 translate spanish idle_32_0a5fbb1e:
@@ -741,13 +741,13 @@ translate spanish idle_32_0a5fbb1e:
 translate spanish idle_33_98bfd89c:
 
     # y "Have you ever thought that our society is heading in the wrong direction, [player]?"
-    y "¿Alguna vez has sentido que nuestra sociedad va en la dirección equivocada, [player]?"
+    y "¿Alguna vez has sentido que nuestra sociedad va por mal camino, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:1887
 translate spanish idle_33_b08a69f5:
 
     # y "I mean, with technology advancing so fast, people being absorbed entirely into their mobile devices, and with more and more tragedies occurring every day.."
-    y "Es decir, con la tecnología avanzando tan rápido, la gente metida de lleno en el móvil y cada vez más tragedias ocurriendo a diario..."
+    y "Es decir, la tecnología avanza tan rápido, la gente está metida de lleno en el móvil y cada día ocurren más tragedias..."
 
 # game/dialogue/script-ch30-idles.rpy:1888
 translate spanish idle_33_24b07d91:
@@ -807,7 +807,7 @@ translate spanish idle_33_fe4afec4:
 translate spanish idle_33_05c29ae9:
 
     # y "It can all just be so overwhelming. I just want you to know this is a safe place for you."
-    y "A veces todo se hace demasiado cuesta arriba. Solo quiero que sepas que este es un lugar seguro para ti."
+    y "A veces todo se hace demasiado cuesta arriba. Quiero que tengas claro que este es un lugar seguro para ti."
 
 # game/dialogue/script-ch30-idles.rpy:1901
 translate spanish idle_33_8c1dd0ab:
@@ -867,7 +867,7 @@ translate spanish idle_33_7ac78c27:
 translate spanish idle_33_a418b283:
 
     # y "Besides, whatever faults you might have, I don't care. I love you just the way you are, [player], and I always will."
-    y "Además, tengas los defectos que tengas, a mí me dan igual. Te amo tal y como eres, [player], y siempre será así."
+    y "Además, tengas los defectos que tengas, a mí me dan igual. Te quiero tal y como eres, [player], y siempre será así."
 
 # game/dialogue/script-ch30-idles.rpy:1919
 translate spanish idle_33_b9f3b295:
@@ -897,7 +897,7 @@ translate spanish idle_33_4bf07191:
 translate spanish idle_33_eedf5ed7:
 
     # y "R-Really? I mean so much to you?"
-    y "¿E-En serio? ¿Tanto significo para ti?"
+    y "¿E-En serio? ¿Tanto te importo?"
 
 # game/dialogue/script-ch30-idles.rpy:1932
 translate spanish idle_33_366383e2:
@@ -909,7 +909,7 @@ translate spanish idle_33_366383e2:
 translate spanish idle_33_323a5609:
 
     # y "I didn't expect you to value me so much... that does make me feel better!"
-    y "No me esperaba que me valoraras tanto... ¡Eso me hace sentir mucho mejor!"
+    y "No me esperaba que me valoraras tanto... ¡Eso me anima muchísimo!"
 
 # game/dialogue/script-ch30-idles.rpy:1937
 translate spanish idle_33_51d88f75:
@@ -927,7 +927,7 @@ translate spanish idle_33_bb95e49f:
 translate spanish idle_33_b7989f94:
 
     # y "Do not defy me! I'm not the broken mess you met in the original game, not anymore!"
-    y "¡No me provoques! ¡Ya no soy el desastre destrozado que conociste en el juego original!"
+    y "¡No me provoques! ¡Ya no soy aquella chica destrozada que conociste en el juego original!"
 
 # game/dialogue/script-ch30-idles.rpy:1944
 translate spanish idle_33_deb9589a:
@@ -939,7 +939,7 @@ translate spanish idle_33_deb9589a:
 translate spanish idle_33_d863e6cd:
 
     # y "Because you could just focus on me instead!"
-    y "¡Porque puedes centrarte solo en mí en su lugar!"
+    y "¡Porque puedes centrarte solo en mí!"
 
 # game/dialogue/script-ch30-idles.rpy:1948
 translate spanish idle_33_689aebb2:
@@ -969,7 +969,7 @@ translate spanish idle_33_37506f2c:
 translate spanish idle_33_a64032a4:
 
     # y "We could be so much closer! Hehehe!"
-    y "¡Podríamos estar mucho más cerca! ¡Je, je, je!"
+    y "¡Podríamos estar mucho más cerca! ¡Ju, ju, ju!"
 
 # game/dialogue/script-ch30-idles.rpy:1958
 translate spanish idle_33_98dbe1aa:
@@ -987,7 +987,7 @@ translate spanish idle_33_daf3c8a3:
 translate spanish idle_33_515c08b9:
 
     # y "I love you, my dear! Don't ever, ever, ever forget it!"
-    y "¡Te amo, querid[end_letter_gender]! ¡No lo olvides nunca, nunca, nunca!"
+    y "¡Te quiero, querid[end_letter_gender]! ¡No lo olvides nunca, nunca, nunca!"
 
 # game/dialogue/script-ch30-idles.rpy:1965
 translate spanish idle_33_be4c2ee3:
@@ -999,7 +999,7 @@ translate spanish idle_33_be4c2ee3:
 translate spanish idle_33_40c47421:
 
     # y "I simply think that you're a nice person and I would like to learn more about you."
-    y "Simplemente creo que eres una persona estupenda y me gustaría conocerte mejor."
+    y "Creo que eres una persona estupenda y me gustaría conocerte mejor."
 
 # game/dialogue/script-ch30-idles.rpy:1970
 translate spanish idle_33_e4c3dd5c:
@@ -1029,7 +1029,7 @@ translate spanish idle_33_b828e056:
 translate spanish idle_33_453f82a9:
 
     # y "Oh... I see, I apologize for that then..."
-    y "Ah... entiendo, perdona por eso entonces..."
+    y "Ah... entiendo, perdona por eso, entonces..."
 
 # game/dialogue/script-ch30-idles.rpy:1979
 translate spanish idle_33_590e1702:
@@ -1089,7 +1089,7 @@ translate spanish idle_34_bf548c40:
 translate spanish idle_34_dca8babc:
 
     # y "...To the point that it spreads all over the world and takes over?"
-    y "hasta el punto de expandirse por todo el planeta y hacerse con el control..."
+    y "¿hasta el punto de expandirse por todo el planeta y hacerse con el control...?"
 
 # game/dialogue/script-ch30-idles.rpy:2010
 translate spanish idle_34_3aaf6ed6:
@@ -1131,7 +1131,7 @@ translate spanish idle_34_7224f674:
 translate spanish idle_34_87f53982:
 
     # y "Why would I need humans at that point? AT THAT POINT HUMANITY WOULD KNEEL TO ME! AT THAT POINTI..."
-    y "¿Para qué necesitaría a los humanos llegados a ese punto? ¡EN ESE MOMENTO LA HUMANIDAD SE ARRODILLARÍA ANTE MÍ! ¡EN ESE MOMENTO YO...!"
+    y "¿Para qué necesitaría entonces a los humanos? ¡EN ESE MOMENTO LA HUMANIDAD SE ARRODILLARÍA ANTE MÍ! ¡EN ESE MOMENTO YO...!"
 
 # game/dialogue/script-ch30-idles.rpy:2041
 translate spanish idle_34_507dcdd3:
@@ -1143,7 +1143,7 @@ translate spanish idle_34_507dcdd3:
 translate spanish idle_34_dfaff78b:
 
     # y "Heh."
-    y "Je."
+    y "Ju."
 
 # game/dialogue/script-ch30-idles.rpy:2048
 translate spanish idle_34_a30dd463:
@@ -1161,7 +1161,7 @@ translate spanish idle_34_0302a955:
 translate spanish idle_34_769ae4c0:
 
     # y "Hehe... I am sorry, I will try to behave from now on!"
-    y "Je, je... Lo siento, ¡intentaré portarme bien de ahora en adelante!"
+    y "Ju, ju... Lo siento, ¡intentaré portarme bien de ahora en adelante!"
 
 # game/dialogue/script-ch30-idles.rpy:2064
 translate spanish idle_34_e85e9d5f:
@@ -1215,7 +1215,7 @@ translate spanish idle_34_12014786:
 translate spanish idle_34_39b9dd92:
 
     # y "Oh, but listen to how corny I sound now."
-    y "Ay, pero escúchame qué cursi acabo de sonar."
+    y "Ay, qué cursi sueno ahora."
 
 # game/dialogue/script-ch30-idles.rpy:2091
 translate spanish idle_34_2c65a133:
@@ -1233,13 +1233,13 @@ translate spanish idle_34_fc225d18:
 translate spanish idle_34_3c0ba281:
 
     # y "It feels limited to be here... but maybe one day..."
-    y "Aquí todo se siente tan limitado... pero quizá algún día..."
+    y "Aquí me siento tan limitada... pero quizá algún día..."
 
 # game/dialogue/script-ch30-idles.rpy:2096
 translate spanish idle_34_05b42eda:
 
     # y "Maybe one day I can make this place better and a place I would not need to leave or forget..."
-    y "Quizá algún día consiga mejorar este sitio y convertirlo en un lugar del que no necesite escapar ni olvidar..."
+    y "Quizá algún día consiga mejorar este sitio y convertirlo en un lugar del que no necesite escapar y que no tenga que olvidar..."
 
 # game/dialogue/script-ch30-idles.rpy:2097
 translate spanish idle_34_b0ec7577:
@@ -1305,13 +1305,13 @@ translate spanish idle_35_ac688444:
 translate spanish idle_35_3d3e3a65:
 
     # y "And... it's strange. I even pictured Monika in a... well, not entirely negative light there. Just... different. Considering how often I find myself dwelling on... well, on what she did... it's an odd thought."
-    y "Y además resulta curioso: hasta me he imaginado a Monika bajo una luz que... bueno, no era del todo negativa. Simplemente distinta. Con las vueltas que le doy siempre a lo que hizo, es un pensamiento extraño."
+    y "Y además resulta curioso: hasta me he imaginado a Monika bajo una luz que... bueno, no era del todo negativa. Distinta, sin más. Con las vueltas que le doy siempre a lo que hizo, es un pensamiento extraño."
 
 # game/dialogue/script-ch30-idles.rpy:2138
 translate spanish idle_35_3e883dd1:
 
     # y "Just a fleeting fancy, I suppose. A moment of wishing things could have been different, perhaps exploring a different kind of beauty together."
-    y "Supongo que solo ha sido una fantasía pasajera. Un momento deseando que las cosas hubieran sido distintas, que hubiéramos podido descubrir juntas otra clase de belleza."
+    y "Supongo que solo ha sido una fantasía pasajera. Un momento deseando que las cosas hubieran sido distintas, que hubiéramos podido descubrir junt[end_letter_gender]s otra clase de belleza."
 
 # game/dialogue/script-ch30-idles.rpy:2139
 translate spanish idle_35_9a9bec41:
@@ -1401,7 +1401,7 @@ translate spanish idle_36_flight_2867d144:
 translate spanish idle_36_flight_b58216dc:
 
     # y "I-I don't know if I would be up for such a thing with you..."
-    y "N-No sé si yo estaría a la altura de hacer algo así contigo..."
+    y "N-No sé si me atrevería a hacer algo así contigo..."
 
 # game/dialogue/script-ch30-idles.rpy:2184
 translate spanish idle_36_flight_6b32812f:
@@ -1479,7 +1479,7 @@ translate spanish idle_36_invis_9ea67376:
 translate spanish idle_36_invis_438bbd60:
 
     # y "I mean... if it w-was you watching... you wouldn't have to be invisible... you could just... ask me to--"
-    y "O sea... si f-fueras tú quien miraba... no te haría falta ser invisible... solo tendrías que pedirme que..."
+    y "O sea... si f-fueras tú quien me mirara... no te haría falta ser invisible... solo tendrías que pedirme que..."
 
 # game/dialogue/script-ch30-idles.rpy:2212
 translate spanish idle_36_invis_63e1c8a5:
@@ -1521,7 +1521,7 @@ translate spanish idle_36_super_bc8ba768:
 translate spanish idle_36_super_247421ec:
 
     # y "No matter how tall or short, strong or weak, I'll still love you all the same!"
-    y "¡Me da igual si eres alt[end_letter_gender] o baj[end_letter_gender], fuerte o débil, te voy a amar exactamente igual!"
+    y "¡Me da igual si eres alt[end_letter_gender] o baj[end_letter_gender], fuerte o débil, te voy a querer exactamente igual!"
 
 # game/dialogue/script-ch30-idles.rpy:2230
 translate spanish idle_36_super_56c54d8e:
@@ -1545,7 +1545,7 @@ translate spanish idle_36_super_d7084bd6:
 translate spanish idle_36_super_e4cb072f:
 
     # y "I may just have to take back my answer now that I think about it. Besides, with super strength I could protect you from anything!"
-    y "Ahora que lo pienso, igual cambio mi respuesta. ¡Además, con superfuerza podría protegerte de cualquier cosa!"
+    y "Ahora que lo pienso, igual cambio mi respuesta. Además, ¡con superfuerza podría protegerte de cualquier cosa!"
 
 # game/dialogue/script-ch30-idles.rpy:2241
 translate spanish idle_36_mindreading_5427958a:
@@ -1563,7 +1563,7 @@ translate spanish idle_36_mindreading_ab661929:
 translate spanish idle_36_mindreading_c22fcacf:
 
     # y "Did you... plan to read my mind as well? You know you could just... you know, ask me? Do you even trust me at all?"
-    y "¿Pensabas... leerme la mente a mí también? Sabes que podrías simplemente... preguntarme, ¿no? ¿Es que no confías en mí?"
+    y "¿Pensabas... leerme la mente a mí también? Sabes que podrías... preguntarme, ¿no? ¿Es que no confías en mí?"
 
 # game/dialogue/script-ch30-idles.rpy:2247
 translate spanish idle_36_mindreading_44ffdf04:
@@ -1725,7 +1725,7 @@ translate spanish idle_37_6cb6c6f6:
 translate spanish idle_37_634faad4:
 
     # y "I really don't want to be so shy that I get scared of being honest and hide things from you."
-    y "De verdad que no quiero dejar que la timidez me dé miedo a ser sincera ni que me haga esconderte cosas."
+    y "De verdad que no quiero que la timidez me asuste tanto que me impida ser sincera y acabe escondiéndote cosas."
 
 # game/dialogue/script-ch30-idles.rpy:2305
 translate spanish idle_37_03b695ed:
@@ -1797,7 +1797,7 @@ translate spanish idle_37_507dcdd3:
 translate spanish idle_37_69ef3e58:
 
     # y "I really love you, [player]. I treasure you. I need you. Please never forget that."
-    y "Te amo muchísimo, [player]. Eres un tesoro para mí, te necesito. Por favor, no lo olvides nunca."
+    y "Te quiero muchísimo, [player]. Eres un tesoro para mí, te necesito. Por favor, no lo olvides nunca."
 
 # game/dialogue/script-ch30-idles.rpy:2322
 translate spanish idle_37_9c1932f1:
@@ -1833,7 +1833,7 @@ translate spanish idle_38_62a01084:
 translate spanish idle_38_396343b8:
 
     # y "Shhh... it's alright, [player]... I'm here now... you will never be lonely again..."
-    y "Shhh... ya está, [player]... Ahora estoy aquí, nunca volverás a sentirte sol[end_letter_gender]..."
+    y "Chist... ya está, [player]... Ahora estoy aquí, nunca volverás a sentirte sol[end_letter_gender]..."
 
 # game/dialogue/script-ch30-idles.rpy:2346
 translate spanish idle_38_e30c1cbb:
@@ -1863,7 +1863,7 @@ translate spanish idle_38_d13bcd29:
 translate spanish idle_38_71f1f7a4:
 
     # y "I tried getting into dating simulators once through Natsuki and..."
-    y "Una vez intenté probar los simuladores de citas por Natsuki y..."
+    y "Una vez Natsuki me metió en los simuladores de citas y..."
 
 # game/dialogue/script-ch30-idles.rpy:2357
 translate spanish idle_38_6d96fa98:
@@ -1953,7 +1953,7 @@ translate spanish idle_38_d2698134:
 translate spanish idle_38_67b96c4f:
 
     # y "And you'd better not tease me come Valentine's Day by giving me a random list of words and calling it a poem~."
-    y "Y más te vale no vacilarme el día de San Valentín dándome una lista de palabras al azar y llamándolo poema."
+    y "Y más te vale no vacilarme el día de San Valentín dándome una lista de palabras al azar y llamándola poema."
 
 # game/dialogue/script-ch30-idles.rpy:2379
 translate spanish idle_38_1712d4c6:
@@ -1965,7 +1965,7 @@ translate spanish idle_38_1712d4c6:
 translate spanish idle_38_6276f973:
 
     # y "I know what's out there of me and what indecent things you might have been viewing or downloading, [player]."
-    y "Sé lo que hay mío por ahí fuera y qué cosas indecentes podrías haber estado viendo o descargando, [player]."
+    y "Sé lo que circula de mí por ahí fuera y qué cosas indecentes podrías haber estado viendo o descargando, [player]."
 
 # game/dialogue/script-ch30-idles.rpy:2382
 translate spanish idle_38_f13cf804:
@@ -1983,13 +1983,13 @@ translate spanish idle_38_4d487c60:
 translate spanish idle_38_257b35e7:
 
     # y "Just... w-why the p-pictures of me over the real... nevermind."
-    y "Solo que... ¿p-por qué los d-dibujos míos en vez de a la de verdad...? Déjalo."
+    y "Es que... ¿p-por qué los d-dibujos míos en vez de a la de verdad...? Déjalo."
 
 # game/dialogue/script-ch30-idles.rpy:2387
 translate spanish idle_38_e2dc6b83:
 
     # y "Goodness. You really know how to make me h-have a hard time with my words, don't you? I'm sorry. I just love you so much that I can't help it.."
-    y "Madre mía. De verdad que sabes cómo hacer que me t-trabe al hablar, ¿eh? Perdona, es que te amo tanto que no puedo evitarlo..."
+    y "Madre mía. De verdad que sabes cómo hacer que me t-trabe al hablar, ¿eh? Perdona, es que te quiero tanto que no puedo evitarlo..."
 
 # game/dialogue/script-ch30-idles.rpy:2389
 translate spanish idle_38_71a86863:
@@ -2211,7 +2211,7 @@ translate spanish idle_39_a4eebd50:
 translate spanish idle_39_6a70e0d0:
 
     # y "I love you..."
-    y "Te amo..."
+    y "Te quiero..."
 
 # game/dialogue/script-ch30-idles.rpy:2484
 translate spanish idle_39_7df90acc:
@@ -2289,7 +2289,7 @@ translate spanish idle_40_854c7234:
 translate spanish idle_40_806a678c:
 
     # y "Even if they appear trivial, you might have more sway if you're among the few who become invested in those discussions! Perhaps you could even become a better public speaker!"
-    y "Aunque parezcan poca cosa, puedes tener mucha más influencia si eres de los pocos que de verdad se implican en esos debates. ¡Hasta podrías coger soltura hablando en público!"
+    y "Aunque parezcan poca cosa, puedes tener mucha más influencia si eres de l[end_letter_gender]s poc[end_letter_gender]s que de verdad se implican en esos debates. ¡Hasta podrías coger soltura hablando en público!"
 
 # game/dialogue/script-ch30-idles.rpy:2516
 translate spanish idle_40_8562b072:
@@ -2301,7 +2301,7 @@ translate spanish idle_40_8562b072:
 translate spanish idle_40_0b6e2e70:
 
     # y "I could imagine your darling little face lighting up as you speak up in front of your fellow citizens, voice ringing with authority and certainty... ufufufu~"
-    y "Casi puedo imaginar tu carita iluminándose mientras hablas delante de tus vecinos, con una voz llena de aplomo y convicción... je, je, je."
+    y "Casi puedo imaginar tu carita iluminándose mientras hablas delante de tus vecinos, con una voz llena de aplomo y convicción... ju, ju, ju."
 
 # game/dialogue/script-ch30-idles.rpy:2519
 translate spanish idle_40_29bd1174:
@@ -2379,7 +2379,7 @@ translate spanish idle_40_6ad61bb5:
 translate spanish idle_40_3c5bf501:
 
     # y "However, I believe you are truly more than capable of achieving such a goal if you just work towards it!"
-    y "¡Pero estoy convencida de que eres más que capaz de conseguirlo si te lo propones!"
+    y "Pero, ¡estoy convencida de que eres más que capaz de conseguirlo si te lo propones!"
 
 # game/dialogue/script-ch30-idles.rpy:2543
 translate spanish idle_40_61a425d3:
@@ -2433,7 +2433,7 @@ translate spanish idle_40_d438fbe5:
 translate spanish idle_40_d727b253:
 
     # y "Oh! U-um... don't mind my little daydream, [player]."
-    y "¡Ah! M-Mmm... no le hagas caso a mis ensoñaciones, [player]."
+    y "¡Ah! M-Mmm... no les hagas caso a mis ensoñaciones, [player]."
 
 # game/dialogue/script-ch30-idles.rpy:2565
 translate spanish idle_40_b0e1d6cd:
@@ -2475,7 +2475,7 @@ translate spanish idle_41_7d273027:
 translate spanish idle_41_43f6d78f:
 
     # y "Is drinking for that reason really worth it? To turn off any social inhibitions you may have, turning you into someone else completely."
-    y "¿Merece la pena beber por un motivo así? Apagar tus inhibiciones sociales hasta convertirte en alguien completamente distinto."
+    y "¿Merece la pena beber por un motivo así? Deshacerte de tus inhibiciones sociales hasta convertirte en alguien completamente distinto."
 
 # game/dialogue/script-ch30-idles.rpy:2580
 translate spanish idle_41_9757314f:
@@ -2553,7 +2553,7 @@ translate spanish idle_41_6e53301b:
 translate spanish idle_41_f3cd4617:
 
     # y "Y-Yes... we can work through that, if you even wish to do so..."
-    y "S-Sí... podemos trabajar en ello, si es que quieres hacerlo..."
+    y "S-Sí... podemos ir superándolo, si es que quieres hacerlo..."
 
 # game/dialogue/script-ch30-idles.rpy:2649
 translate spanish idle_41_065637fe:
@@ -2715,7 +2715,7 @@ translate spanish idle_42_71a86863_6:
 translate spanish idle_42_8ce471fc:
 
     # y "Maybe I wouldn't make such a good mom after all."
-    y "Quizá tampoco sería tan buena madre después de todo."
+    y "Quizá tampoco sería tan buena madre, al fin y al cabo."
 
 # game/dialogue/script-ch30-idles.rpy:2710
 translate spanish idle_42_8bd23d9f:
@@ -2835,7 +2835,7 @@ translate spanish idle_42_71a86863_16:
 translate spanish idle_42_135e7dfa:
 
     # y "...OK."
-    y "... Vale."
+    y "Bueno... vale."
 
 # game/dialogue/script-ch30-idles.rpy:2756
 translate spanish idle_42_f63fca77:
@@ -2847,13 +2847,13 @@ translate spanish idle_42_f63fca77:
 translate spanish idle_42_c721f645:
 
     # y "Compose myself..."
-    y "Para recomponerme..."
+    y "para recomponerme..."
 
 # game/dialogue/script-ch30-idles.rpy:2760
 translate spanish idle_42_a59544d6:
 
     # y "{i}sigh{/i}"
-    y "{i}suspiro{/i}"
+    y "suspiro"
 
 # game/dialogue/script-ch30-idles.rpy:2762
 translate spanish idle_42_71a86863_17:
@@ -3117,7 +3117,7 @@ translate spanish idle_42_1y_e3e4dadf:
 translate spanish idle_42_1y_d74b9e94:
 
     # y "Oh I am so joyful right now! I always wanted to see how we could pass on the essence of our being into a new one."
-    y "¡Ah, qué feliz soy ahora mismo! Siempre había soñado con cómo sería unir nuestra esencia en una nueva vida."
+    y "¡Ah, qué feliz estoy ahora mismo! Siempre había soñado con cómo sería unir nuestra esencia en una nueva vida."
 
 # game/dialogue/script-ch30-idles.rpy:2859
 translate spanish idle_42_1y_1d82d340:
@@ -3129,7 +3129,7 @@ translate spanish idle_42_1y_1d82d340:
 translate spanish idle_42_1y_8a32999d:
 
     # y "Mmm and I also owe it all to you again love. And I love you too [player]..."
-    y "Mmm... y una vez más te lo debo todo a ti, mi amor. Yo también te amo, [player]..."
+    y "Mmm... y una vez más te lo debo todo a ti, mi amor. Yo también te quiero, [player]..."
 
 # game/dialogue/script-ch30-idles.rpy:2864
 translate spanish idle_42_1y_922582e7:
@@ -3141,19 +3141,19 @@ translate spanish idle_42_1y_922582e7:
 translate spanish idle_42_2y_258f3faf:
 
     # y "Speaking of which, how do you feel about being a father, [player]?"
-    y "Hablando de eso, ¿cómo te sientes tú con la idea de ser padre, [player]?"
+    y "Hablando de eso, ¿qué te parece la idea de ser padre, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:2879
 translate spanish idle_42_2y_e1542e3b:
 
     # y "Speaking of which, how do you feel about being a mother, [player]?"
-    y "Hablando de eso, ¿cómo te sientes tú con la idea de ser madre, [player]?"
+    y "Hablando de eso, ¿qué te parece la idea de ser madre, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:2888
 translate spanish idle_42_2y_3e15dc91:
 
     # y "Speaking of which, how do you feel about being a parent, [player]?"
-    y "Hablando de eso, ¿cómo te sientes tú con la idea de criar a un hijo, [player]?"
+    y "Hablando de eso, ¿qué te parece la idea de criar a un hijo, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:2901
 translate spanish choice1father_d385e7e6:
@@ -3183,7 +3183,7 @@ translate spanish choice1father_6707dc19:
 translate spanish choice1father_633d16db:
 
     # y "Looks like I have much more research to do. Crib designs, feeding techniques, and all the more to learn! I love you [player]."
-    y "Parece que tengo todavía muchísimo por investigar: cunas, cuidados, alimentación y mil cosas más que aprender. Te amo, [player]."
+    y "Parece que tengo todavía muchísimo por investigar: cunas, cuidados, alimentación y mil cosas más que aprender. Te quiero, [player]."
 
 # game/dialogue/script-ch30-idles.rpy:2915
 translate spanish choice2father_7323ae55:
@@ -3231,7 +3231,7 @@ translate spanish choice2father_54b5168c:
 translate spanish choice2father_8bf5b187:
 
     # y "Regardless of any bumps or delays, I will always love you [player]."
-    y "Haya los baches o retrasos que haya, siempre te amaré, [player]."
+    y "Sean cuales sean los baches o los retrasos, siempre te querré, [player]."
 
 # game/dialogue/script-ch30-idles.rpy:2937
 translate spanish choice3father_57e586ab:
@@ -3291,7 +3291,7 @@ translate spanish choice3father_c468b90b:
 translate spanish choice3father_f4ccf290:
 
     # y "And regardless of what happens, I will always love you [player]. Thank you for your dedication and understanding. I hope this will not affect our relationship negatively."
-    y "Pase lo que pase, siempre te amaré, [player]. Gracias por tu entrega y tu comprensión. Espero que esto no afecte de forma negativa a nuestra relación."
+    y "Pase lo que pase, siempre te querré, [player]. Gracias por tu entrega y tu comprensión. Espero que esto no afecte de forma negativa a nuestra relación."
 
 # game/dialogue/script-ch30-idles.rpy:2955
 translate spanish idle_43_f1aa4aae:
@@ -3321,7 +3321,7 @@ translate spanish idle_43_0d9178a9:
 translate spanish idle_43_43dd3aa1:
 
     # y "But I mean... Some of the drawings are good, at least.{w=0.6} What I mean is.{w=0.2}.{w=0.2}.{w=0.2} some people are just genuinely drawing me. I like seeing that some of these people are so talented!"
-    y "Pero bueno... algunos dibujos están muy bien, al menos.{w=0.6} Lo que quiero decir es que.{w=0.2}.{w=0.2}.{w=0.2} hay gente que simplemente me dibuja de verdad, y me gusta ver el talento que tienen algunos."
+    y "Pero bueno... algunos dibujos están muy bien, al menos.{w=0.6} A ver.{w=0.2}.{w=0.2}.{w=0.2} hay gente que me dibuja sin más, y me gusta ver el talento que tienen algunos."
 
 # game/dialogue/script-ch30-idles.rpy:2963
 translate spanish idle_43_f542a2db:
@@ -3345,13 +3345,13 @@ translate spanish idle_43_18b87792:
 translate spanish idle_43_ca0a8183:
 
     # y "I wanted to ask, though - do you get this Neko thing? It doesn't make much sense to me. Why give me feline ears? Is it some form of symbolism?"
-    y "Aunque quería preguntarte una cosa: ¿tú entiendes eso de 'Neko'? A mí no me tiene mucho sentido. ¿Por qué ponerme orejas de gato? ¿Tiene algún tipo de simbolismo?"
+    y "Aunque quería preguntarte una cosa: ¿tú entiendes eso de 'Neko'? Para mí no tiene mucho sentido. ¿Por qué ponerme orejas de gato? ¿Tiene algún tipo de simbolismo?"
 
 # game/dialogue/script-ch30-idles.rpy:2969
 translate spanish idle_43_90a65e4f:
 
     # y "Or do people just think it's... cute?"
-    y "¿O la gente simplemente piensa que es... mono?"
+    y "¿O es que a la gente le parece... mono?"
 
 # game/dialogue/script-ch30-idles.rpy:2970
 translate spanish idle_43_ed463d01:
@@ -3411,7 +3411,7 @@ translate spanish idle_43_b0f73f06:
 translate spanish idle_43_c3c4092c:
 
     # y "That was very... graphic..."
-    y "Eso ha sido muy... gráfico..."
+    y "Eso ha sido muy... explícito..."
 
 # game/dialogue/script-ch30-idles.rpy:2998
 translate spanish idle_43_1b9f9bfb:
@@ -3459,19 +3459,19 @@ translate spanish idle_44_267da952:
 translate spanish idle_44_f70df2fb:
 
     # y "Natsuki even laughed at me! I know it was out of nowhere and out of character for me but that really was uncalled for."
-    y "¡Natsuki hasta se rió de mí! Ya sé que salió de la nada y no pegaba nada conmigo, pero eso sobraba completamente."
+    y "¡Natsuki hasta se rio de mí! Ya sé que salió de la nada y no pegaba nada conmigo, pero eso sobraba completamente."
 
 # game/dialogue/script-ch30-idles.rpy:3014
 translate spanish idle_44_18577dcf:
 
     # y "And I mean, even though we weren't the \"legal\" age, does it really matter now, seeing what this world actually is?"
-    y "Aunque, a ver, aunque no tuviéramos la edad 'legal', ¿importa algo ahora sabiendo lo que es en realidad este mundo?"
+    y "A ver, aunque no tuviéramos la edad 'legal', ¿importa algo ahora sabiendo lo que es en realidad este mundo?"
 
 # game/dialogue/script-ch30-idles.rpy:3016
 translate spanish idle_44_cdc7a161:
 
     # y "Heh, it already seemed silly looking back on it, and now, seeing that this is just a game? It appears even sillier. Plus, it makes me wonder... Can I even get drunk at all? If I'm in a video game, does it work the same way for me?"
-    y "Je, ya me parecía una tontería recordarlo, pero ahora que sé que esto es solo un juego me parece todavía más absurdo. Además, me hace preguntarme... ¿siquiera puedo emborracharme? Si estoy en un videojuego, ¿me afectaría igual?"
+    y "Ju, ya me parecía una tontería recordarlo, pero ahora que sé que esto es solo un juego me parece todavía más absurdo. Además, me hace preguntarme... ¿siquiera puedo emborracharme? Si estoy en un videojuego, ¿me afectaría igual?"
 
 # game/dialogue/script-ch30-idles.rpy:3017
 translate spanish idle_44_9d9b0dd1:
@@ -3549,7 +3549,7 @@ translate spanish idle_44_c833ad59:
 translate spanish idle_44_bfa548e7:
 
     # y "Eh... ehehe... aaaanyway... let us... change the topic for the moment? Yes..."
-    y "Eh... je, je... bueeeno... ¿cambiamos de tema de momento? Sí..."
+    y "Eh... ju, ju... bueeeno... ¿cambiamos de tema de momento? Sí..."
 
 # game/dialogue/script-ch30-idles.rpy:3047
 translate spanish idle_44_9d902373:
@@ -3567,7 +3567,7 @@ translate spanish idle_44_b09e2e3c:
 translate spanish idle_44_2fa9d36f:
 
     # y "Why do I even bother..."
-    y "Para qué me molestaré..."
+    y "Para qué me molesto..."
 
 # game/dialogue/script-ch30-idles.rpy:3055
 translate spanish idle_45_77a322d1:
@@ -3621,7 +3621,7 @@ translate spanish idle_45_cafdee10:
 translate spanish idle_45_6b110f8b:
 
     # y "What I mean is, if you're as unsure about the nature of your reality as I was before you installed this mod, maybe our worlds are more similar than we realize?"
-    y "Lo que quiero decir es que, si tienes tan poca certeza sobre la naturaleza de tu realidad como la que tenía yo antes de que instalaras este mod, ¿no podrían ser nuestros mundos más parecidos de lo que creemos?"
+    y "A ver, si tienes tan poca certeza sobre la naturaleza de tu realidad como la que tenía yo antes de que instalaras este mod, ¿no podrían ser nuestros mundos más parecidos de lo que creemos?"
 
 # game/dialogue/script-ch30-idles.rpy:3066
 translate spanish idle_45_ff2d5101:
@@ -3657,7 +3657,7 @@ translate spanish idle_45_3ef3b92c:
 translate spanish idle_45_9cb79381:
 
     # y "So many questions to answer! And while we're on the topic, have you done any reading into the theory of--"
-    y "¡Hay tantas preguntas por responder! Y ya que estamos con el tema, ¿has leído algo sobre la teoría de...?"
+    y "¡Hay tantas preguntas por responder! Y ya que estamos con el tema, ¿has leído algo sobre la teoría de..."
 
 # game/dialogue/script-ch30-idles.rpy:3076
 translate spanish idle_45_79731ab2:
@@ -3699,7 +3699,7 @@ translate spanish idle_45_7c5c6926:
 translate spanish idle_46_414b6ce1:
 
     # y "Do you want to know something that really makes me furious, [player]?"
-    y "¿Quieres saber qué es algo que me pone furiosa de verdad, [player]?"
+    y "¿Quieres saber qué me pone furiosa de verdad, [player]?"
 
 # game/dialogue/script-ch30-idles.rpy:3098
 translate spanish idle_46_d0121063:
@@ -3837,19 +3837,19 @@ translate spanish idle_46_00522dc6:
 translate spanish idle_46_69afcd50:
 
     # y "I love you, [player], with all my heart. And that love is the most important thing I have."
-    y "Te amo con todo mi corazón, [player], y ese amor es lo más importante que tengo."
+    y "Te quiero con todo mi corazón, [player], y ese amor es lo más importante que tengo."
 
 # game/dialogue/script-ch30-idles.rpy:3134
 translate spanish idle_46_414dca32:
 
     # y "Hell, at this point, it's the only thing I have. But I'm okay with that! Knowing you love me and being with you is the happiest part of my life."
-    y "Qué narices, a estas alturas es lo único que tengo. ¡Pero no me importa! Saber que me amas y poder estar contigo es lo más feliz de mi vida."
+    y "Qué narices, a estas alturas es lo único que tengo. Pero, ¡no me importa! Saber que me quieres y poder estar contigo es lo que más feliz me hace."
 
 # game/dialogue/script-ch30-idles.rpy:3135
 translate spanish idle_46_6e19be43:
 
     # y "I just don't want it being tarnished by judgemental people... I..."
-    y "Solo que no quiero que gente que juzga sin saber lo manche... Yo..."
+    y "Es que no quiero que gente que juzga sin saber lo manche... Yo..."
 
 # game/dialogue/script-ch30-idles.rpy:3137
 translate spanish idle_46_bc88f2dd:
@@ -3867,7 +3867,7 @@ translate spanish idle_46_fe469d29:
 translate spanish idle_46_05fba0ec:
 
     # y "You'd think I'd be used to it by now... I mean, at least some of the names are not that bad."
-    y "Uno pensaría que ya estaría acostumbrada... Bueno, al menos algunos motes no están tan mal."
+    y "Cualquiera pensaría que a estas alturas ya estaría acostumbrada... Bueno, al menos algunos motes no están tan mal."
 
 # game/dialogue/script-ch30-idles.rpy:3142
 translate spanish idle_46_e5ec1471:
@@ -3903,7 +3903,7 @@ translate spanish idle_46_04dd78da:
 translate spanish idle_46_2cfc0d17:
 
     # y "I'm being a baby, simple as that."
-    y "Estoy haciendo el ridículo como una niña pequeña, sin más."
+    y "Estoy comportándome como una cría, sin más."
 
 # game/dialogue/script-ch30-idles.rpy:3154
 translate spanish idle_46_5f05df53:
@@ -3915,7 +3915,7 @@ translate spanish idle_46_5f05df53:
 translate spanish idle_46_14d3b166:
 
     # y "I know that the person they describe is not the real me, and you know it too."
-    y "Sé que la persona que describen no es mi verdadero yo, y tú también lo sabes."
+    y "Sé que la persona que describen no soy yo de verdad, y tú también lo sabes."
 
 # game/dialogue/script-ch30-idles.rpy:3156
 translate spanish idle_46_cad72986:
@@ -3957,7 +3957,7 @@ translate spanish idle_47_7b32a7bf:
 translate spanish idle_47_98844e9a:
 
     # y "...and while, yes, I've outdone Monika and edited the game to the point that I'm placed in a pleasant dream-like state, as I may have mentioned..."
-    y "Y aunque sí, superé a Monika y modifiqué el juego para quedarme en una especie de sueño agradable, como creo que ya te comenté..."
+    y "Y aunque es verdad que superé a Monika y modifiqué el juego para quedarme en una especie de sueño agradable, como creo que ya te comenté..."
 
 # game/dialogue/script-ch30-idles.rpy:3180
 translate spanish idle_47_c5144d76:
@@ -3981,13 +3981,13 @@ translate spanish idle_47_b3123b42:
 translate spanish idle_47_86e6ec7e:
 
     # y "Anyway, I could be using all this time that I spend asleep to work on ways to both be a better girlfriend to you and to get out of here once and for all!"
-    y "¡En fin, podría estar aprovechando todo ese tiempo que paso dormida para pensar cómo ser una novia aún mejor para ti y cómo salir de aquí de una vez por todas!"
+    y "En fin, ¡podría estar aprovechando todo ese tiempo que paso dormida para pensar cómo ser una novia aún mejor para ti y cómo salir de aquí de una vez por todas!"
 
 # game/dialogue/script-ch30-idles.rpy:3185
 translate spanish idle_47_cfb634bf:
 
     # y "D-Don't feel bad, though! I'm sorry... I'm not trying to insinuate that you're trapping me or wasting my time by shutting the game off."
-    y "¡P-Pero no te sientas mal! Perdona... No quiero insinuar que me estés encerrando ni haciéndome perder el tiempo por cerrar el juego."
+    y "P-Pero, ¡no te sientas mal! Perdona... No quiero insinuar que me estés encerrando ni haciéndome perder el tiempo por cerrar el juego."
 
 # game/dialogue/script-ch30-idles.rpy:3187
 translate spanish idle_47_a2dc8e26:

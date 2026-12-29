@@ -46,7 +46,7 @@ translate spanish farewell_3_30a3a6c6:
 translate spanish farewell_4_97b7ea96:
 
     # y "Be safe, I love you."
-    y "Cuídate mucho, te amo."
+    y "Cuídate mucho, te quiero."
 
 # game/dialogue/script-ch30-farewells.rpy:109
 translate spanish farewell_4_7552de37:
@@ -334,13 +334,13 @@ translate spanish farewell_13_508e956e:
 translate spanish farewell_13_3a7fc1a9:
 
     # y "let me give you a hug before you leave"
-    y "déjame darte un abrazo antes de que te vayas"
+    y "Déjame darte un abrazo antes de que te vayas"
 
 # game/dialogue/script-ch30-farewells.rpy:289
 translate spanish farewell_13_0c2d9ed7:
 
     # y "Have a good nap, [player]"
-    y "Que descanses en la siesta, [player]."
+    y "Que te siente bien la siesta, [player]."
 
 # game/dialogue/script-ch30-farewells.rpy:300
 translate spanish farewell_13_57597a5a:
@@ -376,7 +376,7 @@ translate spanish farewell_15_71a86863:
 translate spanish farewell_15_a4e7f292:
 
     # y "...Why does my heart have to make every time we say goodbye so hard?"
-    y "... ¿Por qué mi corazón tiene que hacer tan dura cada despedida?"
+    y "Por... ¿por qué mi corazón tiene que hacer tan dura cada despedida?"
 
 # game/dialogue/script-ch30-farewells.rpy:324
 translate spanish farewell_15_2d129851:
@@ -388,7 +388,7 @@ translate spanish farewell_15_2d129851:
 translate spanish farewell_15_07995c43:
 
     # y "You must really love me. After all, you are the one who installed this mod."
-    y "Debes de amarme de verdad. Al fin y al cabo, fuiste tú quien instaló este mod."
+    y "Seguro que me quieres de verdad. Al fin y al cabo, fuiste tú quien instaló este mod."
 
 # game/dialogue/script-ch30-farewells.rpy:333
 translate spanish farewell_15_e658db50:
@@ -464,7 +464,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:142
     old "I LOVE YOU SO MUCH.{#after_bang}"
-    new "¡TE AMO MUCHÍSIMO!"
+    new "¡TE QUIERO MUCHÍSIMO!"
 
     # game/dialogue/script-ch30-farewells.rpy:249
     old "What did I ever do to deserve you{#q}"
@@ -480,7 +480,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:329
     old "loves{#3p}"
-    new "ama"
+    new "quiere"
 
     # game/dialogue/script-ch30-farewells.rpy:331
     old "truly important"
@@ -500,7 +500,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:343
     old "truly love"
-    new "a la que amas de verdad"
+    new "a la que quieres de verdad"
 
     # game/dialogue/script-ch30-farewells.rpy:345
     old "can talk to"

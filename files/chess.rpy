@@ -28,7 +28,7 @@ translate spanish chess_dde3ed59:
 translate spanish chess_e472e3dd:
 
     # y "Perhaps some other time, then."
-    y "Quizá en otra ocasión, entonces."
+    y "quizá en otra ocasión, entonces."
 
 # game/chess.rpy:22
 translate spanish chess_2fc3b5ce:
@@ -46,7 +46,7 @@ translate spanish chess_4af5053a:
 translate spanish chess_9e5485f8:
 
     # y "Well, sure, I guess I wouldn't really mind."
-    y "Bueno, claro, supongo que no me importaría demasiado."
+    y "bueno, claro, supongo que no me importaría demasiado."
 
 # game/chess.rpy:26
 translate spanish chess_9f63a45c:
@@ -76,7 +76,7 @@ translate spanish chess_4af5053a_1:
 translate spanish chess_8f422a2b:
 
     # y "Perhaps... some other time, then."
-    y "Quizá... en otra ocasión, entonces."
+    y "quizá... en otra ocasión, entonces."
 
 # game/chess.rpy:36
 translate spanish chess_8f95fed8:
@@ -88,7 +88,7 @@ translate spanish chess_8f95fed8:
 translate spanish chess_da554607:
 
     # y "Uhuhuhu~!"
-    y "¡Je, je, je!"
+    y "¡Ju, ju, ju!"
 
 # game/chess.rpy:39
 translate spanish chess_7ac4d85d_1:
@@ -112,19 +112,19 @@ translate spanish chess_8f82eb44:
 translate spanish chess_ae7f22e8:
 
     # y "Well..."
-    y "Bueno..."
+    y "bueno..."
 
 # game/chess.rpy:45
 translate spanish chess_6e92cc87:
 
     # y "Alright..."
-    y "Está bien..."
+    y "está bien..."
 
 # game/chess.rpy:46
 translate spanish chess_3b3aae3c:
 
     # y "Perhaps some other time, then..."
-    y "Quizá en otra ocasión, entonces..."
+    y "quizá en otra ocasión, entonces..."
 
 # game/chess.rpy:50
 translate spanish chess_5a6e12e4:
@@ -142,7 +142,7 @@ translate spanish chess_c48be35b:
 translate spanish chess_817bff8e:
 
     # y "Somehow you'll still find a way to humiliate me..."
-    y "De algún modo acabarás encontrando la manera de humillarme..."
+    y "De algún modo encontrarás la manera de humillarme..."
 
 # game/chess.rpy:54
 translate spanish chess_87ff6dd3:
@@ -154,7 +154,7 @@ translate spanish chess_87ff6dd3:
 translate spanish chess_25f08bd6:
 
     # y "Anyway, which difficulty do you want?"
-    y "En fin, ¿qué dificultad quieres?"
+    y "en fin, ¿qué dificultad quieres?"
 
 # game/chess.rpy:58
 translate spanish chess_4af5053a_2:
@@ -166,7 +166,7 @@ translate spanish chess_4af5053a_2:
 translate spanish chess_04fa447e:
 
     # y "Well... I see..."
-    y "Bueno... entiendo..."
+    y "bueno... entiendo..."
 
 # game/chess.rpy:60
 translate spanish chess_f5482126:
@@ -196,7 +196,7 @@ translate spanish chess_35fb6b93:
 translate spanish chess_cf35142a:
 
     # y "Oh I see~ Trying to warm up with a slight challenge eh?"
-    y "Ah, ya veo. Calentando con un pequeño reto, ¿eh?"
+    y "Ah, ya veo. ¿Un pequeño reto para calentar, eh?"
 
 # game/chess.rpy:79
 translate spanish chess_ef0603b4:
@@ -214,7 +214,7 @@ translate spanish chess_4322c388:
 translate spanish chess_03257879:
 
     # y "Oh huhuhehehe... Really turning the dial up are you now, [player]?"
-    y "Ah, je, je, je... Así que quieres subir el nivel, ¿eh, [player]?"
+    y "Ah, ju, ju, ju, ju... así que quieres subir el nivel, ¿eh, [player]?"
 
 # game/chess.rpy:86
 translate spanish chess_4d990962:
@@ -232,7 +232,7 @@ translate spanish chess_93fbb8e0:
 translate spanish chess_e6d78206:
 
     # y "O-oh but don't go too hard on yourself [player]... Eheheh."
-    y "A-Ah, pero no te exijas demasiado, [player]... Je, je."
+    y "A-Ah, pero no te exijas demasiado, [player]... Ju, ju."
 
 # game/chess.rpy:93
 translate spanish chess_87e0cb84:
@@ -268,7 +268,7 @@ translate spanish chess_results_60856dea:
 translate spanish chess_results_1ce93b6e:
 
     # y "Better luck next time, [player]."
-    y "Más suerte la próxima vez, [player]."
+    y "A ver si tienes más suerte la próxima vez, [player]."
 
 translate spanish strings:
 

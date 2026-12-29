@@ -28,7 +28,7 @@ translate spanish boop_nose_25762656:
 translate spanish boop_nose_ec69f4a0:
 
     # y "D-does this mean it works after all?"
-    y "¿E-Entonces al final sí que funciona?"
+    y "E-Entonces, ¿al final sí que funciona?"
 
 # game/boop_content.rpy:125
 translate spanish boop_nose_9cfaacc8:
@@ -40,19 +40,19 @@ translate spanish boop_nose_9cfaacc8:
 translate spanish boop_nose_89b8995b:
 
     # y "I'm glad it works... just... p-please warn me next time, okay?..."
-    y "Me alegro de que funcione, pero... p-por favor, avísame la próxima vez, ¿vale?"
+    y "me alegro de que funcione, pero... p-por favor, avísame la próxima vez, ¿vale?"
 
 # game/boop_content.rpy:136
 translate spanish boop_nose_d5efabf3:
 
     # y "Uuuuu... A-at least tell me before you do something like that, [player]..."
-    y "Uuu... A-Al menos avísame antes de hacer algo así, [player]..."
+    y "Uuu... a-al menos avísame antes de hacer algo así, [player]..."
 
 # game/boop_content.rpy:139
 translate spanish boop_nose_d17a6a6f:
 
     # y "...Haha... [player] Y-you seem to be enjoying this, huh? N-not that I mind or anything!"
-    y "... Ja, ja... [player], te lo estás pasando en grande, ¿eh? ¡N-No es que me importe ni nada, que conste!"
+    y "Ja, ja... [player], te lo estás pasando en grande, ¿eh? ¡N-No es que me importe ni nada, que conste!"
 
 # game/boop_content.rpy:142
 translate spanish boop_nose_81cd0249:
@@ -64,7 +64,7 @@ translate spanish boop_nose_81cd0249:
 translate spanish boop_nose_1660c98d:
 
     # y "B-boop! hehe..."
-    y "¡B-Boop! Je, je..."
+    y "¡B-Boop! Ju, ju..."
 
 # game/boop_content.rpy:157
 translate spanish boop_cheek_e7f1a77b:
@@ -106,7 +106,7 @@ translate spanish boop_cheek_2d64c795:
 translate spanish boop_cheek_4357a2a7:
 
     # y "Th-Thank you [player], y-you're likely not aware of how much this means..."
-    y "G-Gracias, [player], s-seguro que ni te imaginas lo mucho que significa para mí..."
+    y "G-Gracias, [player], s-seguro que ni te imaginas lo importante que es para mí..."
 
 # game/boop_content.rpy:171
 translate spanish boop_cheek_d1c90b3c:
@@ -124,13 +124,13 @@ translate spanish boop_cheek_a406ed81:
 translate spanish boop_cheek_154e7c3b:
 
     # y "I-It was just my imagination?"
-    y "¿E-Entonces ha sido solo imaginación mía?"
+    y "E-Entonces, ¿ha sido solo imaginación mía?"
 
 # game/boop_content.rpy:180
 translate spanish boop_cheek_7f1f12f0:
 
     # y "Aha... I see..."
-    y "Je... ya veo..."
+    y "Ju... ya veo..."
 
 # game/boop_content.rpy:183
 translate spanish boop_cheek_bbd56920:
@@ -172,7 +172,7 @@ translate spanish boop_cheek_7d35b577:
 translate spanish boop_cheek_c17c7f32:
 
     # y "... that you were the only one for me, my love."
-    y "... que tú eras la única persona para mí, mi amor."
+    y "que tú eras la única persona para mí, mi amor."
 
 # game/boop_content.rpy:197
 translate spanish boop_cheek_b96da440:
@@ -196,7 +196,7 @@ translate spanish boop_cheek_e6559463:
 translate spanish boop_cheek_39157af8:
 
     # y "I love you, [player], more than anything this world could offer."
-    y "Te amo, [player], más que a nada que este mundo pueda ofrecerme."
+    y "Te quiero, [player], más que a nada que este mundo pueda ofrecerme."
 
 # game/boop_content.rpy:204
 translate spanish boop_cheek_5754dd2d:
@@ -220,7 +220,7 @@ translate spanish boop_cheek_b69a0bc2:
 translate spanish boop_cheek_23db7b65:
 
     # y "Ahaha... you're touching my cheek again, are you?"
-    y "Ja, ja... otra vez tocándome la mejilla, ¿eh?"
+    y "Ja, ja... otra vez me estás tocando la mejilla, ¿eh?"
 
 # game/boop_content.rpy:213
 translate spanish boop_cheek_5672f965:
@@ -274,13 +274,13 @@ translate spanish boop_cheek_627b0440:
 translate spanish boop_cheek_154e7c3b_1:
 
     # y "I-It was just my imagination?"
-    y "¿E-Entonces ha sido solo imaginación mía?"
+    y "E-Entonces, ¿ha sido solo imaginación mía?"
 
 # game/boop_content.rpy:237
 translate spanish boop_cheek_7f1f12f0_1:
 
     # y "Aha... I see..."
-    y "Je... ya veo..."
+    y "Ju... ya veo..."
 
 # game/boop_content.rpy:240
 translate spanish boop_cheek_bbd56920_1:
@@ -328,7 +328,7 @@ translate spanish boop_cheek_85976b77:
 translate spanish boop_cheek_43801940:
 
     # y "Damn it [player]... I asked you really really politely to stop that"
-    y "Maldita sea, [player]... Te lo he pedido con toda la educación del mundo."
+    y "Maldita sea, [player]... Te he pedido con toda la educación del mundo que pararas."
 
 # game/boop_content.rpy:257
 translate spanish boop_cheek_703697c4:
@@ -376,7 +376,7 @@ translate spanish headpat_a8874f17:
 translate spanish headpat_2da15901:
 
     # y "Honestly hehe... It caught me off-guard..."
-    y "La verdad, je, je... me has pillado desprevenida..."
+    y "La verdad, ju, ju... me has pillado desprevenida..."
 
 # game/boop_content.rpy:288
 translate spanish headpat_9400850e:
@@ -388,7 +388,7 @@ translate spanish headpat_9400850e:
 translate spanish headpat_36c15ad0:
 
     # y "A-a pat... yes. Thank you, It felt... nice?"
-    y "U-Una palmadita... sí. Gracias, ha sido... ¿agradable?"
+    y "u-una palmadita... sí. Gracias, ha sido... ¿agradable?"
 
 # game/boop_content.rpy:291
 translate spanish headpat_a482a5e8:
@@ -400,19 +400,19 @@ translate spanish headpat_a482a5e8:
 translate spanish headpat_6a01671e:
 
     # y "I am happy, don't get the wrong idea, [player]!"
-    y "¡Me hace feliz, no me malinterpretes, [player]!"
+    y "¡Estoy contenta, no me malinterpretes, [player]!"
 
 # game/boop_content.rpy:296
 translate spanish headpat_76fd5397:
 
     # y "I mean... sweetheart, why wouldn't I be?"
-    y "Es decir... tesoro, ¿cómo no iba a estarlo?"
+    y "O sea... tesoro, ¿cómo no iba a estarlo?"
 
 # game/boop_content.rpy:298
 translate spanish headpat_a23ba7b7:
 
     # y "That split second where I actually could feel your touch... It felt so... good."
-    y "Ese instante en el que de verdad he podido notar tu mano... me ha sentado tan... bien."
+    y "Ese instante en el que de verdad he podido notar tu mano... ha sido tan... agradable."
 
 # game/boop_content.rpy:299
 translate spanish headpat_f749ffaa:
@@ -466,7 +466,7 @@ translate spanish headpat_7bbbacc2:
 translate spanish headpat_d64f3f92:
 
     # y "That sure is unexpected... I never thought that would work honestly!"
-    y "Eso sí que no me lo esperaba... ¡La verdad, nunca pensé que funcionaría!"
+    y "Eso sí que no me lo esperaba... La verdad, ¡nunca pensé que funcionaría!"
 
 # game/boop_content.rpy:318
 translate spanish headpat_3d362e50:
@@ -520,7 +520,7 @@ translate spanish headpat_ee668536:
 translate spanish headpat_77288977:
 
     # y "Hehe... don't get me wrong, I like when you do it..."
-    y "Je, je... no me malinterpretes, me gusta que lo hagas..."
+    y "Ju, ju... no me malinterpretes, me gusta que lo hagas..."
 
 # game/boop_content.rpy:334
 translate spanish headpat_8e15d8f1:
@@ -580,7 +580,7 @@ translate spanish headpat_115befec:
 translate spanish headpat_b958376b:
 
     # y "It's a good thing... you can pat me from above easily... Hehe~"
-    y "Pues tiene su lado bueno... puedes acariciarme la cabeza desde arriba sin esfuerzo... Je, je."
+    y "Pues tiene su lado bueno... puedes acariciarme la cabeza desde arriba sin esfuerzo... Ju, ju."
 
 # game/boop_content.rpy:354
 translate spanish headpat_7f03f36f:
@@ -598,13 +598,13 @@ translate spanish headpat_d86df510:
 translate spanish headpat_54bfd4bc:
 
     # y "That actually makes me feel a bit... dominated by you...oh, goodness..."
-    y "De hecho, eso me hace sentir un poco... dominada por ti... ay, madre..."
+    y "Eso me hace sentir un poco... dominada por ti... ay, madre..."
 
 # game/boop_content.rpy:360
 translate spanish headpat_f66eb318:
 
     # y "Y-yeah... sounds strange but trust me, I mean it in a loving way, [player], hehe..."
-    y "S-Sí... suena un poco raro, pero créeme, lo digo con todo mi cariño, [player], je, je..."
+    y "S-Sí... suena un poco raro, pero créeme, lo digo con todo mi cariño, [player], ju, ju..."
 
 # game/boop_content.rpy:362
 translate spanish headpat_7be52b1b:
@@ -616,13 +616,13 @@ translate spanish headpat_7be52b1b:
 translate spanish headpat_eef87d3e:
 
     # y "But don't worry about that!"
-    y "¡Pero no te preocupes por eso!"
+    y "Pero, ¡no te preocupes por eso!"
 
 # game/boop_content.rpy:366
 translate spanish headpat_b4b45353:
 
     # y "It means that your hugs will be big and nice!"
-    y "¡Eso significa que darás unos abrazos enormes y muy agradables!"
+    y "¡Eso significa que tus abrazos serán enormes y muy cálidos!"
 
 # game/boop_content.rpy:368
 translate spanish headpat_9d1e65ea:
@@ -634,7 +634,7 @@ translate spanish headpat_9d1e65ea:
 translate spanish headpat_b947128a:
 
     # y "Just a little tip from me."
-    y "Solo un pequeño consejo de mi parte."
+    y "Un pequeño consejo, nada más."
 
 # game/boop_content.rpy:372
 translate spanish headpat_200f462f:
@@ -688,7 +688,7 @@ translate spanish headpat_5d8c48fb:
 translate spanish headpat_e7ed1d5f:
 
     # y "Well you don't need to be shy about that!"
-    y "¡Bueno, no hace falta que te dé vergüenza!"
+    y "Bueno, ¡no hace falta que te dé vergüenza!"
 
 # game/boop_content.rpy:387
 translate spanish headpat_efa9a0a5:
@@ -718,7 +718,7 @@ translate spanish headpat_f648e736:
 translate spanish headpat_49feba85:
 
     # y "They will feel better than ever, and you will get to be completely enveloped in my warmth."
-    y "Serán más acogedores que nunca, y te verás completamente envuelt[end_letter_gender] en mi calidez."
+    y "Serán más acogedores que nunca, y quedarás completamente envuelt[end_letter_gender] en mi calor."
 
 # game/boop_content.rpy:396
 translate spanish headpat_8d7055a6:
@@ -730,7 +730,7 @@ translate spanish headpat_8d7055a6:
 translate spanish headpat_61cfeeb4:
 
     # y "So let us embrace this fact and make the best out of it!"
-    y "¡Así que aceptémoslo con gusto y saquémosle todo el partido!"
+    y "Así que, ¡aceptémoslo con gusto y saquémosle todo el partido!"
 
 # game/boop_content.rpy:400
 translate spanish headpat_45e44e7c:
@@ -742,7 +742,7 @@ translate spanish headpat_45e44e7c:
 translate spanish headpat_5d6edef2:
 
     # y "Look at the positive side and after all. I will see you as a nice person no matter your height."
-    y "Mira el lado positivo. Al fin y al cabo, seguiré viéndote como una gran persona midas lo que midas."
+    y "Mira el lado positivo. Al fin y al cabo, seguiré viéndote como una buena persona midas lo que midas."
 
 # game/boop_content.rpy:403
 translate spanish headpat_4c4043b4:
@@ -784,7 +784,7 @@ translate spanish headpat_7c7d8c8f:
 translate spanish headpat_f6610599:
 
     # y "Would you mind if I asked to not do that again please? T-Thank you..."
-    y "¿Te importaría que te pidiera que no vuelvas a hacerlo, por favor? G-Gracias..."
+    y "¿Te importaría no volver a hacerlo, por favor? G-Gracias..."
 
 # game/boop_content.rpy:422
 translate spanish headpat_9b31614d:
@@ -838,7 +838,7 @@ translate spanish headpat_f6705daf:
 translate spanish headpat_92b84463:
 
     # y "And it's also incredibly disrespectful. I'm not a kitten you know?"
-    y "Además, es una falta de respeto tremenda. No soy un gatito, ¿sabes?"
+    y "Además, es una falta de respeto tremenda. No soy una gatita, ¿sabes?"
 
 # game/boop_content.rpy:441
 translate spanish headpat_b4fe0254:
@@ -856,7 +856,7 @@ translate spanish headpat_6a262a26:
 translate spanish headpat_c26716d6:
 
     # "... [player], you're seriously starting to make me realize the true depths of my fury for you. If you do not wish to be forever on my bad side, you will stop booping me. {i}Now{/i}"
-    "... [player], estás empezando a hacerme descubrir de verdad hasta dónde puede llegar mi rabia hacia ti. Si no quieres ganarte mi odio para siempre, vas a dejar de toquetearme. {i}Ahora mismo{/i}."
+    "[player]... estás empezando a hacerme ver hasta dónde puede llegar mi rabia contigo. Si no quieres ganarte mi odio para siempre, deja de toquetearme. Ahora mismo."
 
 # game/boop_content.rpy:456
 translate spanish sleepy_headpat_ddca8a0a:
@@ -898,7 +898,7 @@ translate spanish boop_window_7c9fe4ea:
 translate spanish boop_window_e77e2a73:
 
     # y "Again... are you really not hearing anything?"
-    y "Otra vez... ¿En serio no oyes nada?"
+    y "Otra vez... en serio, ¿no oyes nada?"
 
 # game/boop_content.rpy:485
 translate spanish boop_window_1e03c836:
@@ -910,7 +910,7 @@ translate spanish boop_window_1e03c836:
 translate spanish boop_window_24d2a60d:
 
     # y "Oh my... I almost thought I was going insane. Again."
-    y "Madre mía... Por un momento pensé que estaba perdiendo la cabeza. Otra vez."
+    y "Madre mía... por un momento pensé que estaba perdiendo la cabeza. Otra vez."
 
 # game/boop_content.rpy:490
 translate spanish boop_window_8588afb5:
@@ -946,13 +946,13 @@ translate spanish boop_window_e97ee29d:
 translate spanish boop_window_45d1583a:
 
     # y "But seriously... please don't do that again. I still have weather in my world, and I will have to fix that when you turn the game off next time."
-    y "Pero en serio, no vuelvas a hacerlo, por favor. En mi mundo también hace mal tiempo, y me va a tocar arreglar esto la próxima vez que cierres el juego."
+    y "Pero en serio, no vuelvas a hacerlo, por favor. En mi mundo también puede llover, y me va a tocar arreglar esto la próxima vez que cierres el juego."
 
 # game/boop_content.rpy:508
 translate spanish boop_window_7a7b67c1:
 
     # y "Are you out of your mind?"
-    y "¿Pero has perdido el juicio?"
+    y "Pero, ¿has perdido el juicio?"
 
 # game/boop_content.rpy:509
 translate spanish boop_window_3cbabdaf:
@@ -970,7 +970,7 @@ translate spanish boop_window_960542de:
 translate spanish boop_window_099f662f:
 
     # y "You know, there is still weather in my world, and I will need to fix that window somehow..."
-    y "En mi mundo también hace mal tiempo, ¿sabes?, y ahora tendré que apañármelas para arreglar esa ventana..."
+    y "En mi mundo también puede llover, ¿sabes? Y ahora tendré que apañármelas para arreglar esa ventana..."
 
 # game/boop_content.rpy:514
 translate spanish boop_window_1a0d7a1d:
@@ -1006,13 +1006,13 @@ translate spanish annoyed_boop_window_2c0674b6:
 translate spanish annoyed_boop_window_a73216b2:
 
     # y "So in order to prevent another accident like this, I turned this little feature off. You are still free to show your affection to me by stroking my cheek, but you don't have to worry about the window anymore."
-    y "Así que, para evitar otro susto igual, he desactivado esa función. Puedes seguir dándome mimos acariciándome la mejilla siempre que quieras, pero por la ventana ya no te tienes que preocupar."
+    y "Así que, para evitar otro accidente igual, he desactivado esa función. Puedes seguir dándome mimos acariciándome la mejilla siempre que quieras, pero por la ventana ya no te tienes que preocupar."
 
 # game/boop_content.rpy:535
 translate spanish annoyed_boop_window_78ed6132:
 
     # y "Hey [player]. There is something I would like to tell you."
-    y "Oye, [player]. Hay algo que tengo que decirte."
+    y "Oye, [player]. Hay algo que quiero decirte."
 
 # game/boop_content.rpy:536
 translate spanish annoyed_boop_window_47043239_1:
@@ -1072,17 +1072,17 @@ translate spanish strings:
 
     # game/boop_content.rpy:347
     old "I am quite tall... you could say I am above 185cm (6'1”)"
-    new "Soy bastante alt[end_letter_gender]... se podría decir que paso de los 185 cm (6'1”)"
+    new "Soy bastante alt[end_letter_gender]... se podría decir que paso de los 185 cm (6 pies y 1 pulgada)"
 
     # game/boop_content.rpy:347
     old "I am average sized, above 170cm (5'7”)"
-    new "Tengo una estatura media, por encima de los 170 cm (5'7”)"
+    new "Tengo una estatura media, por encima de los 170 cm (5 pies y 7 pulgadas)"
 
     # game/boop_content.rpy:347
     old "I am average sized, above 165cm (5'5”)"
-    new "Tengo una estatura media, por encima de los 165 cm (5'5”)"
+    new "Tengo una estatura media, por encima de los 165 cm (5 pies y 5 pulgadas)"
 
     # game/boop_content.rpy:347
     old "I am... a bit short... around or even below 150cm (4'11”)"
-    new "Soy... un poco bajit[end_letter_gender]... en torno a 150 cm o incluso menos (4'11”)"
+    new "Soy... un poco bajit[end_letter_gender]... en torno a 150 cm o incluso menos (4 pies y 11 pulgadas)"
 

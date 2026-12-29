@@ -38,7 +38,7 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1075
     old "I love you, [persistent.yuri_nickname]."
-    new "Te amo, [persistent.yuri_nickname]."
+    new "Te quiero, [persistent.yuri_nickname]."
 
     # game/a_jy_dialogue_storage.rpy:1075
     old "Love"
@@ -54,7 +54,7 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1099
     old "A-About placing that chocolate I put in your mouth back then..."
-    new "S-Sobre aquella vez que te di a probar chocolate en la boca..."
+    new "S-Sobre aquella vez que te metí el chocolate en la boca..."
 
     # game/a_jy_dialogue_storage.rpy:1099
     old "DDLC"
@@ -62,7 +62,7 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1107
     old "We never did get into reading Portrait of Markov together, have we?"
-    new "Nunca llegamos a leer El retrato de Markov, ¿verdad?"
+    new "Nunca llegamos a leer El retrato de Markov junt[end_letter_gender]s, ¿verdad?"
 
     # game/a_jy_dialogue_storage.rpy:1115
     old "I like knives too. Which one's your favorite?"
@@ -82,7 +82,7 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1139
     old "What's your favorite kind of weather in my world?"
-    new "¿Qué tipo de tiempo te gusta más de mi mundo?"
+    new "¿Qué tiempo prefieres en mi mundo?"
 
     # game/a_jy_dialogue_storage.rpy:1147
     old "Have you ever eaten anything, [persistent.yuri_nickname]?"
@@ -186,11 +186,11 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1315
     old "[persistent.yuri_nickname], I think I need time to think about our relationship... Let's take a break..."
-    new "[persistent.yuri_nickname], creo que necesito tiempo para pensar en nuestra relación... Tomémonos un descanso..."
+    new "[persistent.yuri_nickname], creo que necesito tiempo para pensar en nuestra relación... Démonos un tiempo..."
 
     # game/a_jy_dialogue_storage.rpy:1323
     old "Hey [persistent.yuri_nickname].... can we talk about your.... cutting?"
-    new "Oye, [persistent.yuri_nickname]... ¿podemos hablar de tus... cortes?"
+    new "Oye, [persistent.yuri_nickname]... ¿podemos hablar de lo de... cortarte?"
 
     # game/a_jy_dialogue_storage.rpy:1331
     old "You spoke about SCPs before. Which is your favourite?"
@@ -290,7 +290,7 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1743
     old "Anything special planned today, [persistent.yuri_nickname]?"
-    new "¿Algo especial planeado para hoy, [persistent.yuri_nickname]?"
+    new "¿Tienes algo especial planeado para hoy, [persistent.yuri_nickname]?"
 
     # game/a_jy_dialogue_storage.rpy:1859
     old "Goodbye, [persistent.yuri_nickname]!"
@@ -310,15 +310,15 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1891
     old "Sorry I can't stay. I love you!"
-    new "Perdona por no poder quedarme. ¡Te amo!"
+    new "Perdona por no poder quedarme. ¡Te quiero!"
 
     # game/a_jy_dialogue_storage.rpy:1899
     old "Oh, hey, look at the time, this has been an awesome date!"
-    new "Ah, oye, mira la hora, ¡esta cita ha sido genial!"
+    new "Ah, oye, mira qué hora es, ¡esta cita ha sido genial!"
 
     # game/a_jy_dialogue_storage.rpy:1907
     old "Oh, whoops, someone's calling me, gotta run!"
-    new "Ah, ups, alguien me está llamando, ¡me tengo que ir!"
+    new "Ah, uy, alguien me llama, ¡me tengo que ir!"
 
     # game/a_jy_dialogue_storage.rpy:1915
     old "I have food... in the oven so..."
@@ -358,5 +358,5 @@ translate spanish strings:
 
     # game/a_jy_dialogue_storage.rpy:1990
     old "Whatever happens, just remember that there is someone who loves you no matter what."
-    new "Pase lo que pase, recuerda que hay alguien que te ama por encima de todo."
+    new "Pase lo que pase, recuerda que hay alguien que te quiere por encima de todo."
 

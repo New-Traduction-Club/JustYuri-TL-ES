@@ -46,7 +46,7 @@ translate spanish HDY_eggnomancer_469cc81c:
 translate spanish HDY_eggnomancer_7ae81980:
 
     # hdy "It didn't work out either. Like Icarus who got swiped left on tinder by the sun, I crashed to the ground, beaten and utterly defeated..."
-    hdy "Tampoco salió bien. Como Ícaro cuando el sol le deslizó a la izquierda en Tinder, me estrellé contra el suelo, hecha polvo y derrotada por completo..."
+    hdy "Tampoco salió bien. Como Ícaro cuando el sol lo descartó en Tinder, me estrellé contra el suelo, hecha polvo y derrotada por completo..."
 
 # game/dialogue/script-ch30-hdy.rpy:196
 translate spanish HDY_eggnomancer_960b9279:
@@ -82,7 +82,7 @@ translate spanish HDY_eggnomancer_cfe1a521:
 translate spanish HDY_eggnomancer_7aa48bb2:
 
     # hdy "Yes, I guess you're right... some people are just not made for it..."
-    hdy "Sí, supongo que tienes razón... Hay gente que simplemente no ha nacido para eso..."
+    hdy "Sí, supongo que tienes razón... Hay gente que no ha nacido para eso..."
 
 # game/dialogue/script-ch30-hdy.rpy:205
 translate spanish HDY_eggnomancer_c8efbc7c:
@@ -136,7 +136,7 @@ translate spanish HDY_spookyscaryskeleton_0155fd93:
 translate spanish HDY_spookyscaryskeleton_9d83128d:
 
     # hdy "But now, a word to our sponsor! SouthVPN!!! Protect your personal data online and be a sneaky breaky about region locked content!"
-    hdy "¡Pero ahora, unas palabras de nuestro patrocinador: SouthVPN! ¡Protege tus datos personales en internet y cuélate de estrangis en contenido bloqueado por región!"
+    hdy "Pero ahora, ¡unas palabras de nuestro patrocinador: SouthVPN! ¡Protege tus datos personales en internet y cuélate de estrangis en contenido bloqueado por región!"
 
 # game/dialogue/script-ch30-hdy.rpy:233
 translate spanish HDY_spookyscaryskeleton_7f053d93:
@@ -196,7 +196,7 @@ translate spanish HDY_Alien_Friend_b7a5ed79:
 translate spanish HDY_Alien_Friend_0bb3a23e:
 
     # hdy "{i}At least the others would escape{/i}, I thought to myself, ready to be devoured alive by a b1g red dog..."
-    hdy "'{i}Al menos los demás escaparán{/i}', pensé, haciéndome a la idea de que un perrazo rojo g1gante me devoraría viva..."
+    hdy "'Al menos los demás escaparán', pensé, haciéndome a la idea de que un perrazo rojo g1gante me devoraría viva..."
 
 # game/dialogue/script-ch30-hdy.rpy:256
 translate spanish HDY_Alien_Friend_316ed1af:
@@ -250,7 +250,7 @@ translate spanish HDY_wallpaper_8ea7aeb1:
 translate spanish HDY_wallpaper_28756334:
 
     # hdy "At first sight I was shocked! How could someone have such an abomination in a device like this?!?!"
-    hdy "¡Al principio me quedé de piedra! ¿¡¿¡Cómo puede alguien tener semejante abominación en un aparato así?!?!"
+    hdy "¡Al principio me quedé de piedra! ¡¿Cómo puede alguien tener semejante abominación en un aparato así?!"
 
 # game/dialogue/script-ch30-hdy.rpy:275
 translate spanish HDY_wallpaper_deaabdee:
@@ -364,7 +364,7 @@ translate spanish HDY_wallpaper_5963e9de:
 translate spanish HDY_wallpaper_b1caf92d:
 
     # hdy "{i}*Clears throat*{/i}"
-    hdy "{i}*Se aclara la garganta*{/i}"
+    hdy "*Se aclara la garganta*"
 
 # game/dialogue/script-ch30-hdy.rpy:330
 translate spanish HDY_wallpaper_988046c0_1:
@@ -700,13 +700,13 @@ translate spanish HDY_frozen_cooking_eggs_69ec2137:
 translate spanish HDY_frozen_cooking_eggs_e376bcf4:
 
     # hdy "You will not at all have any choice, so come rejoice, and swing your schlooooong..."
-    hdy "No te va a quedar ninguna opción, así que vente de celebración y menea el rabooon..."
+    hdy "No te va a quedar ninguna opción, así que ven a celebrarlo y menea el rabooon..."
 
 # game/dialogue/script-ch30-hdy.rpy:566
 translate spanish HDY_Hellskitchen_b46123d8:
 
     # hdy "Ey [player], [player], [player]! Guess what?!?"
-    hdy "¡Eh, [player], [player], [player]! ¿¡¿A que no adivinas qué?!?"
+    hdy "¡Eh, [player], [player], [player]! ¡¿A que no adivinas qué?!"
 
 # game/dialogue/script-ch30-hdy.rpy:570
 translate spanish HDY_Hellskitchen_97180d88:
@@ -754,7 +754,7 @@ translate spanish HDY_Hellskitchen_371fd24d:
 translate spanish HDY_Hellskitchen_e5d684dd:
 
     # hdy "...Did you know that there are 60 methods of cooking eggs?"
-    hdy "... ¿Sabías que hay 60 formas de cocinar huevos?"
+    hdy "Sabías... ¿sabías que hay 60 formas de cocinar huevos?"
 
 # game/dialogue/script-ch30-hdy.rpy:588
 translate spanish HDY_Hellskitchen_9aac291a:
@@ -790,7 +790,7 @@ translate spanish HDY_minion_be003d14:
 translate spanish HDY_minion_adb47a38:
 
     # hdy "{i}Banana...{/i}"
-    hdy "{i}Banana...{/i}"
+    hdy "Banana..."
 
 # game/dialogue/script-ch30-hdy.rpy:611
 translate spanish HDY_airfryer_43613460:
@@ -850,7 +850,7 @@ translate spanish HDY_Friedsweets_9d56b8e0:
 translate spanish HDY_Manga_bf1f516a:
 
     # hdy "I personally cannot stand Manga, It's a vile creation to brainwash the Hot Dogs."
-    hdy "Yo personalmente no soporto el manga, es un invento vil para lavarle el cerebro a los perritos calientes."
+    hdy "Yo no soporto el manga: es un invento vil para lavarles el cerebro a los perritos calientes."
 
 # game/dialogue/script-ch30-hdy.rpy:637
 translate spanish HDY_Manga_29c725d7:
@@ -886,7 +886,7 @@ translate spanish HDY_War_12779acc:
 translate spanish HDY_War_e9191db0:
 
     # hdy "Personally, I believe war is the best place to show how far we can go to test boundaries. You should see how disgusted people get when we swallow our own sausages."
-    hdy "Personalmente, creo que la guerra es el mejor lugar para ver hasta dónde podemos llevar los límites. Deberías ver la cara de asco que pone la gente cuando nos tragamos nuestras propias salchichas."
+    hdy "Creo que la guerra es el mejor lugar para ver hasta dónde podemos llevar los límites. Deberías ver la cara de asco que pone la gente cuando nos tragamos nuestras propias salchichas."
 
 # game/dialogue/script-ch30-hdy.rpy:655
 translate spanish HDY_Inquisition_6469596b:
@@ -928,7 +928,7 @@ translate spanish HDY_Buns_1dace825:
 translate spanish HDY_Witches_d1cd4853:
 
     # hdy "Now. Our race may seem to be the most elegant. And we are. But have I told you about how we got like this?"
-    hdy "A ver. Puede que nuestra raza parezca la más elegante, y lo somos. ¿Pero te he contado alguna vez cómo llegamos a ser así?"
+    hdy "A ver. Puede que nuestra raza parezca la más elegante, y lo somos. Pero ¿te he contado alguna vez cómo llegamos a ser así?"
 
 # game/dialogue/script-ch30-hdy.rpy:677
 translate spanish HDY_Witches_966f7b80:
@@ -1330,7 +1330,7 @@ translate spanish HDY_violence_2118569c:
 translate spanish HDY_society_54b713b7:
 
     # hdy "Did ya know that we live in a society where if you open your eyes, you can see..."
-    hdy "¿Sabías que vivimos en una sociedad en la que, si abres los ojos, puedes ver...?"
+    hdy "¿Sabías que vivimos en una sociedad en la que, si abres los ojos, puedes ver..."
 
 # game/dialogue/script-ch30-hdy.rpy:856
 translate spanish HDY_society_8c0ea1d4:
@@ -1426,7 +1426,7 @@ translate spanish HDY_fortnitegamer_1d873ee2:
 translate spanish HDY_replacementpog_7f9e1754:
 
     # hdy "Personally I think this update is quite poggers and should replace the normal mod, however the devs would never allow that."
-    hdy "Personalmente creo que esta actualización es bastante 'poggers' y debería sustituir al mod normal, aunque los desarrolladores jamás lo permitirían."
+    hdy "Creo que esta actualización es bastante 'poggers' y debería sustituir al mod normal, aunque los desarrolladores jamás lo permitirían."
 
 # game/dialogue/script-ch30-hdy.rpy:907
 translate spanish HDY_passtime_cfa8c755:
@@ -1504,7 +1504,7 @@ translate spanish HDY_sans_9798755a:
 translate spanish HDY_sans_226c4dfc:
 
     # hdy "He kept making puns the entire time."
-    hdy "No paró de soltar juegos de palabras en todo el rato."
+    hdy "No paró de soltar juegos de palabras todo el rato."
 
 # game/dialogue/script-ch30-hdy.rpy:961
 translate spanish HDY_sans_9cc0f397:
@@ -1522,7 +1522,7 @@ translate spanish HDY_beemovie_45da9a1e:
 translate spanish HDY_lifeadvice_09b00660:
 
     # hdy "Here's some life advice for ya, always remember to dab on the haters."
-    hdy "Ahí va un consejo de vida para ti: recuerda siempre hacerle un 'dab' a los 'haters'."
+    hdy "Ahí va un consejo de vida para ti: recuerda siempre hacerles un 'dab' a los 'haters'."
 
 # game/dialogue/script-ch30-hdy.rpy:979
 translate spanish HDY_morshu_f8910525:
@@ -1594,13 +1594,13 @@ translate spanish HDY_banana_e3b32717:
 translate spanish HDY_banana_54b8bff3:
 
     # hdy "{i}I better get paid extra for this{/i}"
-    hdy "{i}Más vale que me paguen un extra por esto.{/i}"
+    hdy "Más vale que me paguen un extra por esto."
 
 # game/dialogue/script-ch30-hdy.rpy:1008
 translate spanish HDY_pingas_7d92dcc1:
 
     # hdy "{i}Snoopingas{/i} usual I see?"
-    hdy "{i}Snoopingas{/i} como siempre, ¿eh?"
+    hdy "Snoopingas como siempre, ¿eh?"
 
 # game/dialogue/script-ch30-hdy.rpy:1014
 translate spanish HDY_electricity_c853ddca:
@@ -1624,7 +1624,7 @@ translate spanish HDY_hmmmm_82bb2edc:
 translate spanish HDY_censorship_078435a1:
 
     # hdy "I am actively being censored by the dev team, my 100%% power is too violent for your mortal minds to comprehend."
-    hdy "El equipo de desarrollo me está censurando activamente, mi poder al 100%% es demasiado violento para que vuestras mentes mortales lo comprendan."
+    hdy "El equipo de desarrollo me está censurando. Mi poder al 100%% es demasiado violento para que vuestras mentes mortales lo comprendan."
 
 # game/dialogue/script-ch30-hdy.rpy:1038
 translate spanish HDY_amogus_b9917b34:
@@ -1744,7 +1744,7 @@ translate spanish HDY_favoritegame_f76a2930:
 translate spanish HDY_ifunny_253758c0:
 
     # hdy "Y'know this update would be a lot better with an ifunny watermark in it."
-    hdy "¿Sabes?, esta actualización sería mucho mejor con una marca de agua de iFunny."
+    hdy "¿Sabes? Esta actualización sería mucho mejor con una marca de agua de iFunny."
 
 # game/dialogue/script-ch30-hdy.rpy:1112
 translate spanish HDY_chubbyemu_78ec6a35:
@@ -1762,7 +1762,7 @@ translate spanish HDY_brrrrrrr_5f385add:
 translate spanish HDY_thisaccountisnotfortheaverageman_ac9eb297:
 
     # hdy "This account is not for the average man, so keep scrolling."
-    hdy "Esta cuenta no es para el hombre promedio, así que sigue bajando."
+    hdy "Esta cuenta no es para cualquiera, así que sigue bajando."
 
 # game/dialogue/script-ch30-hdy.rpy:1130
 translate spanish HDY_chubbyemu2_d90d0bbe:
@@ -1792,7 +1792,7 @@ translate spanish HDY_youngsterjoey_96662247:
 translate spanish HDY_100_4ee6fadc:
 
     # hdy "It seems we have hit 100 memes, this is excellent."
-    hdy "Parece que hemos llegado a los 100 memes, excelente."
+    hdy "Parece que hemos llegado a los 100 memes. Excelente."
 
 # game/dialogue/script-ch30-hdy.rpy:1155
 translate spanish HDY_Chugjug_72b6f0e8:
@@ -1834,13 +1834,13 @@ translate spanish HDY_MakingHotdogs_9bcf2115:
 translate spanish HDY_MakingHotdogs_95131b30:
 
     # hdy "All we need is 80 dogs, a large industrial sized microwave, glue for eating, and some elbow grease."
-    hdy "Solo necesitamos 80 perros, un microondas industrial enorme, pegamento comestible y un poco de grasa de codo."
+    hdy "Solo necesitamos 80 perros, un microondas industrial enorme, pegamento comestible y un poco de aceite de codo."
 
 # game/dialogue/script-ch30-hdy.rpy:1179
 translate spanish HDY_MakingHotdogs_d8fea351:
 
     # hdy "Also make sure it's purple glue. Grape flavored glue is the best."
-    hdy "Y asegúrate de que sea pegamento morado. El pegamento con sabor a uva es el mejor."
+    hdy "Y que sea pegamento morado, ¿eh? El pegamento con sabor a uva es el mejor."
 
 # game/dialogue/script-ch30-hdy.rpy:1185
 translate spanish HDY_jesusboxing_bac92997:
@@ -1864,7 +1864,7 @@ translate spanish HDY_jesusboxing_75045309:
 translate spanish HDY_cthulhu_0d4c4942:
 
     # hdy "You know [player], I was here ever since the beginning of time and space itself. Although I wasn't early enough to get the {i}Classic{/i} role on the discord server though. Quite a shame..."
-    hdy "¿Sabes, [player]?, llevo aquí desde el mismísimo principio del tiempo y el espacio. Aunque no llegué lo bastante pronto para conseguir el rol {i}Classic{/i} en el servidor de Discord. Una verdadera lástima..."
+    hdy "¿Sabes, [player]? Llevo aquí desde el mismísimo principio del tiempo y el espacio. Aunque no llegué lo bastante pronto para conseguir el rol Classic en el servidor de Discord. Una verdadera lástima..."
 
 # game/dialogue/script-ch30-hdy.rpy:1195
 translate spanish HDY_cthulhu_bb7fd619:
@@ -1876,7 +1876,7 @@ translate spanish HDY_cthulhu_bb7fd619:
 translate spanish HDY_cthulhu_5ebc4dab:
 
     # hdy "No eggs to smash or sausages to deepthroat. Cherish these things [player], for one day it is said that Cthulhu will fully awaken, he shall rise from the depths and end the world."
-    hdy "Ni huevos que machacar ni salchichas con las que hacer garganta profunda. Valora estas cosas, [player], porque se dice que algún día Cthulhu despertará por completo, emergerá de las profundidades y acabará con el mundo."
+    hdy "Ni huevos que machacar ni salchichas que meterse hasta la garganta. Valora estas cosas, [player], porque se dice que algún día Cthulhu despertará por completo, emergerá de las profundidades y acabará con el mundo."
 
 # game/dialogue/script-ch30-hdy.rpy:1197
 translate spanish HDY_cthulhu_96b295df:
@@ -1894,7 +1894,7 @@ translate spanish HDY_cthulhu_f59bb6e1:
 translate spanish HDY_paydaygang_44f2d388:
 
     # hdy "I tried to hire the payday gang once. Y'know the elite group of heisters capable of pulling feats such as lifting off an entire bank vault away with a helicopter."
-    hdy "Una vez intenté contratar a la banda de Payday. Ya sabes, ese grupo de élite de atracadores capaces de hazañas como llevarse una cámara acorazada entera con un helicóptero."
+    hdy "Una vez intenté contratar a la banda de Payday. Ya sabes, ese grupo de élite de atracadores, capaz de hazañas como llevarse una cámara acorazada entera con un helicóptero."
 
 # game/dialogue/script-ch30-hdy.rpy:1205
 translate spanish HDY_paydaygang_039e978a:
@@ -2002,7 +2002,7 @@ translate spanish HDY_rickroll_3f3eb07a:
 translate spanish HDY_rickroll_0f5c8c71:
 
     # hdy "Now I need to know that I can trust you with this information. It relates to the Just Yuri mod as a whole and I was able to sneak it past the developers for now, but I don't know for how long."
-    hdy "Ahora necesito saber si puedo confiarte esta información. Tiene que ver con el mod Just Yuri en su conjunto y he conseguido colarla a espaldas de los desarrolladores por ahora, aunque no sé por cuánto tiempo."
+    hdy "Ahora necesito saber si puedo confiar en ti para contarte esto. Tiene que ver con el mod Just Yuri en su conjunto y he conseguido colarla a espaldas de los desarrolladores por ahora, aunque no sé por cuánto tiempo."
 
 # game/dialogue/script-ch30-hdy.rpy:1258
 translate spanish HDY_rickroll_60e09b92:
@@ -2032,7 +2032,7 @@ translate spanish HDY_rickroll_be003d14_2:
 translate spanish HDY_rickroll_67b80cdb:
 
     # hdy "{i}banana{/i}"
-    hdy "{i}banana{/i}"
+    hdy "banana"
 
 # game/dialogue/script-ch30-hdy.rpy:1274
 translate spanish HDY_holdingbreath_c54ce234:
@@ -2068,7 +2068,7 @@ translate spanish HDY_holdingbreath_be003d14_3:
 translate spanish HDY_holdingbreath_1eb33a06:
 
     # hdy "About that long. Good to know."
-    hdy "Más o menos eso. Está bien saberlo."
+    hdy "Más o menos eso. Pues ya está, ya lo sé."
 
 # game/dialogue/script-ch30-hdy.rpy:1293
 translate spanish HDY_sixtynine_665b3315:
@@ -2158,7 +2158,7 @@ translate spanish HDY_Hotdogspoem_ca659f6b:
 translate spanish HDY_hotdogfact_9a8027dd:
 
     # hdy "Hot dog fact #462; Franks and wieners were the original names for the Americanized hot dogs"
-    hdy "Dato perrito caliente n.º 462: 'franks' y 'wieners' fueron los nombres originales de los perritos calientes americanizados."
+    hdy "Dato sobre perritos calientes n.º 462: 'franks' y 'wieners' fueron los nombres originales de los perritos calientes americanizados."
 
 # game/dialogue/script-ch30-hdy.rpy:1339
 translate spanish HDY_hotdogfact_80dae89c:
@@ -2176,7 +2176,7 @@ translate spanish HDY_hotdogfact_be003d14:
 translate spanish HDY_hotdogfact_7dacf0ee:
 
     # hdy "Don't you dare call me anything other than Hotdog Yuri though, you don't want to make {b}them{/b} angry."
-    hdy "Pero ni se te ocurra llamarme otra cosa que no sea Hot Dog Yuri, no querrás hacer que {b}ellos{/b} se enfaden."
+    hdy "Pero ni se te ocurra llamarme otra cosa que no sea Hot Dog Yuri. No querrás que {b}ellos{/b} se enfaden."
 
 # game/dialogue/script-ch30-hdy.rpy:1347
 translate spanish HDY_lifeadvice2electricboogaloo_bf15a5eb:
@@ -2194,13 +2194,13 @@ translate spanish HDY_lifeadvice2electricboogaloo_aab460bf:
 translate spanish HDY_lifeadvice2electricboogaloo_cc824ed7:
 
     # hdy "{i}You can do amazing things if you set your mind to it, never let the hot dog waters of life drown you, be the weiner that makes it out of the pot, be the one crowned with a bun.{/i}"
-    hdy "{i}Puedes lograr cosas asombrosas si te lo propones, nunca dejes que el agua de cocer perritos de la vida te ahogue, sé la salchicha que logra salir de la olla, sé la que acaba coronada con un bollo.{/i}"
+    hdy "Puedes lograr cosas asombrosas si te lo propones, nunca dejes que el agua de cocer perritos de la vida te ahogue, sé la salchicha que logra salir de la olla, sé la que acaba coronada con un bollo."
 
 # game/dialogue/script-ch30-hdy.rpy:1350
 translate spanish HDY_lifeadvice2electricboogaloo_5a57919b:
 
     # hdy "Inspirational stuff wouldn't you say?"
-    hdy "De lo más inspirador, ¿no dirías?"
+    hdy "De lo más inspirador, ¿no te parece?"
 
 # game/dialogue/script-ch30-hdy.rpy:1355
 translate spanish HDY_hotdogtea_10e6be65:
@@ -2224,7 +2224,7 @@ translate spanish HDY_hotdogtea_bb9781ea:
 translate spanish HDY_areyounotentertained_233ac70d:
 
     # hdy "So, are you enjoying being able to bask in my glory [player]?"
-    hdy "Y bien, ¿estás disfrutando de poder contemplar mi gloria, [player]?"
+    hdy "Y bien, ¿disfrutas contemplando mi gloria, [player]?"
 
 # game/dialogue/script-ch30-hdy.rpy:1365
 translate spanish HDY_areyounotentertained_be003d14:
@@ -2290,43 +2290,43 @@ translate spanish HDY_asadstory_39b05c2b:
 translate spanish HDY_asadstory_abde5123:
 
     # hdy "Anyways... {i}Cough{/i}"
-    hdy "En fin... {i}Cof{/i}"
+    hdy "En fin... Cof"
 
 # game/dialogue/script-ch30-hdy.rpy:1386
 translate spanish HDY_asadstory_40c443d9:
 
     # hdy "{i}Ride wife? Life Good.{/i}"
-    hdy "{i}¿Montar esposa? Vida buena.{/i}"
+    hdy "¿Montar esposa? Vida buena."
 
 # game/dialogue/script-ch30-hdy.rpy:1388
 translate spanish HDY_asadstory_f1a806bf:
 
     # hdy "{i}Wife fight back? Kill wife!{/i}"
-    hdy "{i}¿Esposa devolver golpe? ¡Matar esposa!{/i}"
+    hdy "¿Esposa devolver golpe? ¡Matar esposa!"
 
 # game/dialogue/script-ch30-hdy.rpy:1390
 translate spanish HDY_asadstory_15b59ecc:
 
     # hdy "{i}Wife gone...{/i}"
-    hdy "{i}Esposa se fue...{/i}"
+    hdy "Esposa se fue..."
 
 # game/dialogue/script-ch30-hdy.rpy:1391
 translate spanish HDY_asadstory_4660b0df:
 
     # hdy "{i}...{/i}"
-    hdy "{i}...{/i}"
+    hdy "..."
 
 # game/dialogue/script-ch30-hdy.rpy:1392
 translate spanish HDY_asadstory_954807b6:
 
     # hdy "{i}Think about wife; regret.{/i}"
-    hdy "{i}Pensar en esposa. Arrepentimiento.{/i}"
+    hdy "Pensar en esposa. Arrepentimiento."
 
 # game/dialogue/script-ch30-hdy.rpy:1394
 translate spanish HDY_asadstory_e2db9c81:
 
     # hdy "Truly quite a sad story, it does well though to capture your species and immortalize them."
-    hdy "Una historia verdaderamente triste, pero retrata e inmortaliza a la perfección a vuestra especie."
+    hdy "Una historia tristísima, pero retrata e inmortaliza a la perfección a vuestra especie."
 
 # game/dialogue/script-ch30-hdy.rpy:1401
 translate spanish HDY_scatman_bae97daa:
@@ -2410,7 +2410,7 @@ translate spanish HDY_tank_4dd5277b:
 translate spanish HDY_tankcommander_a294dc8a:
 
     # hdy "Did I ever tell you about the time I was a tank commander?"
-    hdy "¿Alguna vez te he contado cuando fui comandante de tanque?"
+    hdy "¿Alguna vez te he contado lo de cuando fui comandante de tanque?"
 
 # game/dialogue/script-ch30-hdy.rpy:1444
 translate spanish HDY_tankcommander_2be8a5e7:
@@ -2428,7 +2428,7 @@ translate spanish HDY_tankcommander_ff4f11fb:
 translate spanish HDY_tankcommander_35c34869:
 
     # hdy "I was in this squad with some red dudes. I wanted to call it team Ketchup, but this pirate guy was all like {i} ARRRR You cannot rename my Red Team into team Ketchup!! {/i}"
-    hdy "Estaba en un escuadrón con unos tíos de rojo. Yo quería llamarlo Equipo Kétchup, pero un tipo pirata se puso en plan {i} ¡ARRR, no puedes cambiarle el nombre a mi Equipo Rojo por Equipo Kétchup! {/i}"
+    hdy "Estaba en un escuadrón con unos tíos de rojo. Yo quería llamarlo Equipo Kétchup, pero un tipo pirata se puso en plan: ¡ARRR, no puedes cambiarle el nombre a mi Equipo Rojo por Equipo Kétchup!"
 
 # game/dialogue/script-ch30-hdy.rpy:1448
 translate spanish HDY_tankcommander_e7d79e21:
@@ -2452,7 +2452,7 @@ translate spanish HDY_tankcommander_ef1f7442:
 translate spanish HDY_tankcommander_25d6e263:
 
     # hdy "His name was {i}Cabos{/i}."
-    hdy "Se llamaba {i}Cabos{/i}."
+    hdy "Se llamaba Cabos."
 
 # game/dialogue/script-ch30-hdy.rpy:1454
 translate spanish HDY_tankcommander_a21db3c6:
@@ -2482,7 +2482,7 @@ translate spanish HDY_tankcommander_9ef910d7:
 translate spanish HDY_tankcommander_3226031a:
 
     # hdy "One day, we get this delivery from some {i}Viktor{/i} dude. And guess what it is?"
-    hdy "Un día nos llega un envío de un tal {i}Viktor{/i}. ¿Y a que no adivinas qué era?"
+    hdy "Un día nos llega un envío de un tal Viktor. ¿Y a que no adivinas qué era?"
 
 # game/dialogue/script-ch30-hdy.rpy:1461
 translate spanish HDY_tankcommander_e9839d90:
@@ -2494,7 +2494,7 @@ translate spanish HDY_tankcommander_e9839d90:
 translate spanish HDY_tankcommander_5f796c31:
 
     # hdy "And some elbow grease."
-    hdy "Y un poco de grasa de codo."
+    hdy "Y un poco de aceite de codo."
 
 # game/dialogue/script-ch30-hdy.rpy:1463
 translate spanish HDY_tankcommander_4195e8cf:
@@ -2524,7 +2524,7 @@ translate spanish HDY_tankcommander_1017cb07:
 translate spanish HDY_tankcommander_66b8a11d:
 
     # hdy "Anyway, we're driving the tank and happen to come across Cabos' best friend, {i}Chorch{/i}."
-    hdy "En fin, íbamos conduciendo el tanque y nos topamos con el mejor amigo de Cabos, {i}Chorch{/i}."
+    hdy "En fin, íbamos conduciendo el tanque y nos topamos con el mejor amigo de Cabos, Chorch."
 
 # game/dialogue/script-ch30-hdy.rpy:1470
 translate spanish HDY_tankcommander_7775d44c:
@@ -2542,7 +2542,7 @@ translate spanish HDY_tankcommander_2789bd34:
 translate spanish HDY_tankcommander_949686bb:
 
     # hdy "But I would've preferred to shoot {i}Loopenzio{/i}."
-    hdy "Aunque yo habría preferido dispararle a {i}Loopenzio{/i}."
+    hdy "Aunque yo habría preferido dispararle a Loopenzio."
 
 # game/dialogue/script-ch30-hdy.rpy:1476
 translate spanish HDY_tankcommander_76b49497:
@@ -2578,7 +2578,7 @@ translate spanish HDY_tankcommander_2403771e:
 translate spanish HDY_tankcommander_3562aec0:
 
     # hdy "I didn't get to ride the tank anymore though, because this dude called {i}Bagel{/i} or something, threw this weird ball of blue mustard that somehow blew up the tank."
-    hdy "Aunque ya no pude volver a montar en el tanque porque un tío llamado {i}Bagel{/i} o algo así lanzó una bola rara de mostaza azul que, no sé cómo, voló el tanque por los aires."
+    hdy "Aunque ya no pude volver a montar en el tanque porque un tío llamado Bagel o algo así lanzó una bola rara de mostaza azul que, no sé cómo, voló el tanque por los aires."
 
 # game/dialogue/script-ch30-hdy.rpy:1485
 translate spanish HDY_tankcommander_654248f0:
@@ -2590,7 +2590,7 @@ translate spanish HDY_tankcommander_654248f0:
 translate spanish HDY_tankcommander_f483d140:
 
     # hdy "That's when another robot lady dude or something showed up and was all like {i}I'll take your flag!{/i}."
-    hdy "Entonces apareció otra especie de tío-chica robot o algo así en plan {i}¡Me llevo vuestra bandera!{/i}."
+    hdy "Entonces apareció otra especie de tío-chica robot o algo así en plan: ¡Me llevo vuestra bandera!"
 
 # game/dialogue/script-ch30-hdy.rpy:1487
 translate spanish HDY_tankcommander_3c86aaf7:
@@ -2716,7 +2716,7 @@ translate spanish HDY_spacedandy_d32b6e3a:
 translate spanish HDY_spacedandy_19c38f32:
 
     # hdy "I learned this phrase from {i}Space Dandy.{/i}"
-    hdy "Esta frase se la aprendí a {i}Space Dandy.{/i}"
+    hdy "Esta frase se la aprendí a Space Dandy."
 
 # game/dialogue/script-ch30-hdy.rpy:1560
 translate spanish HDY_spacedandy_7db660c8:
@@ -2734,7 +2734,7 @@ translate spanish HDY_spacedandy_7893f83f:
 translate spanish HDY_spacedandy_4a686354:
 
     # hdy "I follow his teachings to this day."
-    hdy "Sigo sus enseñanzas hasta el día de hoy."
+    hdy "Todavía sigo sus enseñanzas."
 
 # game/dialogue/script-ch30-hdy.rpy:1563
 translate spanish HDY_spacedandy_117b7ab7:
@@ -2836,19 +2836,19 @@ translate spanish HDY_bald_622f0964:
 translate spanish HDY_bald_169cd963:
 
     # hdy "Unfortunately, the force in the universe that created me couldn’t think of one, so let's just say it's purple spaghetti."
-    hdy "Por desgracia, la fuerza del universo que me creó no fue capaz de inventarse una, así que digamos simplemente que son espaguetis morados."
+    hdy "Por desgracia, la fuerza del universo que me creó no fue capaz de inventarse una, así que digamos que son espaguetis morados."
 
 # game/dialogue/script-ch30-hdy.rpy:1608
 translate spanish HDY_Dating_13081cf6:
 
     # hdy "As the hottest dog around, I've been on quite a few dates. For example, I once \"volunteered\" this cute muffin boy as my mate."
-    hdy "Como la perrita más caliente del lugar, he tenido unas cuantas citas. Por ejemplo, una vez 'ofrecí voluntario' a un chico muffin monísimo para que fuera mi pareja."
+    hdy "Como la perrita más caliente del lugar, he tenido unas cuantas citas. Por ejemplo, una vez 'ofrecí' a un chico muffin monísimo como voluntario para que fuera mi pareja."
 
 # game/dialogue/script-ch30-hdy.rpy:1609
 translate spanish HDY_Dating_f786952c:
 
     # hdy "However, apparently forcing someone to date you in your basement, is \"kidnapping\" and \"illegal\". He was a great listener though, I should find him sometime."
-    hdy "Sin embargo, por lo visto obligar a alguien a tener citas contigo en tu sótano es 'secuestro' e 'ilegal'. Eso sí, sabía escuchar de maravilla, debería ir a buscarlo algún día."
+    hdy "Pero, por lo visto, obligar a alguien a tener citas contigo en tu sótano es 'secuestro' e 'ilegal'. Eso sí, sabía escuchar de maravilla, debería ir a buscarlo algún día."
 
 # game/dialogue/script-ch30-hdy.rpy:1610
 translate spanish HDY_Dating_fcabaa2b:
@@ -2866,13 +2866,13 @@ translate spanish HDY_Space_2290e58f:
 translate spanish HDY_Space_9ca5ad58:
 
     # hdy "Then again, this house is surrounded only by the vacuum of space, so don't expect to find anyplace else to stay."
-    hdy "Aunque, pensándolo bien, esta casa está rodeada únicamente por el vacío del espacio, así que no esperes encontrar ningún otro sitio donde quedarte."
+    hdy "Aunque, pensándolo bien, esta casa solo está rodeada por el vacío del espacio, así que no esperes encontrar ningún otro sitio donde quedarte."
 
 # game/dialogue/script-ch30-hdy.rpy:1617
 translate spanish HDY_Space_23a84541:
 
     # hdy "Actually, I do see a classroom or bedroom fly by here every now and then. The interior is terrible though, I have no idea why someone would want to stay there."
-    hdy "De hecho, de vez en cuando veo pasar volando un aula o un dormitorio por aquí. Eso sí, la decoración interior es espantosa, no tengo ni idea de por qué alguien querría quedarse ahí."
+    hdy "Eso sí, de vez en cuando veo pasar volando un aula o un dormitorio por aquí. La decoración interior es espantosa, no tengo ni idea de por qué alguien querría quedarse ahí."
 
 # game/dialogue/script-ch30-hdy.rpy:1623
 translate spanish HDY_gasstation_4a5366e2:
@@ -2890,7 +2890,7 @@ translate spanish HDY_gasstation_15fd0f02:
 translate spanish HDY_gasstation_752b37f2:
 
     # hdy "I swear I thought she was gonna say would you like a receipt oof"
-    hdy "Te juro que pensé que iba a preguntarme si quería el ticket, qué tierra trágame..."
+    hdy "Te juro que pensé que iba a preguntarme si quería el ticket, tierra, trágame..."
 
 # game/dialogue/script-ch30-hdy.rpy:1632
 translate spanish HDY_thebigquestion_7d414118:
@@ -2926,7 +2926,7 @@ translate spanish HDY_thebigquestion_b4316fc2:
 translate spanish HDY_thebigquestion_ee082737:
 
     # hdy "Actually, you know what?"
-    hdy "En realidad, ¿sabes qué?"
+    hdy "¿Sabes qué?"
 
 # game/dialogue/script-ch30-hdy.rpy:1646
 translate spanish HDY_thebigquestion_ac4c26ff:
@@ -2950,13 +2950,13 @@ translate spanish HDY_thebigquestion_e10d7dbb:
 translate spanish HDY_somethingidunno_35622976:
 
     # hdy "You know, I have been thinking. Why did the chicken cross the road?"
-    hdy "¿Sabes?, llevo un rato dándole vueltas. ¿Por qué cruzó el pollo la carretera?"
+    hdy "¿Sabes? Llevo un rato dándole vueltas. ¿Por qué cruzó el pollo la carretera?"
 
 # game/dialogue/script-ch30-hdy.rpy:1656
 translate spanish HDY_somethingidunno_310089d0:
 
     # hdy "I know the original punchline was to get to the other side, but I really do want to know the reasoning behind it."
-    hdy "Sé que el remate original es para llegar al otro lado, pero de verdad quiero saber el motivo que hay detrás."
+    hdy "Sé que el remate original es para llegar al otro lado, pero quiero saber de verdad por qué."
 
 # game/dialogue/script-ch30-hdy.rpy:1658
 translate spanish HDY_somethingidunno_8922a9ff:
@@ -2974,7 +2974,7 @@ translate spanish HDY_somethingidunno_3ea78566:
 translate spanish HDY_somethingidunno_71dda29f:
 
     # hdy "I swear if you don't tell us right now, I'm gonna turn you into chicken nuggets and throw you at a random old lady in a Chick-fil-A parking lot at 3am."
-    hdy "Te juro que si no nos lo dices ahora mismo, te voy a convertir en nuggets de pollo y te voy a lanzar contra una anciana al azar en el aparcamiento de un Chick-fil-A a las tres de la madrugada."
+    hdy "Te juro que si no nos lo dices ahora mismo, te voy a convertir en nuggets de pollo y te voy a lanzar contra una anciana cualquiera en el aparcamiento de un Chick-fil-A a las tres de la madrugada."
 
 # game/dialogue/script-ch30-hdy.rpy:1667
 translate spanish HDY_peepy_b9680152:
@@ -3016,7 +3016,7 @@ translate spanish HDY_peepy_d67674e7:
 translate spanish HDY_peepy_b15464a2:
 
     # hdy "with yum foods and in cute kitchen"
-    hdy "con rica comida y en linda cocina"
+    hdy "con comida rica y en una cocina mona"
 
 # game/dialogue/script-ch30-hdy.rpy:1677
 translate spanish HDY_peepy_38bfd118:
@@ -3040,7 +3040,7 @@ translate spanish HDY_peepy_3f1547d0:
 translate spanish HDY_kiss_279e00b3:
 
     # hdy "I'm going to kiss you now."
-    hdy "Voy a besarte ahora."
+    hdy "Ahora voy a besarte."
 
 # game/dialogue/script-ch30-hdy.rpy:1700
 translate spanish HDY_kiss_c418bef8:
@@ -3052,13 +3052,13 @@ translate spanish HDY_kiss_c418bef8:
 translate spanish HDY_kiss_6542c376:
 
     # hdy "Heheh, you got a bit of leftover mustard on your lips now."
-    hdy "Je, je, ahora te ha quedado un poco de mostaza en los labios."
+    hdy "Ju, ju, ahora te ha quedado un poco de mostaza en los labios."
 
 translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:184
     old "Wait, are you saying..."
-    new "Espera, ¿estás diciendo que...?"
+    new "Espera, ¿estás diciendo que..."
 
     # game/dialogue/script-ch30-hdy.rpy:200
     old "Never forsake your dreams! You can still do it!"
@@ -3102,7 +3102,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:343
     old "Pardon me?!?"
-    new "¿¡¿Perdona?!?"
+    new "¡¿¡Perdona?!?"
 
     # game/dialogue/script-ch30-hdy.rpy:349
     old "You can't handle my potions. They're too strong for you."
@@ -3150,11 +3150,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:388
     old "Good. You're not welcome here! My potions are only for the strongest and you're clearly are not of the strongest you're clearly the weakest."
-    new "Bien. ¡No eres bienvenida aquí! Mis pociones son solo para los más fuertes y tú claramente no eres de los más fuertes, eres claramente la más débil."
+    new "Bien. ¡No eres bienvenida aquí! Mis pociones son solo para los más fuertes y tú, desde luego, no eres de los más fuertes: eres la más débil con diferencia."
 
     # game/dialogue/script-ch30-hdy.rpy:392
     old "Why respect hot dogs...when my potions can do anything that you can..."
-    new "¿Por qué respetar a los perritos calientes... cuando mis pociones pueden hacer cualquier cosa que hagas tú...?"
+    new "¿Por qué respetar a los perritos calientes... cuando mis pociones pueden hacer cualquier cosa que hagas tú..."
 
     # game/dialogue/script-ch30-hdy.rpy:397
     old "YOU CAN'T HANDLE MY STRONGEST TEA! MY STRONGEST TEA WOULD SLAY YOU WHERE YOU STAND!!!"
@@ -3190,7 +3190,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:408
     old "Maybe...yes"
-    new "Tal vez... sí"
+    new "Igual... sí"
 
     # game/dialogue/script-ch30-hdy.rpy:408
     old "HELL YES!!!!"
@@ -3226,7 +3226,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:464
     old "Oh god why?!"
-    new "Dios mío, ¿¡por qué!?"
+    new "Dios mío, ¡¿por qué?!"
 
     # game/dialogue/script-ch30-hdy.rpy:492
     old "What the fuck"
@@ -3246,7 +3246,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:524
     old "Yeeees?!?"
-    new "¿¡¿Siii?!?"
+    new "¡¿¡Siii?!?"
 
     # game/dialogue/script-ch30-hdy.rpy:528
     old "And I, my dear, am a Banana."
@@ -3254,7 +3254,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:532
     old "Oh yeah thats alWHAT?!?!?"
-    new "Ah, sí, sin prob... ¿¡¿¡¿QUÉ?!?!?"
+    new "Ah, sí, sin prob... ¡¿¡¿¡QUÉ?!?!?"
 
     # game/dialogue/script-ch30-hdy.rpy:532
     old "I never had a Netflix ac~"
@@ -3318,7 +3318,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:1301
     old "You have sleeves?"
-    new "¿Pero tú tienes mangas?"
+    new "Pero, ¿tú tienes mangas?"
 
     # game/dialogue/script-ch30-hdy.rpy:1326
     old "Hot dog Yuri is eternal!"
@@ -3354,7 +3354,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:1509
     old " Yeahhhhhh! Weeeeeeeeee!"
-    new "¡Siii! ¡Yujuuu!"
+    new " ¡Siii! ¡Yujuuu!"
 
     # game/dialogue/script-ch30-hdy.rpy:1518
     old "Catch"

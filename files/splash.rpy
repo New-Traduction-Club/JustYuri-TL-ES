@@ -58,7 +58,7 @@ translate spanish splashscreen_5dc5395b:
 translate spanish splashscreen_67137d18:
 
     # "Additionally, by playing Doki Doki Literature Club, you agree that you are at least 13 years of age, and you consent to your exposure of highly disturbing content."
-    "Además, al jugar a Doki Doki Literature Club declaras tener al menos 13 años y consientes exponerte a contenido muy perturbador."
+    "Además, al jugar a Doki Doki Literature Club declaras tener al menos 13 años y consientes en exponerte a contenido muy perturbador."
 
 # game/splash.rpy:216
 translate spanish splashscreen_abfa023f:

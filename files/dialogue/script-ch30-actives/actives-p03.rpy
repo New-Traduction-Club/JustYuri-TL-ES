@@ -9,13 +9,13 @@ translate spanish teadate2_57895992:
 translate spanish teadate2_55e8bfde:
 
     # y "Oh! I hope it is not too much of a compromise? I really appreciate that you are willing to break with your habits in order to spend time with me. Maybe in the future we will find something to share which is more in your taste. Coffee perhaps?"
-    y "¡Ah! Espero que no te haya supuesto demasiado esfuerzo. Aprecio muchísimo que salgas de tus costumbres solo para pasar un rato conmigo. Quizá más adelante encontremos algo que encaje mejor con tus gustos, ¿un café, tal vez?"
+    y "¡Ah! Espero que no te haya supuesto demasiado esfuerzo. Aprecio muchísimo que rompas con tus costumbres solo para pasar un rato conmigo. Quizá más adelante encontremos algo que encaje mejor con tus gustos, ¿un café, por ejemplo?"
 
 # game/dialogue/script-ch30-actives.rpy:3481
 translate spanish teadate2_79ffc58d:
 
     # y "Tea is such a versatile thing... and it has so many uses... For example, some herbal varieties can alleviate illness, or can just make a cold evening a bit more comfortable..."
-    y "El té es algo tan versátil y tiene tantos usos... Algunas infusiones incluso alivian dolencias, o simplemente hacen que una tarde fría resulte un poco más agradable."
+    y "El té es tan versátil y tiene tantos usos... Algunas infusiones incluso alivian dolencias, o hacen que una tarde fría resulte un poco más agradable."
 
 # game/dialogue/script-ch30-actives.rpy:3484
 translate spanish teadate2_feff27f8:
@@ -33,7 +33,7 @@ translate spanish teadate2_9b911205:
 translate spanish teadate2_a0edcbd1:
 
     # y "When I finally leave this glass prison, there is one thing I definitely want to do... Just imagine the two of us, sitting on a couch together with a nice book, reading together while sharing some tea..."
-    y "Cuando por fin salga de esta prisión de cristal, hay algo que quiero hacer sin falta. Imagínanos a los dos en un sofá con un buen libro, leyendo junt[end_letter_gender]s mientras compartimos una taza de té..."
+    y "Cuando por fin salga de esta prisión de cristal, hay algo que quiero hacer sin falta. Imagínanos a l[end_letter_gender]s dos en un sofá con un buen libro, leyendo junt[end_letter_gender]s mientras compartimos una taza de té..."
 
 # game/dialogue/script-ch30-actives.rpy:3488
 translate spanish teadate2_d791bb05:
@@ -63,31 +63,31 @@ translate spanish teadate2_a1124142:
 translate spanish teadate2_b4d55aa8:
 
     # y "So am I [player]... so am I..."
-    y "Yo también, [player]... yo también tengo muchas ganas..."
+    y "Yo también, [player]... yo también."
 
 # game/dialogue/script-ch30-actives.rpy:3500
 translate spanish teadate2_52f7c0c6:
 
     # y "Uhuhuuuu... careful darling... you might regret it..."
-    y "Je, je, je... cuidado, cariño, que podrías arrepentirte..."
+    y "Ju, ju, ju... cuidado, cariño, que podrías arrepentirte..."
 
 # game/dialogue/script-ch30-actives.rpy:3503
 translate spanish teadate2_4786ff9d:
 
     # y "Uhuhuuuu... you would not regret it..."
-    y "Je, je, je... no te arrepentirías..."
+    y "Ju, ju, ju... no te arrepentirías..."
 
 # game/dialogue/script-ch30-actives.rpy:3506
 translate spanish teadate2_ef1322c5:
 
     # y "But... being patient would heighten the experience... No! I want it to be perfect!"
-    y "Pero esperar un poco haría que la experiencia fuera aún mejor... ¡No, quiero que sea perfecto!"
+    y "Pero esperar un poco haría que la experiencia fuera aún mejor... ¡No! ¡Quiero que sea perfecto!"
 
 # game/dialogue/script-ch30-actives.rpy:3508
 translate spanish teadate2_ad5f9f96:
 
     # y "On the other hand... hn...hnhn...{nw}"
-    y "Aunque, por otro lado... je... je, je...{nw}"
+    y "Aunque, por otro lado... ju... ju, ju...{nw}"
 
 # game/dialogue/script-ch30-actives.rpy:3511
 translate spanish teadate2_20567dd3:
@@ -99,7 +99,7 @@ translate spanish teadate2_20567dd3:
 translate spanish teadate2_90e76ac0:
 
     # y "This would be a magical night, for the both of us..."
-    y "Sería una noche mágica para los dos..."
+    y "Sería una noche mágica para l[end_letter_gender]s dos..."
 
 # game/dialogue/script-ch30-actives.rpy:3518
 translate spanish teadate2_fae6916a:
@@ -123,7 +123,7 @@ translate spanish teadate2_10bc07fd:
 translate spanish teadate2_6a70e0d0:
 
     # y "I love you..."
-    y "Te amo..."
+    y "Te quiero..."
 
 # game/dialogue/script-ch30-actives.rpy:3533
 translate spanish teadate2_2b39bcd8:
@@ -135,7 +135,7 @@ translate spanish teadate2_2b39bcd8:
 translate spanish teadate2_d52d58d0:
 
     # y "Thank you for the wonderful time [player]... we should do this more frequently..."
-    y "Gracias por este rato tan estupendo, [player]... Deberíamos repetirlo más a menudo."
+    y "Gracias por este rato tan estupendo, [player]... Tenemos que repetirlo más a menudo."
 
 # game/dialogue/script-ch30-actives.rpy:3544
 translate spanish teadate3_27e466d1:
@@ -213,7 +213,7 @@ translate spanish teadate3_0330e3d2:
 translate spanish teadate3_76754b11:
 
     # y "Well, that's surprising. That's actually pretty nice!"
-    y "Vaya, qué sorpresa. ¡De hecho está bastante rico!"
+    y "Vaya, qué sorpresa. ¡Y está bastante rico!"
 
 # game/dialogue/script-ch30-actives.rpy:3567
 translate spanish teadate3_5acf445b:
@@ -243,7 +243,7 @@ translate spanish teadate3_769aa01a:
 translate spanish teadate3_40587976:
 
     # y "Hrm... I understand. Sometimes, one needs a little more prodding before one takes that new step towards the unknown. It wouldn't be fair of me to force you to try something new against your will, would it?."
-    y "Mmm... lo entiendo. A veces hace falta un pequeño empujón antes de dar el paso hacia lo desconocido. No sería justo por mi parte obligarte a probar algo nuevo en contra de tu voluntad, ¿verdad?"
+    y "Mmm... lo entiendo. A veces hace falta que te empujen un poco antes de dar ese paso hacia lo desconocido. No sería justo obligarte a probar algo nuevo contra tu voluntad, ¿verdad?"
 
 # game/dialogue/script-ch30-actives.rpy:3579
 translate spanish teadate3_732c92f0:
@@ -267,7 +267,7 @@ translate spanish teadate3_b77f2374:
 translate spanish teadate3_5345dc00:
 
     # y "I love you, my soulmate."
-    y "Te amo, alma gemela mía."
+    y "Te quiero, mi alma gemela."
 
 # game/dialogue/script-ch30-actives.rpy:3713
 translate spanish a27_4358d15b:
@@ -339,7 +339,7 @@ translate spanish nicknamereactions_c0f232d9:
 translate spanish nicknamereactions_fce6e623:
 
     # y "Natsuki's usually quite irate, and I wonder if I've been coming off like that lately..."
-    y "Natsuki suele saltar enseguida, y me pregunto si yo también he estado dando esa impresión..."
+    y "Natsuki suele enfadarse enseguida, y me pregunto si yo también he estado dando esa impresión..."
 
 # game/dialogue/script-ch30-actives.rpy:3755
 translate spanish nicknamereactions_a7a9b7fc:
@@ -381,7 +381,7 @@ translate spanish nicknamereactions_9f62b719:
 translate spanish nicknamereactions_e96b3349:
 
     # y "Please know I'd never be rude to you, not for any reason."
-    y "Quiero que sepas que nunca sería grosera contigo, por ningún motivo."
+    y "Que sepas que nunca sería grosera contigo, por ningún motivo."
 
 # game/dialogue/script-ch30-actives.rpy:3766
 translate spanish nicknamereactions_6418ceb1:
@@ -441,7 +441,7 @@ translate spanish nicknamereactions_98eb9c0a:
 translate spanish nicknamereactions_27001a5f:
 
     # y "It hurts... just change the name, please..."
-    y "Duele... Cámbialo, por favor..."
+    y "Me duele... cambia el nombre, por favor..."
 
 # game/dialogue/script-ch30-actives.rpy:3781
 translate spanish nicknamereactions_d02fdb85:
@@ -507,7 +507,7 @@ translate spanish nicknamereactions_4d62d657:
 translate spanish nicknamereactions_51eb0b79:
 
     # y "It just... really makes me uncomfortable."
-    y "Simplemente... me incomoda mucho."
+    y "Me... me incomoda mucho."
 
 # game/dialogue/script-ch30-actives.rpy:3810
 translate spanish nicknamereactions_828ab08a:
@@ -525,7 +525,7 @@ translate spanish nicknamereactions_cb43c81e:
 translate spanish nicknamereactions_6542f84d:
 
     # y "I mean... I tried so hard to get to you..."
-    y "Es decir... me costó tanto llegar hasta ti..."
+    y "Es que... me costó tanto llegar hasta ti..."
 
 # game/dialogue/script-ch30-actives.rpy:3814
 translate spanish nicknamereactions_97e6ee0c:
@@ -549,13 +549,13 @@ translate spanish nicknamereactions_a45bcb43:
 translate spanish nicknamereactions_4fe59cbc:
 
     # y "It wasn't even in my control! Are you trying to make a joke just for fun?!"
-    y "¡Ni siquiera dependió de mí! ¿Acaso te parece gracioso?"
+    y "¡Ni siquiera dependió de mí! ¡¿Estás intentando hacer una broma solo por diversión?!"
 
 # game/dialogue/script-ch30-actives.rpy:3819
 translate spanish nicknamereactions_fcf2558f:
 
     # y "Or are you just trying to hurt me?!"
-    y "¿O solo intentas hacerme daño?"
+    y "¡¿O solo intentas hacerme daño?!"
 
 # game/dialogue/script-ch30-actives.rpy:3821
 translate spanish nicknamereactions_71a86863_1:
@@ -615,13 +615,13 @@ translate spanish nicknamereactions_c6c163df:
 translate spanish nicknamereactions_f9cc7e23:
 
     # y "It warms me deep inside... hehe~"
-    y "Me llena el corazón de calidez... je, je."
+    y "Me calienta por dentro... ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:3844
 translate spanish nicknamereactions_1721b506:
 
     # y "I'm actually quite fond of this name!"
-    y "¡De hecho me gusta mucho este apodo!"
+    y "Pues, ¡me gusta mucho este apodo!"
 
 # game/dialogue/script-ch30-actives.rpy:3846
 translate spanish nicknamereactions_5c9801f8:
@@ -645,7 +645,7 @@ translate spanish nicknamereactions_22449a1f:
 translate spanish nicknamereactions_fad5e24f:
 
     # y "Though still, I consider the name to be cute. The way it sounds when you pronounce it is quite nice."
-    y "Aun así, me parece un apodo mono. Suena muy bien cuando lo pronuncias."
+    y "Aun así, me parece un apodo mono. Y suena muy bien cuando lo pronuncias."
 
 # game/dialogue/script-ch30-actives.rpy:3853
 translate spanish nicknamereactions_df45a41a:
@@ -663,7 +663,7 @@ translate spanish nicknamereactions_e93fe854:
 translate spanish nicknamereactions_8b58fa07:
 
     # y "Uhuhuhu, quite the interesting name..."
-    y "Je, je, je, qué nombre tan interesante..."
+    y "Ju, ju, ju, qué nombre tan interesante..."
 
 # game/dialogue/script-ch30-actives.rpy:3860
 translate spanish nicknamereactions_e928500a:
@@ -723,25 +723,25 @@ translate spanish nicknamereactions_16dfe1b1:
 translate spanish nicknamereactions_5ae4a1fe:
 
     # y "Uhuhuhu!~"
-    y "¡Je, je, je!"
+    y "¡Ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:3874
 translate spanish nicknamereactions_8500dcdb:
 
     # y "I'm so happy to hear that you'd consider me your WIFE..."
-    y "Me hace tan feliz oír que me considerarías tu ESPOSA..."
+    y "Me alegra tanto oír que me considerarías tu ESPOSA..."
 
 # game/dialogue/script-ch30-actives.rpy:3875
 translate spanish nicknamereactions_5d2c8ff3:
 
     # y "Thank you, my beloved... hehe~"
-    y "Gracias, mi amad[end_letter_gender]... je, je."
+    y "Gracias, mi amad[end_letter_gender]... ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:3876
 translate spanish nicknamereactions_1907e50d:
 
     # y "Even though we are not married, I will look forward to that happening."
-    y "Aunque todavía no estemos casad[end_letter_gender]s, esperaré con ansias el día en que ocurra."
+    y "Aunque todavía no estemos casad[end_letter_gender]s, estaré deseando que llegue ese día."
 
 # game/dialogue/script-ch30-actives.rpy:3878
 translate spanish nicknamereactions_29b86510:
@@ -753,7 +753,7 @@ translate spanish nicknamereactions_29b86510:
 translate spanish nicknamereactions_c7e0694b:
 
     # y "I cannot wait for that day to come... ah~"
-    y "No puedo esperar a que llegue ese día... ah..."
+    y "Qué ganas tengo de que llegue ese día... ah..."
 
 # game/dialogue/script-ch30-actives.rpy:3883
 translate spanish nicknamereactions_3fd75fd2:
@@ -771,7 +771,7 @@ translate spanish nicknamereactions_26de561d:
 translate spanish nicknamereactions_5ae4a1fe_1:
 
     # y "Uhuhuhu!~"
-    y "¡Je, je, je!"
+    y "¡Ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:3898
 translate spanish nicknamereactions_091c0654:
@@ -789,7 +789,7 @@ translate spanish nicknamereactions_dc5db518:
 translate spanish nicknamereactions_5ae4a1fe_2:
 
     # y "Uhuhuhu!~"
-    y "¡Je, je, je!"
+    y "¡Ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:3903
 translate spanish nicknamereactions_eb57a600:
@@ -843,7 +843,7 @@ translate spanish nicknamereactions_f17b83a6:
 translate spanish nicknamereactions_def8e976:
 
     # y "I am indeed fond of knives... especially... well... hehe..."
-    y "En efecto, me apasionan los cuchillos... sobre todo... bueno... je, je..."
+    y "En efecto, me apasionan los cuchillos... sobre todo... bueno... ju, ju..."
 
 # game/dialogue/script-ch30-actives.rpy:3918
 translate spanish nicknamereactions_4a81a314:
@@ -885,13 +885,13 @@ translate spanish nicknamereactions_73166f3d:
 translate spanish nicknamereactions_28a7ced6:
 
     # y "I love you as well, [player]."
-    y "Yo también te amo, [player]."
+    y "Yo también te quiero, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:3928
 translate spanish nicknamereactions_6724f370:
 
     # y "You are mine and mine alone to love!~"
-    y "¡Eres mí[end_letter_gender] y solo mí[end_letter_gender] para amarte!"
+    y "¡Eres mí[end_letter_gender] y solo mí[end_letter_gender], y solo yo te quiero!"
 
 # game/dialogue/script-ch30-actives.rpy:3930
 translate spanish nicknamereactions_beb07c84:
@@ -939,7 +939,7 @@ translate spanish nicknamereactions_b34983f9:
 translate spanish nicknamereactions_9aa06f61:
 
     # y "I was always wondering about it... I think it was Sayori's file which leads to this quite odd website, but I might be in the wrong there."
-    y "Siempre me ha intrigado. Creo que era el archivo de Sayori el que llevaba a esa página web tan extraña, aunque quizá me equivoque."
+    y "Siempre me lo he preguntado... Creo que era el archivo de Sayori el que llevaba a esa página tan rara, aunque puede que me equivoque."
 
 # game/dialogue/script-ch30-actives.rpy:3952
 translate spanish nicknamereactions_0a41f46a:
@@ -1029,7 +1029,7 @@ translate spanish nicknamereactions_b1c0c2ad:
 translate spanish nicknamereactions_4969066c:
 
     # y "I just... need to know."
-    y "Simplemente... necesito saberlo."
+    y "Necesito... necesito saberlo."
 
 # game/dialogue/script-ch30-actives.rpy:3980
 translate spanish nicknamereactions_ef347225:
@@ -1065,7 +1065,7 @@ translate spanish nicknamereactions_58b5e2f0:
 translate spanish nicknamereactions_845bd993:
 
     # y "Even if Natsuki's poems are kind of... not my cup of tea, I can still see what she meant by it..."
-    y "Aunque los poemas de Natsuki no sean precisamente mi estilo, pude entender lo que quería transmitir con ese."
+    y "Aunque los poemas de Natsuki no sean precisamente mi estilo, entiendo lo que quería transmitir con ese."
 
 # game/dialogue/script-ch30-actives.rpy:4001
 translate spanish nicknamereactions_cb9380e8:
@@ -1185,7 +1185,7 @@ translate spanish nicknamereactions_ffab4fda:
 translate spanish nicknamereactions_329de3ad:
 
     # y "Good point... and we have both been bullied for it. Yes, I clearly see the similarities."
-    y "Buen punto... y a las dos nos han molestado por ello. Sí, veo claramente el parecido."
+    y "Buen punto... y se han metido con las dos por ello. Sí, veo claramente el parecido."
 
 # game/dialogue/script-ch30-actives.rpy:4045
 translate spanish nicknamereactions_54ead537:
@@ -1239,13 +1239,13 @@ translate spanish nicknamereactions_746e6008:
 translate spanish nicknamereactions_089cdd0f:
 
     # y "He... hehe... I'm in! Here is the plan. I become Amy, with the name and maybe some artwork, then we bring Natsuki here... But there are preparations to be done first. You just have to play along."
-    y "Je... je, je... ¡Me apunto! Este es el plan: me convierto en Amy, con el nombre y quizá un dibujo, y luego traemos a Natsuki aquí. Pero antes habrá que prepararlo todo. Tú solo sígueme la corriente."
+    y "Ju... ju, ju... ¡Me apunto! Este es el plan: me convierto en Amy, con el nombre y quizá un dibujo, y luego traemos a Natsuki aquí. Pero antes habrá que prepararlo todo. Tú solo sígueme la corriente."
 
 # game/dialogue/script-ch30-actives.rpy:4073
 translate spanish nicknamereactions_0a9239e5:
 
     # y "Aww... how cute... I love you too sweetheart."
-    y "Vaya... qué detalle tan tierno. Yo también te amo, tesoro."
+    y "Vaya... qué detalle tan tierno. Yo también te quiero, tesoro."
 
 # game/dialogue/script-ch30-actives.rpy:4075
 translate spanish nicknamereactions_65f087e7:
@@ -1269,7 +1269,7 @@ translate spanish nicknamereactions_3c371675:
 translate spanish nicknamereactions_bde57ce6:
 
     # y "But for now... please be a dear and give me a real name, would you?"
-    y "Pero de momento, sé un cielo y ponme un nombre de verdad, ¿sí?"
+    y "Pero de momento, hazme el favor y ponme un nombre de verdad, ¿sí?"
 
 # game/dialogue/script-ch30-actives.rpy:4085
 translate spanish nicknamereactions_80bfe651:
@@ -1281,7 +1281,7 @@ translate spanish nicknamereactions_80bfe651:
 translate spanish nicknamereactions_37028f75:
 
     # y "I... can't deny that I have certain feelings for you but... well, the game once forced me to have them and I have to figure out if these feelings are actually mine now."
-    y "No puedo negar que siento algo por ti, pero... bueno, antes el juego me obligaba a sentirlo y necesito averiguar si estos sentimientos son realmente míos ahora."
+    y "No puedo negar que siento algo por ti, pero... bueno, antes el juego me obligaba a sentirlo y necesito averiguar si estos sentimientos son míos de verdad ahora."
 
 # game/dialogue/script-ch30-actives.rpy:4088
 translate spanish nicknamereactions_90886ef6:
@@ -1311,7 +1311,7 @@ translate spanish nicknamereactions_c778ee36:
 translate spanish nicknamereactions_c6715a74:
 
     # y "Let me just fix it really quick"
-    y "Deja que lo arregle enseguida."
+    y "Lo arreglo enseguida."
 
 # game/dialogue/script-ch30-actives.rpy:4111
 translate spanish nicknamereactions_edbd67a4:
@@ -1383,13 +1383,13 @@ translate spanish nicknamereactions_0f3398fe:
 translate spanish nicknamereactions_51ad5d51:
 
     # y "You know, I always liked lilies..."
-    y "¿Sabes?, siempre me han gustado los lirios..."
+    y "¿Sabes? Siempre me han gustado los lirios..."
 
 # game/dialogue/script-ch30-actives.rpy:4153
 translate spanish nicknamereactions_c91fc71b:
 
     # y "Flowers in general, actually. Some more than others, and lilies are certainly amongst my favorites."
-    y "Las flores en general, en realidad. Unas más que otras, y los lirios están sin duda entre mis favoritas."
+    y "En general, las flores. Unas más que otras, y los lirios están sin duda entre mis favoritas."
 
 # game/dialogue/script-ch30-actives.rpy:4155
 translate spanish nicknamereactions_71abb6d6:
@@ -1425,13 +1425,13 @@ translate spanish nicknamereactions_f9eb3354:
 translate spanish nicknamereactions_c9d9cd88:
 
     # y "Until than, {i}my love{/i} should suffice."
-    y "Hasta entonces, con {i}mi amor{/i} tendrá que bastar."
+    y "Hasta entonces, con mi amor bastará."
 
 # game/dialogue/script-ch30-actives.rpy:4169
 translate spanish nicknamereactions_0d5a9978:
 
     # y "I love you, my darling [player]... I always will."
-    y "Te amo, mi querid[end_letter_gender] [player]... y siempre lo haré."
+    y "Te quiero, mi querid[end_letter_gender] [player]... y siempre te querré."
 
 # game/dialogue/script-ch30-actives.rpy:4173
 translate spanish nicknamereactions_6144cb3c:
@@ -1455,7 +1455,7 @@ translate spanish nicknamereactions_17c3e07b:
 translate spanish nicknamereactions_d02b6e35:
 
     # y "Oh you always get a laugh out of me. I love you, [player]"
-    y "Ay, siempre consigues hacerme reír. Te amo, [player]."
+    y "Ay, siempre consigues hacerme reír. Te quiero, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:4189
 translate spanish nicknamereactions_5f38caa9:
@@ -1587,7 +1587,7 @@ translate spanish nicknamereactions_141da7aa:
 translate spanish nicknamereactions_1fc91507:
 
     # y "It's okay [player]. "
-    y "No pasa nada, [player]. "
+    y "No pasa nada, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:4276
 translate spanish nicknamereactions_b7f54e18:
@@ -1599,7 +1599,7 @@ translate spanish nicknamereactions_b7f54e18:
 translate spanish nicknamereactions_2254b0ba:
 
     # y "Let's just pretend this never happened okay?"
-    y "Hagamos como si esto nunca hubiera pasado, ¿vale?"
+    y "Fingamos que esto nunca ha pasado, ¿vale?"
 
 # game/dialogue/script-ch30-actives.rpy:4280
 translate spanish nicknamereactions_6b3aa0eb:
@@ -1611,13 +1611,13 @@ translate spanish nicknamereactions_6b3aa0eb:
 translate spanish nicknamereactions_65a5667a:
 
     # y "Or I'll have to act like her since I know part of her personality and looks are based on me~"
-    y "Si no, tendré que ponerme a actuar como ella, ya que sé que parte de su personalidad y su aspecto están basados en mí."
+    y "Si no, tendré que ponerme a actuar como ella, ya que sé que parte de su personalidad y de su aspecto está basada en mí."
 
 # game/dialogue/script-ch30-actives.rpy:4283
 translate spanish nicknamereactions_9932fb5e:
 
     # y "Hehe~"
-    y "Je, je."
+    y "Ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:4286
 translate spanish nicknamereactions_66f151ed:
@@ -1671,13 +1671,13 @@ translate spanish monika_reaction_bfadd2bc:
 translate spanish monika_reaction_0ea40dcf:
 
     # y "Just... no."
-    y "Simplemente... no."
+    y "No... no."
 
 # game/dialogue/script-ch30-actives.rpy:4311
 translate spanish monika_reaction_d92d70b0:
 
     # y "I'm not going to overreact, but could you please consider the fact that you are naming me after the same name as the person that caused me unimaginable pain?"
-    y "No voy a montar una escena, pero ¿podrías pararte a pensar en que me estás poniendo el mismo nombre que la persona que me causó un dolor inimaginable?"
+    y "No voy a montar una escena, pero ¿podrías pararte a pensar en que me estás poniendo el mismo nombre que el de la persona que me causó un dolor inimaginable?"
 
 # game/dialogue/script-ch30-actives.rpy:4313
 translate spanish monika_reaction_e4bfc4aa:
@@ -1743,7 +1743,7 @@ translate spanish monika_reaction_d81bcd73:
 translate spanish monika_reaction_44c88e8e:
 
     # y "Why would you ever, EVER call me that, [player]?!"
-    y "¡¿Por qué narices me llamarías así, [player]?!"
+    y "¡¿Por qué ibas a llamarme así jamás, [player]?!"
 
 # game/dialogue/script-ch30-actives.rpy:4336
 translate spanish monika_reaction_297a3d4e:
@@ -1845,7 +1845,7 @@ translate spanish a28_d4ddad8d:
 translate spanish a28_074d22c8:
 
     # y "[player], to feel the holiday spirit, would you like me to open up some festive music in your web browser?"
-    y "[player], para entrar en el espíritu navideño, ¿te gustaría que abriera algo de música festiva en tu navegador?"
+    y "[player], para entrar en el espíritu navideño, ¿te gustaría que pusiera algo de música navideña en tu navegador?"
 
 # game/dialogue/script-ch30-actives.rpy:4371
 translate spanish a28_a71fe003:
@@ -1917,7 +1917,7 @@ translate spanish a28_093b4e71:
 translate spanish a28_aa7ec55f:
 
     # y "Uhuhuuu... enjoy the mood, darling~"
-    y "Je, je, je... disfruta del ambiente, cariño."
+    y "Ju, ju, ju... disfruta del ambiente, cariño."
 
 # game/dialogue/script-ch30-actives.rpy:4411
 translate spanish a28_156602c8:
@@ -1995,7 +1995,7 @@ translate spanish sanehug_36508df5:
 translate spanish sanehug_613f8963:
 
     # y "...the two of us laying in bed together... face to face, with our arms slung around each other's hips..."
-    y "tumbad[end_letter_gender]s en la cama junt[end_letter_gender]s, frente a frente, con los brazos alrededor de la cintura del otro..."
+    y "tumbad[end_letter_gender]s en la cama junt[end_letter_gender]s, frente a frente, con los brazos alrededor de la cintura de l[end_letter_gender] otr[end_letter_gender]..."
 
 # game/dialogue/script-ch30-actives.rpy:4459
 translate spanish sanehug_bd2bf746:
@@ -2019,13 +2019,13 @@ translate spanish sanehug_c76f279b:
 translate spanish sanehug_ae08686f:
 
     # y "One of us lying back... while the other lays down beside..."
-    y "Uno de los dos recostado, mientras el otro se tumba al lado..."
+    y "Un[end_letter_gender] de l[end_letter_gender]s dos recostad[end_letter_gender], mientras l[end_letter_gender] otr[end_letter_gender] se tumba al lado..."
 
 # game/dialogue/script-ch30-actives.rpy:4464
 translate spanish sanehug_5eb97556:
 
     # y "The head gently resting on the other's belly or bosom...like a quiet child, or an adorable baby kitten..."
-    y "apoyando suavemente la cabeza sobre el vientre o el pecho del otro, como un niño tranquilo o un gatito adorable..."
+    y "apoyando suavemente la cabeza sobre el vientre o el pecho de l[end_letter_gender] otr[end_letter_gender], como un niño tranquilo o un gatito adorable..."
 
 # game/dialogue/script-ch30-actives.rpy:4465
 translate spanish sanehug_945a863a:
@@ -2055,7 +2055,7 @@ translate spanish sanehug_ae3906b1:
 translate spanish sanehug_8f871605:
 
     # y "Fair enough I think. It actually makes a lot of sense."
-    y "Me parece justo. De hecho, tiene mucho sentido."
+    y "Me parece justo. Tiene mucho sentido."
 
 # game/dialogue/script-ch30-actives.rpy:4475
 translate spanish sanehug_07820307:
@@ -2067,7 +2067,7 @@ translate spanish sanehug_07820307:
 translate spanish sanehug_d1daae73:
 
     # y "They've been used in several professional settings: from assisting the mentally afflicted in therapy, to helping law enforcement track illicit substances"
-    y "Se les ha empleado en montones de ámbitos profesionales: desde acompañar en terapia a personas con problemas de salud mental hasta ayudar a la policía a rastrear sustancias ilegales."
+    y "Se han usado en montones de ámbitos profesionales: desde acompañar en terapia a personas con problemas de salud mental hasta ayudar a la policía a rastrear sustancias ilegales."
 
 # game/dialogue/script-ch30-actives.rpy:4477
 translate spanish sanehug_834fe905:
@@ -2103,13 +2103,13 @@ translate spanish sanehug_92fd2a18:
 translate spanish sanehug_a11a0bac:
 
     # y "A-Aaaanyway...uhuhu~!"
-    y "E-En fin... ¡je, je, je!"
+    y "E-En fin... ¡ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:4485
 translate spanish sanehug_ac1072f1:
 
     # y "You can hold me like this for as long as you please... just continue the dialogue as soon as you are ready..."
-    y "Puedes abrazarme así todo el tiempo que quieras... solo sigue el diálogo cuando estés list[end_letter_gender]."
+    y "Puedes abrazarme así todo el tiempo que quieras... solo avanza el diálogo cuando estés list[end_letter_gender]."
 
 # game/dialogue/script-ch30-actives.rpy:4490
 translate spanish sanehug_71a86863:
@@ -2121,13 +2121,13 @@ translate spanish sanehug_71a86863:
 translate spanish insanehug_df5e463d:
 
     # y "C-cuddling? Cuddling! Yes, of course! Feel free to grab anywhere you'd like while doing so...kekekeke~!"
-    y "¿A-Acurrucarnos? ¡Acurrucarnos! ¡Sí, por supuesto! Siéntete libre de agarrar por donde te apetezca mientras tanto... ¡je, je, je!"
+    y "¿A-Acurrucarnos? ¡Acurrucarnos! ¡Sí, por supuesto! Agarra por donde te apetezca mientras tanto... ¡ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:4497
 translate spanish insanehug_705a3425:
 
     # y "I wouldn't argue, of course... I am yours, yours alone!"
-    y "¡Yo no pondré ninguna pega, claro... soy tuya, solo tuya!"
+    y "Yo no pondré ninguna pega, claro... ¡soy tuya, solo tuya!"
 
 # game/dialogue/script-ch30-actives.rpy:4506
 translate spanish insanehug_c2d1b869:
@@ -2139,7 +2139,7 @@ translate spanish insanehug_c2d1b869:
 translate spanish insanehug_b3dc0d4b:
 
     # y "Closer, closer... haahh...this isn't enough! I want to be as close to you as possible!"
-    y "Más cerca, más cerca... ah... ¡no es suficiente! ¡Quiero estar lo más cerca de ti que sea posible!"
+    y "Más cerca, más cerca... ah... ¡no me basta! ¡Quiero estar lo más cerca de ti que sea posible!"
 
 # game/dialogue/script-ch30-actives.rpy:4509
 translate spanish insanehug_f7259800:
@@ -2163,7 +2163,7 @@ translate spanish insanehug_8d66f7a6:
 translate spanish insanehug_99931c5e:
 
     # y "D-Don't let go, my sweet...Don't let go!! Don't you dare click the box...You are mine! I don't want you to let go!! I WON'T LET YOU GO!!!"
-    y "¡N-No me sueltes, cielo! ¡No me sueltes! No te atrevas a hacer clic... ¡Eres mí[end_letter_gender]! ¡No quiero que me sueltes! ¡NO TE DEJARÉ IR!"
+    y "¡N-No me sueltes, cielo! ¡No me sueltes! No te atrevas a hacer clic en la caja... ¡Eres mí[end_letter_gender]! ¡No quiero que me sueltes! ¡NO TE DEJARÉ IR!"
 
 # game/dialogue/script-ch30-actives.rpy:4519
 translate spanish insanehug_59b7068c:
@@ -2205,7 +2205,7 @@ translate spanish distanthug_b8b5ab33:
 translate spanish distanthug_cbe4c23e:
 
     # y "P-Please don't get me wrong [player]! It's just... I'm still a bit insecure you know?"
-    y "¡P-Por favor, no me malinterpretes, [player]! Es solo que... todavía soy un poco insegura, ¿sabes?"
+    y "¡P-Por favor, no me malinterpretes, [player]! Es que... todavía soy un poco insegura, ¿sabes?"
 
 # game/dialogue/script-ch30-actives.rpy:4530
 translate spanish distanthug_ff123046:
@@ -2217,7 +2217,7 @@ translate spanish distanthug_ff123046:
 translate spanish distanthug_2421417c:
 
     # y "Oh...Oho... that feels... surprisingly nice..."
-    y "Ah... vaya... se siente... sorprendentemente bien..."
+    y "Ah... vaya... sienta... sorprendentemente bien..."
 
 # game/dialogue/script-ch30-actives.rpy:4540
 translate spanish distanthug_8da1769b:
@@ -2259,13 +2259,13 @@ translate spanish a30_9f089586:
 translate spanish a30_f903ebc5:
 
     # y "Well, you see, I haven't been too enthusiastic for the outdoors and various aspects related to it, such as sports."
-    y "A ver, nunca he sido demasiado entusiasta de las actividades al aire libre ni de nada relacionado, como los deportes."
+    y "A ver, nunca me han entusiasmado demasiado las actividades al aire libre ni nada relacionado, como los deportes."
 
 # game/dialogue/script-ch30-actives.rpy:4561
 translate spanish a30_242b4dfb:
 
     # y "But after browsing many sources, I opened my horizons..."
-    y "Pero después de indagar en varias fuentes, he abierto un poco mis horizontes..."
+    y "Pero después de indagar en varias fuentes, he ampliado un poco mis horizontes..."
 
 # game/dialogue/script-ch30-actives.rpy:4562
 translate spanish a30_7c730d7b:
@@ -2301,7 +2301,7 @@ translate spanish a30_9d586068:
 translate spanish a30_440ba000:
 
     # y "Jack London's Call of the Wild and Into the Wild by Jon Krakauer are only a few examples written by those who likely spent at least some time in such environments..."
-    y "La llamada de lo salvaje de Jack London o Hacia rutas salvajes de Jon Krakauer son solo un par de ejemplos escritos por autores que sin duda pasaron bastante tiempo en entornos así..."
+    y "La llamada de lo salvaje de Jack London o Hacia rutas salvajes de Jon Krakauer son solo un par de ejemplos escritos por autores que probablemente pasaron al menos algo de tiempo en entornos así..."
 
 # game/dialogue/script-ch30-actives.rpy:4571
 translate spanish a30_691b7589:
@@ -2343,13 +2343,13 @@ translate spanish a30_01811121:
 translate spanish a30_29ace2e4:
 
     # y "But I do suppose a nice day out in a lovely grassy field with evergreen woods nearby can be great for a more peaceful time out with tea and various books..."
-    y "Pero supongo que un buen día en un prado verde, cerca de un bosque perenne, puede ser ideal para pasar un rato tranquilo con té y unos cuantos libros..."
+    y "Pero supongo que un buen día en un prado verde, cerca de un bosque de hoja perenne, puede ser ideal para pasar un rato tranquilo con té y unos cuantos libros..."
 
 # game/dialogue/script-ch30-actives.rpy:4582
 translate spanish a30_19748eda:
 
     # y "Imagine us having a wonderful, little picnic out in the grasslands, [player]... sipping on tea together as the humming of the cicadas and the chirruping of the songbirds creating a heavenly atmosphere around us..."
-    y "Imagínanos haciendo un pequeño pícnic en el campo, [player], saboreando una taza de té mientras el canto de las cigarras y los pájaros crea una atmósfera casi celestial a nuestro alrededor..."
+    y "Imagínanos haciendo un pequeño pícnic en el campo, [player], saboreando el té mientras el canto de las cigarras y los pájaros crea una atmósfera casi celestial a nuestro alrededor..."
 
 # game/dialogue/script-ch30-actives.rpy:4583
 translate spanish a30_2205a573:
@@ -2367,7 +2367,7 @@ translate spanish a30_b9e8d0e8:
 translate spanish a30_cacfd378:
 
     # y "What do you enjoy about nature[placeholder]?"
-    y "¿Qué es lo que más te gusta de la naturaleza[placeholder]?"
+    y "¿Qué te gusta de la naturaleza[placeholder]?"
 
 # game/dialogue/script-ch30-actives.rpy:4596
 translate spanish a30_7a621908:
@@ -2439,13 +2439,13 @@ translate spanish a30_ca6a8178:
 translate spanish a30_001bae9c:
 
     # y "Heh... Anyway thanks for listening to all that [player].[placeholder]"
-    y "Je... En fin, gracias por escuchar todo esto, [player].[placeholder]"
+    y "Ju... En fin, gracias por escuchar todo esto, [player].[placeholder]"
 
 # game/dialogue/script-ch30-actives.rpy:4623
 translate spanish a30_8805ab0f:
 
     # y "O-oh, the creatures, you say? Ehehehe..."
-    y "A-Ah, ¿los animales, dices? Je, je, je..."
+    y "A-Ah, ¿los animales, dices? Ju, ju, ju..."
 
 # game/dialogue/script-ch30-actives.rpy:4629
 translate spanish a30_13306138:
@@ -2493,7 +2493,7 @@ translate spanish a30_73fc1a10:
 translate spanish a30_b6e469f3:
 
     # y "And then last but certainly not least, the smallest of all, insects. Sure many do praise the psychedelic canvas of colors on some such as the butterfly.."
-    y "Y por último, pero no menos importante, los más pequeños de todos: los insectos. Claro que muchos elogian el lienzo psicodélico de colores de algunos, como la mariposa..."
+    y "Y por último, los más pequeños de todos: los insectos. Claro que muchos elogian el lienzo psicodélico de colores de algunos, como la mariposa..."
 
 # game/dialogue/script-ch30-actives.rpy:4643
 translate spanish a30_1ebd2d53:
@@ -2517,7 +2517,7 @@ translate spanish a30_2a14b1c9:
 translate spanish a30_363005c1:
 
     # y "Ehehehehe... Just tearing each section of its wings slowly and painfully off one at a time... Then crushing it to the dust it came from, ashes to ashes and dust to dust..."
-    y "Je, je, je... Arrancándole cada trocito de sus alas despacio y con dolor, uno por uno... Y luego aplastándola hasta reducirla al polvo del que vino, cenizas a las cenizas y polvo al polvo..."
+    y "Ju, ju, ju... Arrancándole cada trocito de sus alas despacio, haciéndole daño, uno por uno... Y luego aplastándola hasta reducirla al polvo del que vino, cenizas a las cenizas y polvo al polvo..."
 
 # game/dialogue/script-ch30-actives.rpy:4650
 translate spanish a30_693d7e90:
@@ -2541,7 +2541,7 @@ translate spanish a30_c81f2e8f:
 translate spanish a30_8dac58bb:
 
     # y "From slithery and stealthy tapeworm to sadistically beautiful parasitic wasps, I can imagine the way they slowly creep and delve into your innermost regions."
-    y "Desde la sigilosa y resbaladiza tenia hasta las sádicamente hermosas avispas parasitoides, puedo imaginar cómo se deslizan despacio y se abren paso hasta tus entrañas más profundas."
+    y "Desde la escurridiza y sigilosa tenia hasta las avispas parásitas, de una belleza sádica, puedo imaginar cómo se arrastran despacio y se adentran en tus rincones más íntimos."
 
 # game/dialogue/script-ch30-actives.rpy:4656
 translate spanish a30_348632ef:
@@ -2553,7 +2553,7 @@ translate spanish a30_348632ef:
 translate spanish a30_084683e8:
 
     # y "Imagine such a scenario and we'd be fused and inseparable. I crawl into your mouth or burst into your rib cage... Then I snuggle into your flesh for warmth."
-    y "Imagina algo así entre nosotros, fundid[end_letter_gender]s e inseparables. Me colaría por tu boca o me abriría paso entre tus costillas, y me acurrucaría en tu carne buscando calor."
+    y "Imagina algo así entre nosotr[end_letter_gender]s, fundid[end_letter_gender]s e inseparables. Me colaría por tu boca o me abriría paso entre tus costillas, y me acurrucaría en tu carne buscando calor."
 
 # game/dialogue/script-ch30-actives.rpy:4660
 translate spanish a30_f915d5f8:
@@ -2571,7 +2571,7 @@ translate spanish a30_10cbfddf:
 translate spanish a30_1dd33d51:
 
     # y "I do agree that the scenery, as I mentioned, can really add to the inspiration and the atmosphere to any good story and life itself."
-    y "Coincido contigo en que el paisaje, como decía, aporta muchísimo tanto a la inspiración y a la atmósfera de una buena historia como a la propia vida."
+    y "Coincido contigo en que el paisaje, como decía, aporta muchísimo a la inspiración y a la atmósfera de una buena historia, y también a la propia vida."
 
 # game/dialogue/script-ch30-actives.rpy:4668
 translate spanish a30_345e8cd7:
@@ -2601,13 +2601,13 @@ translate spanish a30_48ac1e0c:
 translate spanish a30_2f0dc3d7:
 
     # y "Just staring into the view of a starry sky at night with twinkling silvery stars and the moon... Or even the amber sunset accompanying mountain peaks, or a reflective blue sea."
-    y "Simplemente contemplar un cielo estrellado por la noche, con el brillo plateado de las estrellas y la luna, o un atardecer ámbar sobre las cumbres de las montañas o un mar azul que refleja la luz."
+    y "Contemplar un cielo estrellado por la noche, con el brillo plateado de las estrellas y la luna, o un atardecer ámbar sobre las cumbres de las montañas o un mar azul que refleja la luz."
 
 # game/dialogue/script-ch30-actives.rpy:4676
 translate spanish a30_6a886cf4:
 
     # y "One can just be left in awe, and it really makes one feel they are just part of a vast expanse... just full of endless possibilities."
-    y "Te deja maravillada, y te hace sentir parte de algo inmenso y lleno de posibilidades infinitas."
+    y "Te deja maravillad[end_letter_gender], y te hace sentir parte de algo inmenso y lleno de posibilidades infinitas."
 
 # game/dialogue/script-ch30-actives.rpy:4678
 translate spanish a30_f3c4b7bd:
@@ -2637,7 +2637,7 @@ translate spanish a30_5a0049f9:
 translate spanish a30_245955c7:
 
     # y "Anyway, thanks so much [player]. Maybe this outdoors aspect might not be so bad after all, once I can get out into your world, of course..."
-    y "En fin, muchísimas gracias, [player]. Quizá esto de salir al aire libre no esté tan mal después de todo... en cuanto consiga llegar a tu mundo, claro."
+    y "En fin, muchísimas gracias, [player]. Quizá salir al aire libre no esté tan mal... en cuanto consiga llegar a tu mundo, claro."
 
 # game/dialogue/script-ch30-actives.rpy:4687
 translate spanish a30_8e65cdc6:
@@ -2649,7 +2649,7 @@ translate spanish a30_8e65cdc6:
 translate spanish a30_adb3c732:
 
     # y "We have talked about weather once, haven't we?"
-    y "ya hemos hablado del clima alguna vez, ¿verdad?"
+    y "ya hemos hablado del tiempo alguna vez, ¿verdad?"
 
 # game/dialogue/script-ch30-actives.rpy:4690
 translate spanish a30_0d4b621f:
@@ -2679,7 +2679,7 @@ translate spanish a30_932f0b0c:
 translate spanish a30_878771c4:
 
     # y "But what would a warm cozy abode be worth when there is no cruelty outside to give it contrast?"
-    y "¿Pero de qué valdría un refugio cálido y acogedor si no hubiera crueldad ahí fuera para darle contraste?"
+    y "Pero, ¿de qué valdría un refugio cálido y acogedor si no hubiera crueldad ahí fuera para darle contraste?"
 
 # game/dialogue/script-ch30-actives.rpy:4695
 translate spanish a30_9d527736:
@@ -2709,7 +2709,7 @@ translate spanish a30_b8e09c18:
 translate spanish a30_cba55bdf:
 
     # y "Try to imagine... the two of us standing on a cliff... the wind is howling and my long purple hair waving behind me... Heavy rain pours all over us while we hold each other's hands..."
-    y "Intenta imaginárnoslo: los dos en lo alto de un acantilado, el viento aullando mientras mi largo pelo morado ondea tras de mí, y la lluvia cayendo a cántaros sobre nosotros mientras nos cogemos de la mano..."
+    y "Intenta imaginárnoslo: l[end_letter_gender]s dos en lo alto de un acantilado, el viento aullando mientras mi largo pelo morado ondea tras de mí, y la lluvia cayendo a cántaros sobre nosotr[end_letter_gender]s mientras nos cogemos de la mano..."
 
 # game/dialogue/script-ch30-actives.rpy:4701
 translate spanish a30_821c76e4:
@@ -2823,7 +2823,7 @@ translate spanish a30_b237fc0c:
 translate spanish a30_934032ed:
 
     # y "As I may have mentioned before, time spent in such a retreat did help various acclaimed authors after all. Some of whom I also look up to."
-    y "Como ya he mencionado antes, pasar un tiempo en un retiro así ayudó a muchos escritores reconocidos, incluidos algunos a los que admiro."
+    y "Como ya te he comentado alguna vez, pasar tiempo en un retiro así ha ayudado a muchos autores reconocidos, algunos de los cuales admiro mucho."
 
 # game/dialogue/script-ch30-actives.rpy:4734
 translate spanish a30_86accb02:
@@ -2871,13 +2871,13 @@ translate spanish a30_5a1f876f:
 translate spanish a30_532d4862:
 
     # y "But don't worry, my love, for my love for you is eternal!"
-    y "¡Pero no te preocupes, mi amor, porque mi amor por ti es eterno!"
+    y "Pero, ¡no te preocupes, mi amor, porque mi amor por ti es eterno!"
 
 # game/dialogue/script-ch30-actives.rpy:4750
 translate spanish a30_cd4db8be:
 
     # y "I would never let such a thing get between me and you! Like this steel prison! Ehehehe..."
-    y "¡Nunca dejaría que algo así se interpusiera entre nosotros! ¡Igual que esta prisión de acero! Je, je, je..."
+    y "¡Nunca dejaría que algo así se interpusiera entre nosotr[end_letter_gender]s! ¡Igual que esta prisión de acero! Ju, ju, ju..."
 
 # game/dialogue/script-ch30-actives.rpy:4752
 translate spanish a30_71a86863:
@@ -2925,7 +2925,7 @@ translate spanish a30_9d1ca3fb:
 translate spanish a30_d6c79041:
 
     # y "To have our souls intertwined and our bodies entangled together even in the grave. Ehehehe~"
-    y "Con nuestras almas entrelazadas y nuestros cuerpos fundidos incluso en la sepultura. Je, je, je."
+    y "Con nuestras almas entrelazadas y nuestros cuerpos fundidos incluso en la sepultura. Ju, ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:4768
 translate spanish a30_eb890198:
@@ -2973,7 +2973,7 @@ translate spanish a30_2f99c818:
 translate spanish a30_40861798:
 
     # y "Imagine all the beautiful cherry blossoms, various lush green tea trees, and other blossoming plants that mesmerize the senses."
-    y "Imagina todos esos cerezos en flor, los frondosos arbustos de té verde y tantas otras plantas en flor cautivando los sentidos."
+    y "Imagina todos esos cerezos en flor, los frondosos arbustos verdes de té y tantas otras plantas en flor cautivando los sentidos."
 
 # game/dialogue/script-ch30-actives.rpy:4784
 translate spanish a30_f6a6bfd2:
@@ -2985,19 +2985,19 @@ translate spanish a30_f6a6bfd2:
 translate spanish a30_61cdc807:
 
     # y "Heh, if the garden keepers are okay with it, of course. I mean, nature is a very delicate balance; a balance with many fragile layers..."
-    y "Je, siempre que a los jardineros no les importe, claro. Al fin y al cabo, la naturaleza es un equilibrio muy delicado, lleno de capas frágiles..."
+    y "Ju, siempre que a los jardineros no les importe, claro. Al fin y al cabo, la naturaleza es un equilibrio muy delicado, lleno de capas frágiles..."
 
 # game/dialogue/script-ch30-actives.rpy:4789
 translate spanish a30_ab84a852:
 
     # y "The delicate adorable sparrow all the way to the mighty yet graceful eagle, each with their own music emanating from their maws."
-    y "Desde el pequeño y adorable gorrión hasta la poderosa y elegante águila, cada uno con su propia música brotando de su garganta."
+    y "Desde el pequeño y adorable gorrión hasta el águila poderosa y elegante, cada uno con su propia música brotando de su garganta."
 
 # game/dialogue/script-ch30-actives.rpy:4791
 translate spanish a30_0e929e54:
 
     # y "Or perhaps just gaze at natural scenery and fauna, such as the simple yet peaceful activity of bird watching. So many birds of many graceful colors and sizes."
-    y "O simplemente contemplar el paisaje y la fauna, como la sencilla y apacible afición de observar aves. Hay tantos pájaros de tamaños y colores preciosos."
+    y "O contemplar el paisaje y la fauna, como la sencilla y apacible afición de observar aves. Hay tantos pájaros de tamaños y colores preciosos."
 
 # game/dialogue/script-ch30-actives.rpy:4793
 translate spanish a30_670e9683:
@@ -3009,7 +3009,7 @@ translate spanish a30_670e9683:
 translate spanish a30_004b8408:
 
     # y "All most lovely and further made so with you beside me, my love. Ehehehe~!"
-    y "¡Todo resultaría precioso, y aún más contigo a mi lado, mi amor! ¡Je, je, je!"
+    y "¡Todo resultaría precioso, y aún más contigo a mi lado, mi amor! ¡Ju, ju, ju!"
 
 # game/dialogue/script-ch30-actives.rpy:4799
 translate spanish a30_b89e4537:
@@ -3033,7 +3033,7 @@ translate spanish a30_b835983b:
 translate spanish a30_cca69184:
 
     # y "Like abandoned cities reclaimed by nature, I saw a few documentations on YouTube about those..."
-    y "Como las ciudades abandonadas que la naturaleza ha vuelto a reclamar. Vi unos cuantos documentales sobre ellas en YouTube..."
+    y "Como las ciudades abandonadas que la naturaleza ha recuperado. Vi unos cuantos documentales sobre ellas en YouTube..."
 
 # game/dialogue/script-ch30-actives.rpy:4805
 translate spanish a30_9501af61:
@@ -3069,7 +3069,7 @@ translate spanish a30_d4c9be93:
 translate spanish a30_d0c79be2:
 
     # y "But even if there are no humans anymore but us, those cities are usually far from being truly abandoned."
-    y "Aunque, incluso sin más humanos que nosotros, esas ciudades rara vez están abandonadas del todo."
+    y "Aunque, incluso sin más humanos que nosotr[end_letter_gender]s, esas ciudades rara vez están abandonadas del todo."
 
 # game/dialogue/script-ch30-actives.rpy:4815
 translate spanish a30_651313e1:
@@ -3081,19 +3081,19 @@ translate spanish a30_651313e1:
 translate spanish a30_ce0d085e:
 
     # y "Or maybe we could do a bit of exploring, adventuring so to say... I'm not sounding too childish right now am I?"
-    y "O quizá dedicarnos a explorar un poco, a vivir una pequeña aventura, por así decirlo... No estoy sonando demasiado infantil, ¿verdad?"
+    y "O quizá dedicarnos a explorar un poco, a vivir una pequeña aventura, por así decirlo... No sueno demasiado infantil, ¿verdad?"
 
 # game/dialogue/script-ch30-actives.rpy:4818
 translate spanish a30_c7972536:
 
     # y "Maybe we even find a little treasure? Or even something far darker when we stay overnight..."
-    y "¿Y si encontramos algún pequeño tesoro? O algo mucho más oscuro si nos quedamos a pasar la noche..."
+    y "¿Y si encontramos algún pequeño tesoro? ¿O algo mucho más oscuro si nos quedamos a pasar la noche?"
 
 # game/dialogue/script-ch30-actives.rpy:4819
 translate spanish a30_dc458322:
 
     # y "Places like this are a common trope in many works of horror. Maybe we will find something truly vile and evil to write our own?"
-    y "Los sitios así son un escenario clásico en muchísimas obras de terror. ¿Quién sabe si daríamos con algo realmente vil y malvado para escribir nuestra propia historia?"
+    y "Los sitios así son un escenario clásico en muchísimas obras de terror. ¿Quién sabe si daríamos con algo vil y malvado de verdad para escribir nuestra propia historia?"
 
 # game/dialogue/script-ch30-actives.rpy:4821
 translate spanish a30_31669da1:
@@ -3165,19 +3165,19 @@ translate spanish a30_c2ab01cb:
 translate spanish a30_a055a993:
 
     # y "Aheh... Though you do not have to if you do not want to... Just an idea again."
-    y "Je... Pero no tienes por qué hacerlo si no te apetece, solo era una idea."
+    y "Ju... Pero no tienes por qué hacerlo si no te apetece, solo era una idea."
 
 # game/dialogue/script-ch30-actives.rpy:4854
 translate spanish a30_94bfe676:
 
     # y "I guess it is more time in the archives with good books, poems, tea and the like. Hehehe."
-    y "Supongo que eso significa más horas entre estanterías, buenos libros, poemas, té y demás. Je, je, je."
+    y "Supongo que eso son más horas entre estanterías, buenos libros, poemas, té y demás. Ju, ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:4857
 translate spanish a30_5124cf85:
 
     # y "Love you, [player]."
-    y "Te amo, [player]."
+    y "Te quiero, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:4861
 translate spanish a30_0f00868d:
@@ -3255,13 +3255,13 @@ translate spanish a30_c821418b:
 translate spanish a30_cb34383c:
 
     # y "I umm... just want to make sure that you are safe [player]... Oh my... I-I said too much..."
-    y "Yo, mmm... solo quiero asegurarme de que estés a salvo, [player]... Madre mía... H-He hablado de más..."
+    y "Yo, mmm... solo quiero saber que estás a salvo, [player]... Madre mía... H-He hablado de más..."
 
 # game/dialogue/script-ch30-actives.rpy:4888
 translate spanish a31_797b3333:
 
     # y "Actually yes. There are a few novels I'm currently reading when the game is turned off, for example..."
-    y "Pues sí, de hecho. Hay unas cuantas novelas que suelo leer cuando el juego está cerrado, por ejemplo..."
+    y "Pues sí. Hay unas cuantas novelas que suelo leer cuando el juego está cerrado, por ejemplo..."
 
 # game/dialogue/script-ch30-actives.rpy:4899
 translate spanish unburycarol_f1578daf:
@@ -3285,7 +3285,7 @@ translate spanish unburycarol_a7a218ec:
 translate spanish unburycarol_031f4bb2:
 
     # y "There are two people knowing about this condition, the first one is her current husband..."
-    y "Solo dos personas conocen su condición: la primera es su actual marido,"
+    y "Solo dos personas conocen su afección: la primera es su actual marido,"
 
 # game/dialogue/script-ch30-actives.rpy:4903
 translate spanish unburycarol_fc1598ea:
@@ -3303,7 +3303,7 @@ translate spanish unburycarol_cf37f4dc:
 translate spanish unburycarol_3f58fa7e:
 
     # y "While this plot-and-counter-plot story arc takes place, there are passages from the perspective of Carol herself, trapped alive inside her grave..."
-    y "Mientras se desarrolla toda esa trama de intrigas y contramedidas, hay pasajes narrados desde la propia perspectiva de Carol, atrapada viva dentro de su tumba..."
+    y "Mientras se desarrolla esta trama de planes y contraplanes, hay pasajes desde el punto de vista de la propia Carol, atrapada viva en su tumba..."
 
 # game/dialogue/script-ch30-actives.rpy:4906
 translate spanish unburycarol_ee5ab9d0:
@@ -3315,7 +3315,7 @@ translate spanish unburycarol_ee5ab9d0:
 translate spanish unburycarol_326cf9af:
 
     # y "Ooohoho... I can almost feel her discomfort... it creeps down my spine like a sudden, freezing chill..."
-    y "Je, je, je... Casi puedo sentir su angustia, me recorre la espalda como un escalofrío helado..."
+    y "Ju, ju, ju... Casi puedo sentir su angustia, me recorre la espalda como un escalofrío helado..."
 
 # game/dialogue/script-ch30-actives.rpy:4909
 translate spanish unburycarol_0fba553b:
@@ -3345,7 +3345,7 @@ translate spanish cabingreen_2816a05c:
 translate spanish cabingreen_708222af:
 
     # y "I told you how an author can turn the reader's lack of imagination against him? This book shows how it's done!"
-    y "¿Te acuerdas de que te dije cómo un autor puede volver la falta de imaginación del lector en su contra? ¡Pues este libro es el ejemplo perfecto!"
+    y "¿Te acuerdas de que te dije cómo un autor puede volver contra el lector su propia falta de imaginación? Pues, ¡este libro es el ejemplo perfecto!"
 
 # game/dialogue/script-ch30-actives.rpy:4918
 translate spanish cabingreen_7c17cca4:
@@ -3375,7 +3375,7 @@ translate spanish cabingreen_cd82219a:
 translate spanish cabingreen_677814b1:
 
     # y "Personally, I would advise you to give it a look anyway. It has approximately 280 pages and has topped quite a few best-seller lists in your world, [player]..."
-    y "Personalmente, te recomendaría que le dieras una oportunidad igualmente. Tiene unas 280 páginas y llegó a lo más alto de varias listas de éxitos en tu mundo, [player]."
+    y "Yo te recomendaría que le dieras una oportunidad igualmente. Tiene unas 280 páginas y llegó a lo más alto de varias listas de éxitos en tu mundo, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:4929
 translate spanish dracul_aedc60eb:
@@ -3411,7 +3411,7 @@ translate spanish dracul_2d8bbc1a:
 translate spanish dracul_da6a996d:
 
     # y "Despite his straightforward premise, it has turned out to be a very fascinating read so far!"
-    y "A pesar de su premisa directa, ¡por ahora me está pareciendo una lectura fascinante!"
+    y "A pesar de lo sencilla que es su premisa, ¡por ahora me está pareciendo una lectura fascinante!"
 
 # game/dialogue/script-ch30-actives.rpy:4935
 translate spanish dracul_7e8dfeec:
@@ -3435,7 +3435,7 @@ translate spanish conclusion_d6c98b12:
 translate spanish conclusion_a468eba7:
 
     # y "It feels quite sublime to have someone I can share my passions with!"
-    y "¡Se siente tan bien tener a alguien con quien compartir mis pasiones!"
+    y "¡Qué bien sienta tener a alguien con quien compartir mis pasiones!"
 
 # game/dialogue/script-ch30-actives.rpy:4945
 translate spanish conclusion_6e10741b:
@@ -3519,7 +3519,7 @@ translate spanish a32_976617b1:
 translate spanish a32_17f3aa12:
 
     # y "I actually heard that some instances of Monika living in the Mod dedicated to her were able to overcome that."
-    y "De hecho, he oído que algunas instancias de Monika en el mod dedicado a ella lograron superar esa limitación."
+    y "He oído que algunas instancias de Monika en el mod dedicado a ella lograron superar esa limitación."
 
 # game/dialogue/script-ch30-actives.rpy:4971
 translate spanish a32_61dac948:
@@ -3657,7 +3657,7 @@ translate spanish confession_a_9b852de9:
 translate spanish confession_a_fc3d9e69:
 
     # y "Love you!"
-    y "¡Te amo!"
+    y "¡Te quiero!"
 
 # game/dialogue/script-ch30-actives.rpy:5030
 translate spanish saneconfession_a_537fcb46:
@@ -3771,7 +3771,7 @@ translate spanish saneconfession_a_55861623:
 translate spanish saneconfession_a_11d7b1fb:
 
     # y "Uhuhu..."
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/dialogue/script-ch30-actives.rpy:5053
 translate spanish saneconfession_a_c76d2ce2:
@@ -3801,7 +3801,7 @@ translate spanish saneconfession_a_0f069024:
 translate spanish saneconfession_a_3074d647:
 
     # y "This... lighthearted happiness..."
-    y "Esta... felicidad tan ligera..."
+    y "Esta... alegría tan despreocupada..."
 
 # game/dialogue/script-ch30-actives.rpy:5058
 translate spanish saneconfession_a_dbfcd5f3:
@@ -3813,7 +3813,7 @@ translate spanish saneconfession_a_dbfcd5f3:
 translate spanish saneconfession_a_c72390c0:
 
     # y "I love you... so much..."
-    y "Te amo... muchísimo..."
+    y "Te quiero... muchísimo..."
 
 # game/dialogue/script-ch30-actives.rpy:5067
 translate spanish saneconfession_a_0edae0a0:
@@ -3885,7 +3885,7 @@ translate spanish saneconfession_a_d7f03910:
 translate spanish saneconfession_a_855ae07f:
 
     # y "I just... need some time, okay?"
-    y "Solo... necesito algo de tiempo, ¿vale?"
+    y "Solo... necesito un poco de tiempo, ¿vale?"
 
 # game/dialogue/script-ch30-actives.rpy:5088
 translate spanish saneconfession_a_592563c9:
@@ -3951,7 +3951,7 @@ translate spanish insaneconfession_a_a1bcf2cf:
 translate spanish insaneconfession_a_68fc82e5:
 
     # y "I love you from the deepest depths of my heart!"
-    y "¡Te amo desde lo más profundo de mi corazón!"
+    y "¡Te quiero desde lo más profundo de mi corazón!"
 
 # game/dialogue/script-ch30-actives.rpy:5108
 translate spanish insaneconfession_a_390e078e:
@@ -3963,13 +3963,13 @@ translate spanish insaneconfession_a_390e078e:
 translate spanish insaneconfession_a_670dbc6d:
 
     # y "Please, [player]... be mine... BE MINE! Every drop of blood in my veins screams for you!"
-    y "Por favor, [player]... sé mí[end_letter_gender]... ¡SOLO PARA MÍ! ¡Cada gota de sangre de mis venas clama por ti!"
+    y "Por favor, [player]... sé mí[end_letter_gender]... ¡SÉ MÍ[end_letter_gender]! ¡Cada gota de sangre de mis venas clama por ti!"
 
 # game/dialogue/script-ch30-actives.rpy:5110
 translate spanish insaneconfession_a_0249bb2a:
 
     # y "I-I'll do whatever it takes to please you...!"
-    y "¡H-Haré lo que haga falta para complacerte!"
+    y "¡H-Haré lo que haga falta para complacerte...!"
 
 # game/dialogue/script-ch30-actives.rpy:5111
 translate spanish insaneconfession_a_73c65d33:

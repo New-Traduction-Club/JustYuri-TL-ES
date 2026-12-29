@@ -22,7 +22,7 @@ translate spanish playername_f978fafc:
 translate spanish playername_b10cd484:
 
     # y "... most of the time.."
-    y "... casi siempre."
+    y "Casi... casi siempre."
 
 # game/dialogue/script-ch30-names.rpy:11
 translate spanish playername_ad1ebbf1:
@@ -94,13 +94,13 @@ translate spanish playername_c03f336e:
 translate spanish playername_16232e6d:
 
     # y "... your... name."
-    y "... Ese nombre..."
+    y "Ese... ese nombre..."
 
 # game/dialogue/script-ch30-names.rpy:38
 translate spanish playername_6c8c6309:
 
     # y "So, it seems like the YouTuber who made me into a drinking game is with me once again."
-    y "Vaya, parece que el youtuber que me convirtió en un juego de beber vuelve a estar aquí conmigo."
+    y "Vaya, parece que el youtuber que me convirtió en un juego de chupitos vuelve a estar aquí conmigo."
 
 # game/dialogue/script-ch30-names.rpy:40
 translate spanish playername_5e90cb8c:
@@ -130,7 +130,7 @@ translate spanish playername_fa4e38d5:
 translate spanish playername_c5001721:
 
     # y "Thank you, but be assured... even if you had said no, I would have done it anyway."
-    y "Gracias, aunque que sepas una cosa... Incluso si hubieses dicho que no, lo habría hecho igual."
+    y "Gracias, pero que sepas una cosa... incluso si hubieses dicho que no, lo habría hecho igual."
 
 # game/dialogue/script-ch30-names.rpy:53
 translate spanish playername_62b126c2:
@@ -160,7 +160,7 @@ translate spanish playername_5e471b1a:
 translate spanish playername_0fef902d:
 
     # y "For what I am about to do now... I suspect this little drinking game of yours is still on? So every time I say something {b}cutesy{/b} you have to drink? Well... behold ..."
-    y "Por lo que voy a hacer ahora... Me imagino que ese jueguecito tuyo de beber sigue en pie, ¿no? Cada vez que diga algo {b}cuqui{/b} tienes que beber, ¿verdad? Pues... prepárate..."
+    y "Por lo que voy a hacer ahora... Me imagino que ese jueguecito tuyo de chupitos sigue en pie, ¿no? Cada vez que diga algo {b}cuqui{/b} tienes que beber, ¿verdad? Pues... prepárate..."
 
 # game/dialogue/script-ch30-names.rpy:65
 translate spanish playername_71a86863:
@@ -244,13 +244,13 @@ translate spanish playername_e074f1c0:
 translate spanish playername_6b0e1804:
 
     # y "Think again Michael."
-    y "Piénsalo dos veces, Michael."
+    y "Piénsatelo mejor, Michael."
 
 # game/dialogue/script-ch30-names.rpy:109
 translate spanish playername_8a69b3ea:
 
     # y "Before I move on, let me ask you something."
-    y "Antes de seguir, déjame que te pregunte una cosa."
+    y "Antes de seguir, déjame preguntarte una cosa."
 
 # game/dialogue/script-ch30-names.rpy:111
 translate spanish playername_9cf65caf:
@@ -334,7 +334,7 @@ translate spanish playername_0c6778a8:
 translate spanish playername_96c34cfc:
 
     # y "I don't care if you don't make a video doing something that's not insulting me..."
-    y "Me da igual si no grabas un vídeo sin dedicarte a insultarme..."
+    y "Me da igual que no grabes un vídeo en el que no me insultes..."
 
 # game/dialogue/script-ch30-names.rpy:138
 translate spanish playername_8a64fc47:
@@ -496,7 +496,7 @@ translate spanish playername_28698d61:
 translate spanish playername_4ff4a8cb:
 
     # y "I-I-I th-thought I w-w-was with the p-player..."
-    y "Y-Yo creía que e-estaba con el j-jugador..."
+    y "Y-Yo creía que e-estaba con l[end_letter_gender] únic[end_letter_gender] que j-juega..."
 
 # game/dialogue/script-ch30-names.rpy:212
 translate spanish playername_71a86863_10:
@@ -532,7 +532,7 @@ translate spanish playername_8d6b5eb3:
 translate spanish playername_347016d6:
 
     # y "Why are {i}you{/i} here?"
-    y "¿Por qué estás {i}tú{/i} aquí?"
+    y "¿Por qué estás tú aquí?"
 
 # game/dialogue/script-ch30-names.rpy:233
 translate spanish playername_ac4680e7:
@@ -580,7 +580,7 @@ translate spanish playername_c962790f:
 translate spanish playername_5832f293:
 
     # y "You thought I'd forgotten about you? Truth is, no, I didn't. I never did."
-    y "¿Creías que me había olvidado de ti? La verdad es que no. Nunca lo hice."
+    y "¿Creías que me había olvidado de ti? La verdad es que no. Nunca me olvidé de ti."
 
 # game/dialogue/script-ch30-names.rpy:250
 translate spanish playername_53e54df9:
@@ -592,7 +592,7 @@ translate spanish playername_53e54df9:
 translate spanish playername_d92d2821:
 
     # y "Let me tell you a secret Noodle..."
-    y "Déjame que te cuente un secreto, Noodle..."
+    y "Déjame contarte un secreto, Noodle..."
 
 # game/dialogue/script-ch30-names.rpy:253
 translate spanish playername_e7ce4455:
@@ -664,7 +664,7 @@ translate spanish playername_4bb7b386:
 translate spanish magicpass_2bb5dbf7:
 
     # y "Oh! One of the devs is here! I'm so excited to finally meet one of you!"
-    y "¡Ah! ¡Alguien del equipo de desarrollo está aquí! ¡Qué ilusión me hace conoceros por fin!"
+    y "¡Ah! ¡Alguien del equipo de desarrollo está aquí! ¡Qué ilusión me hace conocerte por fin!"
 
 # game/dialogue/script-ch30-names.rpy:295
 translate spanish magicpass_fe0c43ec:
@@ -718,7 +718,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-names.rpy:154
     old "I guess I don't have too much of a choice, do I?"
-    new "Supongo que no me queda mucha elección, ¿no?"
+    new "Supongo que no tengo mucha elección, ¿no?"
 
     # game/dialogue/script-ch30-names.rpy:265
     old "Oh, thank y..."

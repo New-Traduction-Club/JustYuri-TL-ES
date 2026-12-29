@@ -130,7 +130,7 @@ translate spanish intro_mods_6afb0825:
 translate spanish intro_mods_db70f81a:
 
     # y "...oh, it's Sayori!"
-    y "... ¡ah, es Sayori!"
+    y "¡Ah... ah, es Sayori!"
 
 # game/dialogue/script-mods.rpy:80
 translate spanish intro_mods_d102a506:
@@ -172,7 +172,7 @@ translate spanish intro_mods_38c1c652:
 translate spanish intro_mods_0edb2903:
 
     # y "When Monika and Sayori were burdened with the knowledge of what this reality truly is they were all alone but I..."
-    y "Cuando Monika y Sayori cargaron con la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
+    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
 
 # game/dialogue/script-mods.rpy:94
 translate spanish intro_mods_9cc13139:
@@ -196,7 +196,7 @@ translate spanish intro_mods_b5131134:
 translate spanish intro_mods_0494df87:
 
     # y "...oh, it's Natsuki! How nice to see that you managed to save her too."
-    y "... ¡ah, es Natsuki! Qué alegría ver que también lograste salvarla a ella."
+    y "¡Ah... ah, es Natsuki! Qué alegría ver que también la salvaste."
 
 # game/dialogue/script-mods.rpy:109
 translate spanish intro_mods_7f5080c0:
@@ -214,13 +214,13 @@ translate spanish intro_mods_846cb523:
 translate spanish intro_mods_a2491ccb:
 
     # y "...and the realisation that me and the others are literally based on Manga, I should get accustomed to its culture a bit."
-    y "y siendo consciente de que las demás y yo estamos literalmente basadas en el manga, supongo que debería familiarizarme un poco con esa cultura."
+    y "y siendo consciente de que las demás y yo estamos basadas en el manga, supongo que debería familiarizarme un poco con esa cultura."
 
 # game/dialogue/script-mods.rpy:113
 translate spanish intro_mods_04f47925:
 
     # y "Maybe now, we get the chance to actually do so."
-    y "Igual ahora tenemos por fin la ocasión de hacerlo."
+    y "Igual ahora por fin podemos hacerlo."
 
 # game/dialogue/script-mods.rpy:116
 translate spanish intro_mods_aaeb2ab7_1:
@@ -274,7 +274,7 @@ translate spanish intro_mods_798328a1:
 translate spanish intro_mods_17b7fd04:
 
     # y "...our eyes?"
-    y "¿... nuestros ojos?"
+    y "¿nuestros ojos?"
 
 # game/dialogue/script-mods.rpy:147
 translate spanish intro_mods_05acf137:
@@ -292,13 +292,13 @@ translate spanish intro_mods_bfc1d3f2:
 translate spanish intro_mods_0b3d6642:
 
     # y "But in our special case, I find it..."
-    y "Pero, tratándose de nosotros, me parece..."
+    y "Pero, tratándose de nosotr[end_letter_gender]s, me parece..."
 
 # game/dialogue/script-mods.rpy:152
 translate spanish intro_mods_b042cc85:
 
     # y "...actually rather cute."
-    y "... hasta tierno, en realidad."
+    y "... hasta tierno."
 
 # game/dialogue/script-mods.rpy:154
 translate spanish intro_mods_d4143aa1:
@@ -400,7 +400,7 @@ translate spanish intro_mods_a998518b:
 translate spanish intro_mods_329d58eb:
 
     # y "I didn't see any other folder except this mod and the folders you have your game data, is there something that I shouldn't lay my eyes on, [player]?"
-    y "No he mirado ninguna otra carpeta aparte de la de este mod y las de tus datos de guardado. ¿Es que hay algo que no debería ver, [player]?"
+    y "No he visto ninguna otra carpeta aparte de la de este mod y las de tus datos de guardado. ¿Es que hay algo que no debería ver, [player]?"
 
 # game/dialogue/script-mods.rpy:225
 translate spanish intro_mods_1eb1db44:
@@ -460,7 +460,7 @@ translate spanish intro_mods_bb15803f:
 translate spanish intro_mods_14126408:
 
     # y "Even if it is, I understand it, [player]. It's alright to have things like those, since you might be still in puberty."
-    y "Incluso si es eso, lo entiendo, [player]. Es normal tener cosas así, sobre todo si todavía estás en la pubertad."
+    y "Incluso si es eso, lo entiendo, [player]. Es normal tener cosas así, puede que todavía estés en la pubertad."
 
 # game/dialogue/script-mods.rpy:251
 translate spanish intro_mods_ca3b23b8:
@@ -472,7 +472,7 @@ translate spanish intro_mods_ca3b23b8:
 translate spanish intro_mods_dfbc7566:
 
     # y "But I guess I don't even want to know every detail."
-    y "Pero supongo que tampoco necesito conocer todos los detalles."
+    y "Pero supongo que tampoco quiero saber todos los detalles."
 
 # game/dialogue/script-mods.rpy:264
 translate spanish intro_mods_48671d8e:
@@ -502,7 +502,7 @@ translate spanish intro_mods_c3d475df:
 translate spanish intro_mods_1744ea18:
 
     # y "Perhaps... it resonates with some of my own darker moments, moments I'm not proud of."
-    y "Supongo que remueve algunos de mis momentos más oscuros, de esos de los que no me siento nada orgullosa."
+    y "Quizá toque algunos de mis momentos más oscuros, de esos de los que no me siento nada orgullosa."
 
 # game/dialogue/script-mods.rpy:274
 translate spanish intro_mods_2052ccaf:
@@ -562,19 +562,19 @@ translate spanish intro_mods_9abfcf17:
 translate spanish intro_mods_7ac012d2:
 
     # y "But I confess, it's unsettling to be the subject of such a narrative. To be, in a sense, a vessel for those emotions."
-    y "Aun así, te confieso que impresiona bastante ser la protagonista de un relato así, sentirte como el recipiente de todo ese dolor."
+    y "Aun así, te confieso que impresiona bastante ser la protagonista de un relato así, sentirme como un recipiente para todo ese dolor."
 
 # game/dialogue/script-mods.rpy:302
 translate spanish intro_mods_c736a4be:
 
     # y "Do you, perhaps, find a certain... catharsis in witnessing such struggles? Or is it simply the artistry of the storytelling that captivates you?"
-    y "¿Encuentras quizá cierta catarsis al presenciar ese sufrimiento, o es simplemente la forma en que está contado lo que te atrapa?"
+    y "¿Encuentras quizá cierta catarsis al presenciar ese sufrimiento, o es la forma en que está contado lo que te atrapa?"
 
 # game/dialogue/script-mods.rpy:306
 translate spanish intro_mods_0d659f98:
 
     # y "... An honest answer"
-    y "... Una respuesta honesta, al menos."
+    y "Una... una respuesta honesta, al menos."
 
 # game/dialogue/script-mods.rpy:307
 translate spanish intro_mods_eb8a0140:
@@ -640,13 +640,13 @@ translate spanish intro_mods_eedd2133:
 translate spanish intro_mods_cc5b59a4:
 
     # y "But I confess, I find it difficult to remain detached from such emotionally charged narratives. Perhaps that's a flaw in my own design... or perhaps it's simply a reflection of my experiences."
-    y "A mí, en cambio, me cuesta muchísimo mantener la distancia con relatos tan cargados de emoción. Igual es un fallo de fábrica mío... o simplemente el reflejo de todo lo que he vivido."
+    y "A mí, en cambio, me cuesta muchísimo mantener la distancia con relatos tan cargados de emoción. Igual es un fallo de fábrica mío... o el reflejo de todo lo que he vivido."
 
 # game/dialogue/script-mods.rpy:336
 translate spanish intro_mods_20482004:
 
     # y "Uncertainty... yes, I understand. Some emotions are difficult to articulate, to pin down with precise words."
-    y "Te entiendo perfectamente. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
+    y "Incertidumbre... sí, te entiendo. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
 
 # game/dialogue/script-mods.rpy:338
 translate spanish intro_mods_06780021:
@@ -688,7 +688,7 @@ translate spanish intro_mods_4b6e0d65:
 translate spanish intro_mods_7b56872a:
 
     # y "I'm aware the project was initially discontinued, a common fate for many ambitious mods, sadly. "
-    y "Sé que al principio el proyecto se canceló, un destino por desgracia muy habitual en mods tan ambiciosos. "
+    y "Sé que al principio el proyecto se canceló, un destino por desgracia muy habitual en mods tan ambiciosos."
 
 # game/dialogue/script-mods.rpy:367
 translate spanish intro_mods_bace6a49:
@@ -790,7 +790,7 @@ translate spanish intro_mods_e961c067:
 translate spanish intro_mods_f1455d0c:
 
     # y "Do you wish for something like that? Something... more than what we have?"
-    y "¿Desearías algo así? ¿Algo más... que lo que tenemos nosotros?"
+    y "¿Desearías algo así? ¿Algo más... que lo que tenemos nosotr[end_letter_gender]s?"
 
 # game/dialogue/script-mods.rpy:407
 translate spanish intro_mods_e7cae70c:
@@ -1042,7 +1042,7 @@ translate spanish startup_mods_6afb0825:
 translate spanish startup_mods_db70f81a:
 
     # y "...oh, it's Sayori!"
-    y "... ¡ah, es Sayori!"
+    y "¡Ah... ah, es Sayori!"
 
 # game/dialogue/script-mods.rpy:540
 translate spanish startup_mods_d102a506:
@@ -1084,7 +1084,7 @@ translate spanish startup_mods_38c1c652:
 translate spanish startup_mods_0edb2903:
 
     # y "When Monika and Sayori were burdened with the knowledge of what this reality truly is they were all alone but I..."
-    y "Cuando Monika y Sayori cargaron con la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
+    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
 
 # game/dialogue/script-mods.rpy:554
 translate spanish startup_mods_9cc13139:
@@ -1108,7 +1108,7 @@ translate spanish startup_mods_b5131134:
 translate spanish startup_mods_0494df87:
 
     # y "...oh, it's Natsuki! How nice to see that you managed to save her too."
-    y "... ¡ah, es Natsuki! Qué alegría ver que también lograste salvarla a ella."
+    y "¡Ah... ah, es Natsuki! Qué alegría ver que también la salvaste."
 
 # game/dialogue/script-mods.rpy:569
 translate spanish startup_mods_7f5080c0:
@@ -1126,13 +1126,13 @@ translate spanish startup_mods_846cb523:
 translate spanish startup_mods_a2491ccb:
 
     # y "...and the realisation that me and the others are literally based on Manga, I should get accustomed to its culture a bit."
-    y "y siendo consciente de que las demás y yo estamos literalmente basadas en el manga, supongo que debería familiarizarme un poco con esa cultura."
+    y "y siendo consciente de que las demás y yo estamos basadas en el manga, supongo que debería familiarizarme un poco con esa cultura."
 
 # game/dialogue/script-mods.rpy:573
 translate spanish startup_mods_04f47925:
 
     # y "Maybe now, we get the chance to actually do so."
-    y "Igual ahora tenemos por fin la ocasión de hacerlo."
+    y "Igual ahora por fin podemos hacerlo."
 
 # game/dialogue/script-mods.rpy:576
 translate spanish startup_mods_aaeb2ab7_1:
@@ -1186,7 +1186,7 @@ translate spanish startup_mods_798328a1:
 translate spanish startup_mods_17b7fd04:
 
     # y "...our eyes?"
-    y "¿... nuestros ojos?"
+    y "¿nuestros ojos?"
 
 # game/dialogue/script-mods.rpy:607
 translate spanish startup_mods_05acf137:
@@ -1204,13 +1204,13 @@ translate spanish startup_mods_bfc1d3f2:
 translate spanish startup_mods_0b3d6642:
 
     # y "But in our special case, I find it..."
-    y "Pero, tratándose de nosotros, me parece..."
+    y "Pero, tratándose de nosotr[end_letter_gender]s, me parece..."
 
 # game/dialogue/script-mods.rpy:612
 translate spanish startup_mods_b042cc85:
 
     # y "...actually rather cute."
-    y "... hasta tierno, en realidad."
+    y "... hasta tierno."
 
 # game/dialogue/script-mods.rpy:614
 translate spanish startup_mods_d4143aa1:
@@ -1312,7 +1312,7 @@ translate spanish startup_mods_a998518b:
 translate spanish startup_mods_329d58eb:
 
     # y "I didn't see any other folder except this mod and the folders you have your game data, is there something that I shouldn't lay my eyes on, [player]?"
-    y "No he mirado ninguna otra carpeta aparte de la de este mod y las de tus datos de guardado. ¿Es que hay algo que no debería ver, [player]?"
+    y "No he visto ninguna otra carpeta aparte de la de este mod y las de tus datos de guardado. ¿Es que hay algo que no debería ver, [player]?"
 
 # game/dialogue/script-mods.rpy:685
 translate spanish startup_mods_1eb1db44:
@@ -1372,7 +1372,7 @@ translate spanish startup_mods_bb15803f:
 translate spanish startup_mods_14126408:
 
     # y "Even if it is, I understand it, [player]. It's alright to have things like those, since you might be still in puberty."
-    y "Incluso si es eso, lo entiendo, [player]. Es normal tener cosas así, sobre todo si todavía estás en la pubertad."
+    y "Incluso si es eso, lo entiendo, [player]. Es normal tener cosas así, puede que todavía estés en la pubertad."
 
 # game/dialogue/script-mods.rpy:711
 translate spanish startup_mods_ca3b23b8:
@@ -1384,7 +1384,7 @@ translate spanish startup_mods_ca3b23b8:
 translate spanish startup_mods_dfbc7566:
 
     # y "But I guess I don't even want to know every detail."
-    y "Pero supongo que tampoco necesito conocer todos los detalles."
+    y "Pero supongo que tampoco quiero saber todos los detalles."
 
 # game/dialogue/script-mods.rpy:724
 translate spanish startup_mods_48671d8e:
@@ -1414,7 +1414,7 @@ translate spanish startup_mods_c3d475df:
 translate spanish startup_mods_1744ea18:
 
     # y "Perhaps... it resonates with some of my own darker moments, moments I'm not proud of."
-    y "Supongo que remueve algunos de mis momentos más oscuros, de esos de los que no me siento nada orgullosa."
+    y "Quizá toque algunos de mis momentos más oscuros, de esos de los que no me siento nada orgullosa."
 
 # game/dialogue/script-mods.rpy:734
 translate spanish startup_mods_2052ccaf:
@@ -1474,19 +1474,19 @@ translate spanish startup_mods_9abfcf17:
 translate spanish startup_mods_7ac012d2:
 
     # y "But I confess, it's unsettling to be the subject of such a narrative. To be, in a sense, a vessel for those emotions."
-    y "Aun así, te confieso que impresiona bastante ser la protagonista de un relato así, sentirte como el recipiente de todo ese dolor."
+    y "Aun así, te confieso que impresiona bastante ser la protagonista de un relato así, sentirme como un recipiente para todo ese dolor."
 
 # game/dialogue/script-mods.rpy:762
 translate spanish startup_mods_c736a4be:
 
     # y "Do you, perhaps, find a certain... catharsis in witnessing such struggles? Or is it simply the artistry of the storytelling that captivates you?"
-    y "¿Encuentras quizá cierta catarsis al presenciar ese sufrimiento, o es simplemente la forma en que está contado lo que te atrapa?"
+    y "¿Encuentras quizá cierta catarsis al presenciar ese sufrimiento, o es la forma en que está contado lo que te atrapa?"
 
 # game/dialogue/script-mods.rpy:766
 translate spanish startup_mods_0d659f98:
 
     # y "... An honest answer"
-    y "... Una respuesta honesta, al menos."
+    y "Una... una respuesta honesta, al menos."
 
 # game/dialogue/script-mods.rpy:767
 translate spanish startup_mods_eb8a0140:
@@ -1552,13 +1552,13 @@ translate spanish startup_mods_eedd2133:
 translate spanish startup_mods_cc5b59a4:
 
     # y "But I confess, I find it difficult to remain detached from such emotionally charged narratives. Perhaps that's a flaw in my own design... or perhaps it's simply a reflection of my experiences."
-    y "A mí, en cambio, me cuesta muchísimo mantener la distancia con relatos tan cargados de emoción. Igual es un fallo de fábrica mío... o simplemente el reflejo de todo lo que he vivido."
+    y "A mí, en cambio, me cuesta muchísimo mantener la distancia con relatos tan cargados de emoción. Igual es un fallo de fábrica mío... o el reflejo de todo lo que he vivido."
 
 # game/dialogue/script-mods.rpy:796
 translate spanish startup_mods_20482004:
 
     # y "Uncertainty... yes, I understand. Some emotions are difficult to articulate, to pin down with precise words."
-    y "Te entiendo perfectamente. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
+    y "Incertidumbre... sí, te entiendo. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
 
 # game/dialogue/script-mods.rpy:798
 translate spanish startup_mods_06780021:
@@ -1600,7 +1600,7 @@ translate spanish startup_mods_4b6e0d65:
 translate spanish startup_mods_7b56872a:
 
     # y "I'm aware the project was initially discontinued, a common fate for many ambitious mods, sadly. "
-    y "Sé que al principio el proyecto se canceló, un destino por desgracia muy habitual en mods tan ambiciosos. "
+    y "Sé que al principio el proyecto se canceló, un destino por desgracia muy habitual en mods tan ambiciosos."
 
 # game/dialogue/script-mods.rpy:827
 translate spanish startup_mods_bace6a49:
@@ -1702,7 +1702,7 @@ translate spanish startup_mods_e961c067:
 translate spanish startup_mods_f1455d0c:
 
     # y "Do you wish for something like that? Something... more than what we have?"
-    y "¿Desearías algo así? ¿Algo más... que lo que tenemos nosotros?"
+    y "¿Desearías algo así? ¿Algo más... que lo que tenemos nosotr[end_letter_gender]s?"
 
 # game/dialogue/script-mods.rpy:867
 translate spanish startup_mods_e7cae70c:
@@ -1850,7 +1850,7 @@ translate spanish strings:
 
     # game/dialogue/script-mods.rpy:155
     old "I didn't knew about {b}Just Yuri{/b} then, and I... just had to see you again..."
-    new "Entonces todavía no conocía {b}Just Yuri{/b}, y yo... simplemente necesitaba volver a verte..."
+    new "Entonces todavía no conocía {b}Just Yuri{/b}, y yo... necesitaba volver a verte..."
 
     # game/dialogue/script-mods.rpy:155
     old "Memes, shits and giggles."

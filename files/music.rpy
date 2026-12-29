@@ -34,7 +34,7 @@ translate spanish change_music_fda21cb7:
 translate spanish change_music_be094f97:
 
     # y "Make sure that the music file comes in the form of a .ogg, .mp3, or a .wav."
-    y "Asegúrate de que el archivo esté en formato .ogg, .mp3 o .wav."
+    y "El archivo tiene que estar en formato .ogg, .mp3 o .wav."
 
 # game/music.rpy:118
 translate spanish change_music_607e07a9:

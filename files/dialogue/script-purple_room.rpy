@@ -4,19 +4,19 @@
 translate spanish purpleroomintro_bcc76eff:
 
     # y "I can't wait anymore! [player], I have something big to show you! I made a new location for us. I hope you'll like it..."
-    y "¡No aguanto ni un segundo más! [player], ¡tengo algo enorme que enseñarte! He creado un sitio nuevo para nosotros. Espero que te guste..."
+    y "¡No aguanto ni un segundo más! [player], ¡tengo algo enorme que enseñarte! He creado un sitio nuevo para nosotr[end_letter_gender]s. Espero que te guste..."
 
 # game/dialogue/script-purple_room.rpy:12
 translate spanish purpleroomintro_47509538:
 
     # y "It's my bedroom! Now I can talk to you from my own desk at home!"
-    y "¡Es mi habitación! ¡Ahora puedo hablar contigo desde mi propio escritorio en casa!"
+    y "¡Es mi habitación! ¡Ahora puedo hablar contigo desde mi escritorio de casa!"
 
 # game/dialogue/script-purple_room.rpy:13
 translate spanish purpleroomintro_96ebea11:
 
     # y "It's modeled after my 'real' room at home, albeit... a fair bit larger. I was never able to invite you over in the original game, perhaps because the files for it didn't exist outside of my own memories."
-    y "Está basada en mi cuarto 'de verdad', aunque... es bastante más grande. En el juego original nunca pude invitarte a casa, quizá porque los archivos de mi habitación no existían fuera de mis propios recuerdos."
+    y "Está basada en mi cuarto 'de verdad', aunque... es bastante más grande. En el juego original nunca pude invitarte a casa, quizá porque los archivos de mi habitación no existían fuera de mis recuerdos."
 
 # game/dialogue/script-purple_room.rpy:15
 translate spanish purpleroomintro_20391702:
@@ -46,7 +46,7 @@ translate spanish purpleroomintro_c09b1c88:
 translate spanish purpleroomintro_6394369c:
 
     # y "I'm so happy I can show you my little haven, though! I... it may sound silly, but I've dreamed of having someone over even just to read with them. And now you're here."
-    y "¡Pero qué ilusión me hace poder enseñarte mi pequeño rincón! Puede sonar un poco tonto, pero siempre he soñado con invitar a alguien a casa aunque solo fuera para leer juntos. Y ahora estás aquí."
+    y "¡Pero qué ilusión me hace poder enseñarte mi pequeño rincón! Puede sonar un poco tonto, pero siempre he soñado con invitar a alguien a casa aunque solo fuera para leer junt[end_letter_gender]s. Y ahora estás aquí."
 
 # game/dialogue/script-purple_room.rpy:24
 translate spanish purpleroomintro_773917db:
@@ -64,7 +64,7 @@ translate spanish purpleroomintro_12a7e671:
 translate spanish purpleroomintro_d1e8d7a7:
 
     # y "You know... I usually don't let other people into my bedroom, or show them my knives... but you've proven to me, time and time again, that I can trust you."
-    y "¿Sabes?... Normalmente no dejo entrar a nadie en mi habitación ni enseño mis cuchillos, pero me has demostrado una y otra vez que puedo confiar en ti."
+    y "¿Sabes? Normalmente no dejo entrar a nadie en mi habitación ni enseño mis cuchillos, pero me has demostrado una y otra vez que puedo confiar en ti."
 
 # game/dialogue/script-purple_room.rpy:33
 translate spanish purpleroomintro_08c6309e:
@@ -124,7 +124,7 @@ translate spanish purpleroomintro_3d1794a4:
 translate spanish purpleroomintro_21155533:
 
     # y "Can you see the little desk? Maybe the room is part of a spy network where intercepted messages are sent. Or it could be someone's hidden quarters, where a pair of lovers meet and leave notes for one another..."
-    y "¿Ves el pequeño escritorio? A lo mejor forma parte de una red de espías a la que llegan mensajes interceptados. O podría ser el escondite de alguien, un sitio donde dos amantes se ven a escondidas y se dejan notas..."
+    y "¿Ves el pequeño escritorio? A lo mejor la sala forma parte de una red de espías a la que llegan mensajes interceptados. O podría ser el escondite de alguien, un sitio donde dos amantes se ven a escondidas y se dejan notas..."
 
 # game/dialogue/script-purple_room.rpy:62
 translate spanish purpleroomintro_25e99777:
@@ -166,19 +166,19 @@ translate spanish purpleroomintro_2e3bd5ea:
 translate spanish purpleroomintro_b00ab661:
 
     # y "Would you like some help? I've heard good things about the Pomodoro method. You set a timer for a specific amount of time, say twenty minutes, and work until it goes off."
-    y "¿Quieres que te eche un cable? He oído hablar muy bien del método Pomodoro. Pones un temporizador un rato concreto, digamos veinte minutos, y recoges sin parar hasta que suene."
+    y "¿Quieres que te eche un cable? He oído hablar muy bien del método Pomodoro. Pones un temporizador durante un tiempo concreto, digamos veinte minutos, y recoges sin parar hasta que suene."
 
 # game/dialogue/script-purple_room.rpy:83
 translate spanish purpleroomintro_9470ed80:
 
     # y "After that, you rest for a set time, then repeat until you're done. It's up to you if 'done' means 'finished with the task at hand' or just 'done for now regardless!'"
-    y "Luego descansas un poco y repites hasta acabar. Y ya depende de ti si 'acabar' significa dejarlo todo impoluto o simplemente decir '¡por hoy ya vale!'."
+    y "Luego descansas un poco y repites hasta acabar. Y ya depende de ti si 'acabar' significa dejarlo todo impoluto o decir '¡por hoy ya vale!'."
 
 # game/dialogue/script-purple_room.rpy:85
 translate spanish purpleroomintro_3334d71a:
 
     # y "And of course, there's apps for this! Pomodoro - Focus Timer is free, and a popular paid option is... ah... well, the iOS store calls it 'Unfilth Your Habitat'."
-    y "¡Y claro, hay aplicaciones para eso! Pomodoro - Focus Timer es gratuita, y otra opción de pago muy popular es... ah... bueno, en la tienda de iOS la llaman 'Unfilth Your Habitat'."
+    y "¡Y claro que hay aplicaciones para esto! Pomodoro - Focus Timer es gratis, y una opción de pago muy popular es... ah... bueno, en la tienda de iOS la llaman 'Unfilth Your Habitat'."
 
 # game/dialogue/script-purple_room.rpy:87
 translate spanish purpleroomintro_613a6720:
@@ -220,7 +220,7 @@ translate spanish purpleroomintro_9bed24a0:
 translate spanish purpleroomintro_b501a42a:
 
     # y "So I made it a point not to invite you over until I had a better idea of how we both felt. And now that I do know..."
-    y "Por eso me propuse no invitarte a casa hasta tener más claro lo que sentíamos los dos. Y ahora que ya lo sé..."
+    y "Por eso me propuse no invitarte a casa hasta tener más claro lo que sentíamos l[end_letter_gender]s dos. Y ahora que ya lo sé..."
 
 # game/dialogue/script-purple_room.rpy:102
 translate spanish purpleroomintro_b10d2bcf:
@@ -262,7 +262,7 @@ translate spanish preknife_159ff469:
 translate spanish preknife_9c68f62e:
 
     # y "...I guess you're right. Maybe I took it a bit too far?"
-    y "... Supongo que tienes razón. ¿Igual me he pasado un poco?"
+    y "Supongo... supongo que tienes razón. ¿Igual me he pasado un poco?"
 
 # game/dialogue/script-purple_room.rpy:127
 translate spanish preknife_b9ddd8d9:
@@ -274,7 +274,7 @@ translate spanish preknife_b9ddd8d9:
 translate spanish preknife_48e88d00:
 
     # y "...I see."
-    y "... Ya veo."
+    y "Ya... ya veo."
 
 # game/dialogue/script-purple_room.rpy:330
 translate spanish room_back_9f2d7d51:
@@ -316,7 +316,7 @@ translate spanish Kampfmesser_cc598ed4:
 translate spanish Kampfmesser_475996d0:
 
     # y "It's just that I don't think I'd ever have enough room to properly display every single variant, you see. It's also not very engaging to listen to. The last thing I want to do is bore you..."
-    y "Es solo que nunca tendría sitio suficiente para exponer todas las variantes, ¿sabes? Y tampoco sería muy entretenido ponerse a enumerarlas. Lo último que quiero es aburrirte..."
+    y "Es que nunca tendría sitio suficiente para exponer todas las variantes, ¿sabes? Y tampoco sería muy entretenido ponerse a enumerarlas. Lo último que quiero es aburrirte..."
 
 # game/dialogue/script-purple_room.rpy:347
 translate spanish Kampfmesser_5423c4df:
@@ -328,7 +328,7 @@ translate spanish Kampfmesser_5423c4df:
 translate spanish Kampfmesser_a612429f:
 
     # y "This is the basic variant of the Kampfmesser 2000. It's often just referred to as the KM2000, for brevity's sake."
-    y "Esta es la versión básica del Kampfmesser 2000. Normalmente le llaman simplemente KM2000, para abreviar."
+    y "Esta es la versión básica del Kampfmesser 2000. Normalmente lo llaman KM2000, para abreviar."
 
 # game/dialogue/script-purple_room.rpy:349
 translate spanish Kampfmesser_bfaefa32:
@@ -406,7 +406,7 @@ translate spanish Kampfmesser_fc1c3912:
 translate spanish Kampfmesser_aca04ce9:
 
     # y "The Kampfmesser family is incredibly diverse in their several approaches to what's essentially the same blade. I appreciate their work in making sure that there's a little something for everyone..."
-    y "La familia Kampfmesser es increíblemente variada para partir de lo que en esencia es la misma hoja. Me encanta que se hayan molestado en ofrecer un poco para todos los gustos..."
+    y "La familia Kampfmesser es increíblemente variada para partir de lo que en esencia es la misma hoja. Me encanta que se hayan molestado en ofrecer algo para todos los gustos..."
 
 # game/dialogue/script-purple_room.rpy:364
 translate spanish Kampfmesser_4a3fbf51:
@@ -424,7 +424,7 @@ translate spanish Kampfmesser_79cb16d1:
 translate spanish Kampfmesser_156adec5:
 
     # y "Is there any other blade of which you'd have me speak on?"
-    y "¿Hay alguna otra hoja de la que te gustaría que te hablara?"
+    y "¿Hay alguna otra hoja de la que quieras que te hable?"
 
 # game/dialogue/script-purple_room.rpy:370
 translate spanish Kabar_b8a8cd83:
@@ -496,7 +496,7 @@ translate spanish Kabar_adaa3fc7:
 translate spanish Kabar_6a20d12d:
 
     # y "Hehe...that was fun. Is there any other knife you'd like me to talk about?"
-    y "Je, je... ha sido divertido. ¿Quieres que te hable de algún otro cuchillo?"
+    y "Ju, ju... ha sido divertido. ¿Quieres que te hable de algún otro cuchillo?"
 
 # game/dialogue/script-purple_room.rpy:385
 translate spanish Bowie_f33a0ace:
@@ -538,7 +538,7 @@ translate spanish Bowie_b8677ed1:
 translate spanish Bowie_d4ca83ad:
 
     # y "The blade itself carries along that same spirit of hardiness. You'd be hard pressed to find a situation in which this pretty number wouldn't help...be it through intimidation or force. How did that line go? 'That's not a knife...{i}THIS{/i} is a knife'?"
-    y "Y la propia hoja conserva ese mismo espíritu indestructible. Cuesta imaginar una situación en la que esta preciosidad no te saque de un apuro, ya sea intimidando o a la fuerza. ¿Cómo era aquella frase? ¿'Eso no es un cuchillo... {i}ESTO{/i} es un cuchillo'?"
+    y "Y la propia hoja conserva ese mismo espíritu indestructible. Cuesta imaginar una situación en la que esta preciosidad no te saque de un apuro, ya sea intimidando o a la fuerza. ¿Cómo era aquella frase? 'Eso no es un cuchillo... ESTO es un cuchillo'."
 
 # game/dialogue/script-purple_room.rpy:392
 translate spanish Bowie_227da429:
@@ -556,7 +556,7 @@ translate spanish Bowie_18aa6a93:
 translate spanish Bowie_2133cad9:
 
     # y "Goodness...sorry about that. I worry for you, from time to time, is all."
-    y "Madre mía... perdona por eso. Es solo que a veces me preocupo por ti."
+    y "Madre mía... perdona por eso. Es que a veces me preocupo por ti."
 
 # game/dialogue/script-purple_room.rpy:395
 translate spanish Bowie_3c13870a:
@@ -610,7 +610,7 @@ translate spanish Jagdkommando_2dad4bb5:
 translate spanish Jagdkommando_234bcbf4:
 
     # y "Although, as you can see, [player], this is only a safe, dull knife, since the actual one is illegal in many countries."
-    y "Aunque, como ves, [player], este es solo una réplica segura y sin filo, porque el de verdad es ilegal en muchos países."
+    y "Aunque, como ves, [player], esto es solo una réplica segura y sin filo, porque el de verdad es ilegal en muchos países."
 
 # game/dialogue/script-purple_room.rpy:407
 translate spanish Jagdkommando_990e36d8:
@@ -646,7 +646,7 @@ translate spanish Jagdkommando_07721b5f:
 translate spanish Jagdkommando_fb08cfc8:
 
     # y "I love you."
-    y "Te amo."
+    y "Te quiero."
 
 # game/dialogue/script-purple_room.rpy:419
 translate spanish Bone_4a45e6cc:
@@ -664,7 +664,7 @@ translate spanish Bone_10bc6715:
 translate spanish Bone_94ffe9c1:
 
     # y "There doesn't seem to be a special name for these weapons, so anthropologists are just calling them 'bone daggers.'"
-    y "Por lo visto no tienen un nombre específico, así que los antropólogos las llaman simplemente 'dagas de hueso'."
+    y "Por lo visto no tienen un nombre específico, así que los antropólogos las llaman 'dagas de hueso'."
 
 # game/dialogue/script-purple_room.rpy:422
 translate spanish Bone_627076db:
@@ -682,7 +682,7 @@ translate spanish Bone_dc10f3a9:
 translate spanish Bone_a830f167:
 
     # y "One is cassowaries, a very large type of flightless bird common to the area, and the second is... their own ancestors."
-    y "Uno son los casuarios, unas aves enormes y no voladoras muy comunes por allí, y el otro son... sus propios antepasados."
+    y "En un caso son los casuarios, unas aves enormes y no voladoras muy comunes por allí, y en el otro... sus propios antepasados."
 
 # game/dialogue/script-purple_room.rpy:425
 translate spanish Bone_e8fdcfb1:
@@ -724,13 +724,13 @@ translate spanish Bone_14a80d44:
 translate spanish Bone_5f312275:
 
     # y "I was actually lucky enough to acquire a bone dagger of my own! Oh, don't worry, it is from a cassowary, not a human. At least... that's what its plain appearance and overall thin profile point to it being."
-    y "¡De hecho tuve la suerte de conseguir una daga de hueso propia! Ah, tranquil[end_letter_gender], es de casuario, no humana... Al menos eso parece por lo lisa que es y lo fina que tiene la hoja."
+    y "¡Tuve la suerte de conseguir una daga de hueso propia! Ah, tranquil[end_letter_gender], es de casuario, no humana... Al menos eso parece por lo lisa que es y lo fina que tiene la hoja."
 
 # game/dialogue/script-purple_room.rpy:432
 translate spanish Bone_8ea4741b:
 
     # y "Although I did buy it online, so it's impossible to say for sure..."
-    y "Aunque la compré por internet, así que tampoco puedo poner la mano en el fuego..."
+    y "Pero la compré por internet, así que tampoco puedo poner la mano en el fuego..."
 
 # game/dialogue/script-purple_room.rpy:436
 translate spanish Filet_cc56b1da:
@@ -790,7 +790,7 @@ translate spanish Butterfly_c20c6614:
 translate spanish Butterfly_fa2e070a:
 
     # y "Consequently, I find butterfly knives are very often designed to be both beautiful and functional. I actually own more than one, but this is by far the most appealing."
-    y "Por eso mismo suelen diseñarlas para que sean bonitas y prácticas a la vez. De hecho tengo más de una, pero esta es con diferencia la que más me gusta."
+    y "Por eso mismo suelen diseñarlas para que sean bonitas y prácticas a la vez. Tengo más de una, pero esta es con diferencia la que más me gusta."
 
 # game/dialogue/script-purple_room.rpy:449
 translate spanish Butterfly_a4a53c8d:
@@ -820,13 +820,13 @@ translate spanish Grater_febc460a:
 translate spanish Grater_488057b9:
 
     # y "I didn't realize what it was until I read the care instructions later!"
-    y "¡No me di cuenta de lo que era realmente hasta que leí las instrucciones de cuidado en casa!"
+    y "¡No me di cuenta de lo que era hasta que leí las instrucciones de cuidado en casa!"
 
 # game/dialogue/script-purple_room.rpy:457
 translate spanish Grater_57bb7cdd:
 
     # y "While it's not uncommon in fiction to see full-sized swords with cutouts like this one, on the grounds that it makes the blade lighter, it's actually the opposite of practical in real life."
-    y "En la ficción se ven muchísimas espadas enormes con huecos así en la hoja, con la excusa de hacerlas más ligeras, pero en la vida real es todo lo contrario a práctico."
+    y "En la ficción se ven muchísimas espadas enormes con huecos así en la hoja, con la excusa de hacerlas más ligeras, pero en la vida real no tiene nada de práctico."
 
 # game/dialogue/script-purple_room.rpy:458
 translate spanish Grater_c4e8c70e:
@@ -874,13 +874,13 @@ translate spanish Grater_da688d49:
 translate spanish Dagger1_1b5a15cf:
 
     # y "...I must confess I'm not immune to the 'rule of cool.' I saw it, I liked it, and thus I bought it. It's functional as a letter opener, but nothing more."
-    y "... Confieso que yo tampoco me libro de la 'regla de lo guay'. La vi, me entró por los ojos y me la compré. Como abrecartas cumple, pero poco más."
+    y "Confieso... confieso que yo tampoco me libro de la 'regla de lo guay'. La vi, me entró por los ojos y me la compré. Como abrecartas cumple, pero poco más."
 
 # game/dialogue/script-purple_room.rpy:472
 translate spanish Dagger2_4c0ec6d0:
 
     # y "Just an impulse purchase, I'm afraid. I saw it and was reminded of a blade in one of the books I was reading, and I couldn't resist. I actually bought two that day... and then one of them broke when I attempted to actually use it, and it hit the cutting board."
-    y "Un capricho puro y duro, me temo. La vi, me recordó a una hoja que salía en un libro que estaba leyendo y no pude resistirme. De hecho me compré dos ese día... y una se partió en cuanto intenté usarla de verdad y tocó la tabla de cortar."
+    y "Un capricho puro y duro, me temo. La vi, me recordó a una hoja que salía en un libro que estaba leyendo y no pude resistirme. Me compré dos ese día... y una se partió en cuanto intenté usarla de verdad y tocó la tabla de cortar."
 
 # game/dialogue/script-purple_room.rpy:473
 translate spanish Dagger2_addc410b:
@@ -952,7 +952,7 @@ translate spanish Kunai_9a4bd845:
 translate spanish Kunai_9481c0b2:
 
     # y "In modern times, kunai knives are often used in martial arts training, cosplay, and as decorative or collectible items."
-    y "Hoy en día se suelen ver en entrenamientos de artes marciales, en cosplay o simplemente como piezas decorativas y de colección."
+    y "Hoy en día se suelen ver en entrenamientos de artes marciales, en cosplay o como piezas decorativas y de colección."
 
 # game/dialogue/script-purple_room.rpy:494
 translate spanish Paring_ea241197:
@@ -970,13 +970,13 @@ translate spanish Paring_71a86863:
 translate spanish Paring_45a29c12:
 
     # y "...I can't remember who. I really, really dislike being confronted with reminders that virtually every memory I have, prior to that one week in the club, is false."
-    y "... No consigo acordarme de quién. Me da muchísima rabia toparme con recordatorios de que casi todo lo que recuerdo de antes de aquella semana en el club es falso."
+    y "No... no consigo acordarme de quién. Me da muchísima rabia toparme con recordatorios de que casi todo lo que recuerdo de antes de aquella semana en el club es falso."
 
 # game/dialogue/script-purple_room.rpy:497
 translate spanish Paring_903f7630:
 
     # y "...anyway."
-    y "... en fin."
+    y "En... en fin."
 
 # game/dialogue/script-purple_room.rpy:498
 translate spanish Paring_c1c07a69:
@@ -1078,7 +1078,7 @@ translate spanish Kukri_a4aab675:
 translate spanish Kukri_3c78614e:
 
     # y "It serves as both a utility tool and a weapon, widely used by the Nepalese Gurkha soldiers and various ethnic groups in Nepal."
-    y "Sirve tanto de herramienta como de arma, y es famosísimo por los soldados gurkhas y por muchos pueblos tradicionales de Nepal."
+    y "Sirve tanto de herramienta como de arma, y lo usan muchísimo los soldados gurkhas y muchos pueblos tradicionales de Nepal."
 
 # game/dialogue/script-purple_room.rpy:521
 translate spanish Kukri_02d87428:
@@ -1132,7 +1132,7 @@ translate spanish Saw_2c71bc47:
 translate spanish Saw_dc830fe2:
 
     # y "In survival situations, saw knives can be crucial for gathering resources, constructing shelters, and improvising tools for hunting and fishing."
-    y "En una situación de supervivencia pueden salvarte la vida para conseguir materiales, montar un refugio o improvisar herramientas de caza y pesca."
+    y "En una situación de supervivencia pueden ser cruciales para conseguir materiales, montar un refugio o improvisar herramientas de caza y pesca."
 
 # game/dialogue/script-purple_room.rpy:537
 translate spanish purple_a1_1576d2fa:
@@ -1238,11 +1238,11 @@ translate spanish strings:
 
     # game/dialogue/script-purple_room.rpy:73
     old "My room looks like a tornado hit it."
-    new "Parece que por mi cuarto haya pasado un huracán."
+    new "Parece que por mi cuarto ha pasado un huracán."
 
     # game/dialogue/script-purple_room.rpy:73
     old "So you did have parents?"
-    new "¿Entonces sí que tenías padres?"
+    new "Entonces, ¿sí que tenías padres?"
 
     # game/dialogue/script-purple_room.rpy:117
     old "It's nice! What a great job you've done, [persistent.yuri_nickname]!"
@@ -1250,7 +1250,7 @@ translate spanish strings:
 
     # game/dialogue/script-purple_room.rpy:117
     old "It's quite... elegant. But still an amazing piece of work [persistent.yuri_nickname]!"
-    new "Es bastante... elegante. ¡Pero sigue siendo un trabajo increíble, [persistent.yuri_nickname]!"
+    new "Es bastante... elegante. Pero, ¡sigue siendo un trabajo increíble, [persistent.yuri_nickname]!"
 
     # game/dialogue/script-purple_room.rpy:117
     old "It's...not very impressive, I must admit."

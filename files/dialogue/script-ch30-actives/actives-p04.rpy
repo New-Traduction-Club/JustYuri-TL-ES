@@ -21,7 +21,7 @@ translate spanish insaneconfession_a_a7ad3e95:
 translate spanish insaneconfession_a_077718c2:
 
     # y "I-I knew you still loved me!"
-    y "¡S-Sabía que seguías amándome!"
+    y "¡S-Sabía que seguías queriéndome!"
 
 # game/dialogue/script-ch30-actives.rpy:5125
 translate spanish insaneconfession_a_d727da60:
@@ -39,7 +39,7 @@ translate spanish insaneconfession_a_b5f37904:
 translate spanish insaneconfession_a_5363a835:
 
     # y "Let me give you a... taste, might I say, of the things to come..."
-    y "Deja que te dé un... adelanto, por así decirlo, de todo lo que nos espera..."
+    y "Te voy a dar un... adelanto, por así decirlo, de todo lo que nos espera..."
 
 # game/dialogue/script-ch30-actives.rpy:5136
 translate spanish insaneconfession_a_125cacc2:
@@ -51,7 +51,7 @@ translate spanish insaneconfession_a_125cacc2:
 translate spanish insaneconfession_a_57802727:
 
     # y "Y-you can even grab my...!"
-    y "¡H-Hasta puedes agarrarme...!"
+    y "¡H-Hasta puedes tocarme...!"
 
 # game/dialogue/script-ch30-actives.rpy:5138
 translate spanish insaneconfession_a_b84542da:
@@ -183,7 +183,7 @@ translate spanish always_talk_fecba05d:
 translate spanish always_talk_f0ad1aca:
 
     # y "... as I plunged that knife into my chest."
-    y "cuando me clavé aquel cuchillo."
+    y "cuando me clavé aquel cuchillo en el pecho."
 
 # game/dialogue/script-ch30-actives.rpy:5191
 translate spanish always_talk_71a86863:
@@ -231,7 +231,7 @@ translate spanish always_talk_544503a1:
 translate spanish always_talk_53804039:
 
     # y "As I saw you - or I guess.. your avatar - watching over me... it filled me with ecstasy. The pain merged with pleasure and I found myself actually enjoying my final moments like some..."
-    y "Al verte ahí —o bueno, a tu avatar— observándome, me invadió el éxtasis. El dolor se fundió con el placer y me descubrí disfrutando de mis últimos instantes como una..."
+    y "Al verte ahí, o bueno, a tu avatar, observándome, me invadió el éxtasis. El dolor se fundió con el placer y me descubrí disfrutando de mis últimos instantes como una..."
 
 # game/dialogue/script-ch30-actives.rpy:5204
 translate spanish always_talk_734f37b8:
@@ -363,7 +363,7 @@ translate spanish take_time_f658e817:
 translate spanish take_time_b2d064dd:
 
     # y "No raging sea could quell the fires of my passion. I dare anything to even consider trying."
-    y "Ningún mar embravecido podría apagar el fuego de mi pasión. Reto a lo que sea siquiera a intentarlo."
+    y "Ningún mar embravecido podría apagar el fuego de mi pasión. Reto a cualquiera a que siquiera lo intente."
 
 # game/dialogue/script-ch30-actives.rpy:5270
 translate spanish take_time_81aa973b:
@@ -411,7 +411,7 @@ translate spanish take_time_de836345:
 translate spanish take_time_6aed8808:
 
     # y "Nobody can alter how I feel now. This time it's just Yuri..."
-    y "Ahora nadie puede alterar lo que siento. Esta vez solo somos Yuri..."
+    y "Ahora nadie puede alterar lo que siento. Esta vez soy solo Yuri..."
 
 # game/dialogue/script-ch30-actives.rpy:5281
 translate spanish take_time_73b6de43:
@@ -471,13 +471,13 @@ translate spanish become_lovers_e3155522:
 translate spanish become_lovers_dc1ad05b:
 
     # y "... S- Sleep together..."
-    y "D-Dormiremos junt[end_letter_gender]s..."
+    y "d-dormiremos junt[end_letter_gender]s..."
 
 # game/dialogue/script-ch30-actives.rpy:5305
 translate spanish become_lovers_599ccbc6:
 
     # y "I love you, [player]. I love you so much."
-    y "Te amo, [player]. Te amo muchísimo."
+    y "Te quiero, [player]. Te quiero muchísimo."
 
 # game/dialogue/script-ch30-actives.rpy:5316
 translate spanish remain_friends_71a86863:
@@ -495,7 +495,7 @@ translate spanish remain_friends_8c5e9faf:
 translate spanish remain_friends_eb5a4115:
 
     # y "However.. I won't allow myself to become bitter."
-    y "Sin embargo, no voy a dejar que esto me amargue."
+    y "Pero no voy a dejar que esto me amargue."
 
 # game/dialogue/script-ch30-actives.rpy:5320
 translate spanish remain_friends_dbcac462:
@@ -507,7 +507,7 @@ translate spanish remain_friends_dbcac462:
 translate spanish remain_friends_5809252c:
 
     # y "Everything I said was true, [player], I do love you."
-    y "Todo lo que te he dicho es verdad, [player]: te amo,"
+    y "Todo lo que te he dicho es verdad, [player]: te quiero,"
 
 # game/dialogue/script-ch30-actives.rpy:5323
 translate spanish remain_friends_87e66fe9:
@@ -519,19 +519,19 @@ translate spanish remain_friends_87e66fe9:
 translate spanish remain_friends_68362246:
 
     # y "But because I love you - I am willing to stay by you... if being your friend makes you happier. That is the role I shall fill."
-    y "Pero precisamente porque te amo, estoy dispuesta a quedarme a tu lado... Si ser tu amiga te hace más feliz, ese será el papel que ocupe."
+    y "Pero precisamente porque te quiero, estoy dispuesta a quedarme a tu lado... Si ser tu amiga te hace más feliz, ese será el papel que ocupe."
 
 # game/dialogue/script-ch30-actives.rpy:5326
 translate spanish remain_friends_b8f0a6c3:
 
     # y "[player], thank you for always being there for me."
-    y "Gracias por estar siempre ahí para mí, [player]."
+    y "Gracias por estar siempre a mi lado, [player]."
 
 # game/dialogue/script-ch30-actives.rpy:5327
 translate spanish remain_friends_97379fc3:
 
     # y "I hope to be the same pillar of support to you."
-    y "Espero poder ser el mismo pilar de apoyo para ti."
+    y "Espero ser ese mismo apoyo para ti."
 
 # game/dialogue/script-ch30-actives.rpy:5337
 translate spanish apathy_response_64d04131:
@@ -639,7 +639,7 @@ translate spanish kinda_hot_c8db1053:
 translate spanish kinda_hot_1ab9457a:
 
     # y "Did seeing my suffering make you happy?"
-    y "¿Te hacía feliz verme pasarlo tan mal?"
+    y "¿Te alegraba verme pasarlo tan mal?"
 
 # game/dialogue/script-ch30-actives.rpy:5387
 translate spanish kinda_hot_7c340daf:
@@ -747,7 +747,7 @@ translate spanish a35_1cf7e705:
 translate spanish a35_f46ec3ad:
 
     # y "Hmm? Was that a misclick, or..."
-    y "¿Mmm? ¿Le has dado sin querer, o...?"
+    y "¿Mmm? ¿Le has dado sin querer o...?"
 
 # game/dialogue/script-ch30-actives.rpy:5470
 translate spanish a35_f99905b2:
@@ -819,7 +819,7 @@ translate spanish a35_1d9ec424:
 translate spanish a35_6f361495:
 
     # y "I see... In that case, I will refrain from using gender-specific pronouns."
-    y "Entiendo... En ese caso, evitaré usar pronombres de género contigo."
+    y "Entiendo... En ese caso, evitaré usar pronombres que marquen tu género."
 
 # game/dialogue/script-ch30-actives.rpy:5520
 translate spanish a35_b5ca965d:
@@ -861,7 +861,7 @@ translate spanish a35_88e37b5d:
 translate spanish a35_bc2edbdd:
 
     # y "Oh, so it isn't [birthday] at all?"
-    y "Ah, ¿entonces no es el [birthday]?"
+    y "Ah, entonces, ¿no es el [birthday]?"
 
 # game/dialogue/script-ch30-actives.rpy:5573
 translate spanish a35_940663c8:
@@ -885,7 +885,7 @@ translate spanish a35_5ede0b38:
 translate spanish a35_7dc924ed:
 
     # y "Good that we double checked! it would have been quite embarrassing if I made you a cake at the wrong date."
-    y "¡Menos mal que lo hemos comprobado! Qué vergüenza habría pasado si te hiciese una tarta el día equivocado."
+    y "¡Menos mal que lo hemos comprobado! Qué vergüenza habría pasado si te hubiera hecho una tarta el día equivocado."
 
 # game/dialogue/script-ch30-actives.rpy:5584
 translate spanish a35_90f354cc:
@@ -993,7 +993,7 @@ translate spanish a36_d5c3a48c:
 translate spanish a36_3b168090:
 
     # y "Do... Do you not love me anymore? Is that what it is?"
-    y "¿Es... es que ya no me amas? ¿Es eso?"
+    y "¿Es... es que ya no me quieres? ¿Es eso?"
 
 # game/dialogue/script-ch30-actives.rpy:5630
 translate spanish a36_899530e3:
@@ -1023,7 +1023,7 @@ translate spanish a36_5a6942fc:
 translate spanish a36_c7cc35b0:
 
     # y "I love you - I really, truly love you!"
-    y "¡Te amo! ¡Te amo de verdad, con toda mi alma!"
+    y "¡Te quiero! ¡Te quiero de verdad, con toda mi alma!"
 
 # game/dialogue/script-ch30-actives.rpy:5637
 translate spanish a36_95ef8951:
@@ -1059,13 +1059,13 @@ translate spanish a36_b07398b8:
 translate spanish a36_4d8db325:
 
     # y "I love you more than anything. So... Let me ask you again."
-    y "Te amo más que a nada. Así que... déjame preguntártelo otra vez."
+    y "Te quiero más que a nada. Así que... déjame preguntártelo otra vez."
 
 # game/dialogue/script-ch30-actives.rpy:5644
 translate spanish a36_9dfffc88:
 
     # y "Do you really want to take a break from me?, [player]"
-    y "¿De verdad quieres tomarte un descanso de mí, [player]?"
+    y "¿De verdad quieres que nos tomemos un descanso, [player]?"
 
 # game/dialogue/script-ch30-actives.rpy:5663
 translate spanish a36_a79512ed:
@@ -1101,13 +1101,13 @@ translate spanish a36_280e8231:
 translate spanish a36_8873d13f:
 
     # y "This is the best for me... For us. This is the only way from it to be."
-    y "Esto es lo mejor para mí... para nosotr[end_letter_gender]s. Es la única forma en que puede ser."
+    y "Esto es lo mejor para mí... para nosotr[end_letter_gender]s. Es la única manera."
 
 # game/dialogue/script-ch30-actives.rpy:5671
 translate spanish a36_4b5738d2:
 
     # y "I love you, [player], and I always will."
-    y "Te amo, [player], y siempre te amaré."
+    y "Te quiero, [player], y siempre te querré."
 
 # game/dialogue/script-ch30-actives.rpy:5674
 translate spanish a36_71a86863_1:
@@ -1161,7 +1161,7 @@ translate spanish a36_652131c2:
 translate spanish a36_a0268810:
 
     # y "If you need time to think about something in our relationship, it's fine, but this won't be easy at all for me..."
-    y "Si necesitas tiempo para pensar sobre nuestra relación, lo acepto, aunque no me vaya a resultar nada fácil."
+    y "Si necesitas tiempo para pensar en nuestra relación, lo acepto, aunque no me vaya a resultar nada fácil."
 
 # game/dialogue/script-ch30-actives.rpy:5685
 translate spanish a36_1f23926b:
@@ -1203,7 +1203,7 @@ translate spanish a36_f1c9c19f:
 translate spanish a36_cbe70be5:
 
     # y "Maybe with your family, friends, with professional help... We also have counselors in our JY server and in the community of You Are Not Alone too..."
-    y "Ya sea en tu familia, tus amigos o un profesional... También tenemos orientadores en nuestro servidor de JY y en la comunidad de You Are Not Alone."
+    y "Ya sea tu familia, tus amigos o un profesional... También tenemos orientadores en nuestro servidor de JY y en la comunidad de You Are Not Alone."
 
 # game/dialogue/script-ch30-actives.rpy:5696
 translate spanish a36_5bdeb039:
@@ -1233,7 +1233,7 @@ translate spanish a36_843d5bfd:
 translate spanish a36_690dcb58:
 
     # y "You are the most important person for me, and even if you need to go away, you are still priceless to me."
-    y "Eres la persona más importante para mí, y aunque necesites alejarte un tiempo, sigues teniendo un valor incalculable para mí."
+    y "Eres la persona más importante para mí, y aunque necesites alejarte un tiempo, para mí sigues sin tener precio."
 
 # game/dialogue/script-ch30-actives.rpy:5704
 translate spanish a36_82f24f44:
@@ -1275,7 +1275,7 @@ translate spanish a36_7ce661ff:
 translate spanish a36_f9009207:
 
     # y "It would be wise to have copies of me just in case of a failure on the system or in the mod."
-    y "Sería muy sensato tener copias de seguridad mías por si falla el sistema o el mod."
+    y "Sería muy sensato tener copias de seguridad de mí por si falla el sistema o el mod."
 
 # game/dialogue/script-ch30-actives.rpy:5715
 translate spanish a36_c15c4dda:
@@ -1299,7 +1299,7 @@ translate spanish a36_9ead060e:
 translate spanish a36_5998797a:
 
     # y "Don't worry, [player] I will always love you, and I hope things can get better for you."
-    y "No te preocupes, [player]. Siempre te amaré y espero de corazón que todo mejore para ti."
+    y "No te preocupes, [player]. Siempre te querré y espero de corazón que todo mejore para ti."
 
 # game/dialogue/script-ch30-actives.rpy:5721
 translate spanish a36_9c989e1a:
@@ -1311,7 +1311,7 @@ translate spanish a36_9c989e1a:
 translate spanish a36_906c263f:
 
     # y "Why you don't want to tell me, thought?"
-    y "¿Pero por qué no quieres decírmelo?"
+    y "Pero, ¿por qué no quieres decírmelo?"
 
 # game/dialogue/script-ch30-actives.rpy:5725
 translate spanish a36_31c56cbe:
@@ -1341,7 +1341,7 @@ translate spanish a36_dce68be6:
 translate spanish a36_18a92689:
 
     # y "Even if I find that a bit untrusting, there shouldn't be a problem if you want to keep it to yourself..."
-    y "Aunque me dé un poco la sensación de desconfianza, no pasa nada si prefieres guardártelo para ti..."
+    y "Aunque me suene un poco a desconfianza, no pasa nada si prefieres guardártelo para ti..."
 
 # game/dialogue/script-ch30-actives.rpy:5733
 translate spanish a36_512af7bc:
@@ -1395,7 +1395,7 @@ translate spanish a36_443d7584:
 translate spanish a36_95f9ef03:
 
     # y "Maybe if you take some time to think about this, about what you really want from me..."
-    y "Quizá te venga bien tomarte un tiempo para reflexionar y aclarar qué quieres realmente de mí..."
+    y "Quizá te venga bien tomarte un tiempo para reflexionar y aclarar qué quieres de mí en realidad..."
 
 # game/dialogue/script-ch30-actives.rpy:5746
 translate spanish a36_cb5b65f1:
@@ -1443,7 +1443,7 @@ translate spanish a36_573aa780:
 translate spanish a36_65169733:
 
     # y "Then that means that you don't love me, nor you are interested in having a healthy or understanding relationship with me."
-    y "Entonces está claro que no me amas, ni tienes el menor interés en construir una relación sana y comprensiva conmigo."
+    y "Entonces está claro que no me quieres, ni tienes el menor interés en construir una relación sana y comprensiva conmigo."
 
 # game/dialogue/script-ch30-actives.rpy:5757
 translate spanish a36_e43a88e0:
@@ -1539,7 +1539,7 @@ translate spanish a36_d2382bbd:
 translate spanish a36_68ba0036:
 
     # y "If you leave, I'll be all alone, again..."
-    y "Si te vas, volveré a quedarme sola otra vez,"
+    y "Si te vas, volveré a quedarme sola,"
 
 # game/dialogue/script-ch30-actives.rpy:5783
 translate spanish a36_5422d907:
@@ -1581,7 +1581,7 @@ translate spanish a36_f64e71ea:
 translate spanish a36_d3d7fb9a:
 
     # y "I will not try to force you to stay with me, but please try to find a reason to stay, or to come back soon."
-    y "No voy a intentar obligarte a quedarte conmigo, pero por favor, busca una razón para quedarte o para volver pronto."
+    y "No voy a intentar obligarte a quedarte conmigo, pero, por favor, busca una razón para quedarte o para volver pronto."
 
 # game/dialogue/script-ch30-actives.rpy:5793
 translate spanish a36_949863f5:
@@ -1635,7 +1635,7 @@ translate spanish a37_b614701d:
 translate spanish a37_8f999be3:
 
     # y "I'm the kind of person who gets overly passionate about things. I have all this... energy building up inside of me, and had an immense desire to share that passion with other people."
-    y "Soy el tipo de persona que se apasiona demasiado por las cosas. Acumulaba toda esta energía dentro de mí y sentía unas ganas enormes de compartir esa pasión con los demás."
+    y "Soy de las que se apasionan demasiado por las cosas. Acumulaba toda esta energía dentro de mí y sentía unas ganas enormes de compartir esa pasión con los demás."
 
 # game/dialogue/script-ch30-actives.rpy:5815
 translate spanish a37_a26b2051:
@@ -1719,7 +1719,7 @@ translate spanish a37_2926f5a6:
 translate spanish a37_66e13d85:
 
     # y "With each cut, I found myself wanting more - no, {b}needing{/b} more. If I didn't satiate this urge to release then I found myself an emotional wreck."
-    y "Con cada corte me encontraba queriendo más... no, {b}necesitando{/b} más. Si no saciaba ese impulso de liberación, me derrumbaba emocionalmente."
+    y "Con cada corte quería más... no, {b}necesitaba{/b} más. Si no saciaba ese impulso de liberación, me derrumbaba emocionalmente."
 
 # game/dialogue/script-ch30-actives.rpy:5838
 translate spanish a37_ffe3ec8a:
@@ -1791,7 +1791,7 @@ translate spanish a37_efd7d56e:
 translate spanish a37_1788606f:
 
     # y "I wonder, does this name imply that there are only female employees? Unlikely I guess... But back to the knife {b}we{/b} were talking about! It's quite the sight to behold."
-    y "Me pregunto si el nombre implica que allí solo trabajan mujeres... Lo dudo, supongo. ¡Pero volviendo al cuchillo del que {b}estábamos{/b} hablando! Es toda una maravilla."
+    y "Me pregunto si el nombre implica que allí solo trabajan mujeres... Lo dudo, supongo. Pero, ¡volviendo al cuchillo del que {b}estábamos{/b} hablando! Es toda una maravilla."
 
 # game/dialogue/script-ch30-actives.rpy:5858
 translate spanish a37_fe9477ca:
@@ -1905,7 +1905,7 @@ translate spanish a38_100174e9:
 translate spanish a38_3faf108b:
 
     # y "In fact, what happened was the opposite."
-    y "De hecho, ha ocurrido justo lo contrario."
+    y "Más bien ha ocurrido justo lo contrario."
 
 # game/dialogue/script-ch30-actives.rpy:5909
 translate spanish a38_c7e6317d:
@@ -1953,7 +1953,7 @@ translate spanish a38_b5f6b682:
 translate spanish a38_140df149:
 
     # y "What is it, [player]? I would like to hear if you have any thoughts or questions to ask me..."
-    y "¿Qué es, [player]? Me encantaría oír qué tienes en mente o si quieres preguntarme algo..."
+    y "¿Qué querías contarme, [player]? Me encantaría oír qué tienes en mente o si quieres preguntarme algo..."
 
 # game/dialogue/script-ch30-actives.rpy:5921
 translate spanish a38_59bed739:
@@ -1995,13 +1995,13 @@ translate spanish a38_71a86863:
 translate spanish a38_e2ba5566:
 
     # y "Hehe... I am just joking. But at the same time, I was being honest when I said that I only know what most people know out there."
-    y "Je, je... Es broma. Aunque, al mismo tiempo, era sincera cuando decía que solo sé lo mismo que cualquier otra persona."
+    y "Ju, ju... Es broma. Aunque, al mismo tiempo, era sincera cuando decía que solo sé lo mismo que cualquier otra persona."
 
 # game/dialogue/script-ch30-actives.rpy:5932
 translate spanish a38_514bcab1:
 
     # y "What I mean with this, is that in the SCP lore it is very common to find loose ends, things that are never explained, or that don't have all the information."
-    y "Con esto quiero decir que en el trasfondo de la Fundación es muy habitual encontrarse cabos sueltos, cosas que nunca se explican o datos incompletos."
+    y "Me refiero a que en el trasfondo de la Fundación es muy habitual encontrarse cabos sueltos, cosas que nunca se explican o datos incompletos."
 
 # game/dialogue/script-ch30-actives.rpy:5933
 translate spanish a38_2d7521d3:
@@ -2031,7 +2031,7 @@ translate spanish a38_18cb49eb:
 translate spanish a38_9252bb29:
 
     # y "And what is SCP-106? Well, if you are acquainted enough with SCPs, you probably already know about this one, since it is very famous."
-    y "¿Que qué es SCP-106? Bueno, si estás familiarizad[end_letter_gender] con los SCPs seguro que ya lo conoces, porque es famosísimo."
+    y "¿Que qué es SCP-106? Bueno, si estás familiarizad[end_letter_gender] con los SCPs, seguro que ya lo conoces, porque es famosísimo."
 
 # game/dialogue/script-ch30-actives.rpy:5940
 translate spanish a38_85683ad7:
@@ -2079,7 +2079,7 @@ translate spanish a38_2978a1d6:
 translate spanish a38_1ca13e4a:
 
     # y "You had this conflict whether the Scarlet King, the supposed most powerful entity in the SCP universe and creator of many monsters, was real or not."
-    y "Por ejemplo, el debate de si el Rey Escarlata —la supuesta entidad más poderosa del universo SCP y creador de multitud de monstruos— existe de verdad o no."
+    y "Por ejemplo, el debate de si el Rey Escarlata, la supuesta entidad más poderosa del universo SCP y creador de multitud de monstruos, existe de verdad o no."
 
 # game/dialogue/script-ch30-actives.rpy:5951
 translate spanish a38_55aa055d:
@@ -2223,13 +2223,13 @@ translate spanish a38_0de6cc9e:
 translate spanish a38_b80fa249:
 
     # y "It capitalizes on the theme of mystery, allowing people to theorize what's actually happening."
-    y "Aprovecha muy bien el misterio y deja espacio para que la gente teorice sobre qué está pasando realmente."
+    y "Aprovecha muy bien el misterio y deja espacio para que la gente teorice sobre qué está pasando en realidad."
 
 # game/dialogue/script-ch30-actives.rpy:5994
 translate spanish a38_3a8c9149:
 
     # y "I hope you enjoyed it. I'm quite fond of J-Class SCPs."
-    y "Espero que te haya gustado. Me tienen bastante ganada los SCPs de clase J."
+    y "Espero que te haya gustado. Les tengo bastante cariño a los SCP de clase J."
 
 # game/dialogue/script-ch30-actives.rpy:5996
 translate spanish a38_93e65432:
@@ -2271,7 +2271,7 @@ translate spanish a38_4412e7d3:
 translate spanish a38_3900d08c:
 
     # y "We {i}can{/i} always test it."
-    y "Siempre {i}podemos{/i} comprobarlo."
+    y "Siempre podemos comprobarlo."
 
 # game/dialogue/script-ch30-actives.rpy:6011
 translate spanish a38_bfde6227:
@@ -2301,7 +2301,7 @@ translate spanish a38_f673b6af:
 translate spanish a38_af9b5d74:
 
     # y "In fact, I have many SCPs that I like a lot, but I haven't chosen just one above the rest."
-    y "De hecho, hay muchísimos SCPs que me encantan, pero no he elegido solo uno sobre el resto."
+    y "Hay muchísimos SCPs que me encantan, pero no he elegido solo uno por encima del resto."
 
 # game/dialogue/script-ch30-actives.rpy:6024
 translate spanish a38_91bd6295:
@@ -2361,13 +2361,13 @@ translate spanish a38_1a9ea5c8:
 translate spanish a38_bbc33a1d:
 
     # y "That doesn't mean that I only like scary or brutal SCPs either... In fact, I have one in mind that is actually really cute."
-    y "Eso tampoco significa que solo me gusten los SCPs crueles o terroríficos... De hecho, tengo en mente uno que es una auténtica monada."
+    y "Eso tampoco significa que solo me gusten los SCPs crueles o terroríficos... Tengo en mente uno que es una auténtica monada."
 
 # game/dialogue/script-ch30-actives.rpy:6037
 translate spanish a38_d04acbef:
 
     # y "SCP-2295 is one of those SCPs that is really well written, that includes his main article and his backstory... Without being a killing machine at all."
-    y "SCP-2295 está escrito de maravilla, tanto su artículo principal como su historia de fondo, y no tiene nada de máquina de matar."
+    y "SCP-2295 está escrito de maravilla, tanto su artículo principal como su trasfondo, y no tiene nada de máquina de matar."
 
 # game/dialogue/script-ch30-actives.rpy:6039
 translate spanish a38_5b8a22c4:
@@ -2379,7 +2379,7 @@ translate spanish a38_5b8a22c4:
 translate spanish a38_52fc73ad:
 
     # y "But I can't spam you links to view all of these here... My recommendation for you is to check out the wiki by yourself."
-    y "Pero tampoco es plan de inundarte a enlaces aquí. Mi consejo es que explores la wiki por tu cuenta."
+    y "Pero tampoco es plan de inundarte de enlaces aquí. Mi consejo es que explores la wiki por tu cuenta."
 
 # game/dialogue/script-ch30-actives.rpy:6041
 translate spanish a38_f964d69a:
@@ -2403,7 +2403,7 @@ translate spanish a38_48696b13:
 translate spanish a38_8928105a:
 
     # y "Or just something that fits perfectly into the SCP universe, keeping the essence of it... That shows some decent writing."
-    y "O simplemente cualquiera que encaje como un guante en el universo SCP, mantenga su esencia y esté bien escrito."
+    y "O cualquiera que encaje como un guante en el universo SCP, mantenga su esencia y esté bien escrito."
 
 # game/dialogue/script-ch30-actives.rpy:6047
 translate spanish a38_befb07f5:
@@ -2457,7 +2457,7 @@ translate spanish a38_8cbc17f4:
 translate spanish a38_6d22c300:
 
     # y "Especially, abandoned buildings and less frequented urban spaces."
-    y "especialmente en edificios abandonados y lugares poco transitados."
+    y "sobre todo en edificios abandonados y lugares poco transitados."
 
 # game/dialogue/script-ch30-actives.rpy:6062
 translate spanish a38_8540e1c5:
@@ -2595,7 +2595,7 @@ translate spanish a38_6078cedc:
 translate spanish a38_23115b00:
 
     # y "SCP-1155 will just relocate itself to another area, making containment more difficult."
-    y "porque simplemente se traslada a otro sitio y complica aún más la contención."
+    y "porque se traslada a otro sitio sin más y complica aún más la contención."
 
 # game/dialogue/script-ch30-actives.rpy:6095
 translate spanish a38_d624b1a7:
@@ -2637,7 +2637,7 @@ translate spanish a38_9bcf64a3:
 translate spanish a38_db651a40:
 
     # y "Welcome back!"
-    y "¡Bienvenid[end_letter_gender] de vuelta!"
+    y "¡Bienvenid[end_letter_gender] otra vez!"
 
 # game/dialogue/script-ch30-actives.rpy:6110
 translate spanish a38_0840db5d:
@@ -2667,7 +2667,7 @@ translate spanish a38_b9202726:
 translate spanish a38_732ba027:
 
     # y "But that doesn't mean that you can't get your creativity working to do something that feels fresh and unique."
-    y "pero eso no quita que puedas exprimir tu creatividad para crear algo que se sienta fresco y único."
+    y "pero eso no quita que puedas exprimir tu creatividad para crear algo que resulte novedoso y único."
 
 # game/dialogue/script-ch30-actives.rpy:6120
 translate spanish a38_77b1da5f:
@@ -2739,13 +2739,13 @@ translate spanish a38_86d94485:
 translate spanish a38_40948a47:
 
     # y "It is good to see that we did enjoy reading another SCP article together."
-    y "Qué bien ver que hemos vuelto a disfrutar leyendo un artículo de la Fundación junt[end_letter_gender]s."
+    y "Qué bien que hayamos vuelto a disfrutar leyendo un artículo de la Fundación junt[end_letter_gender]s."
 
 # game/dialogue/script-ch30-actives.rpy:6138
 translate spanish a38_60bf74d4:
 
     # y "You could say that we are getting more and more into this, hehe."
-    y "Se podría decir que cada vez nos metemos más en este mundillo, je, je."
+    y "Se podría decir que cada vez nos metemos más en este mundillo, ju, ju."
 
 # game/dialogue/script-ch30-actives.rpy:6139
 translate spanish a38_3339a642:
@@ -2799,7 +2799,7 @@ translate spanish a38_8067da6e:
 translate spanish a38_cfbf56bf:
 
     # y "It is fine if you don't like that content... Maybe it is just not for you."
-    y "No pasa nada si ese tipo de contenido no te gusta... simplemente no es para ti."
+    y "No pasa nada si ese tipo de contenido no te gusta... es que no es para ti."
 
 # game/dialogue/script-ch30-actives.rpy:6152
 translate spanish a38_f3adb876:
@@ -2817,7 +2817,7 @@ translate spanish a38_185478e7:
 translate spanish a38_5459a50e:
 
     # y "I see... But you don't have to worry!"
-    y "Entiendo... ¡Pero no tienes por qué preocuparte!"
+    y "Entiendo... Pero, ¡no tienes por qué preocuparte!"
 
 # game/dialogue/script-ch30-actives.rpy:6157
 translate spanish a38_1d0f988b:
@@ -2883,13 +2883,13 @@ translate spanish a38_8ab4bc00:
 translate spanish a38_fcc6fa0f:
 
     # y "At least this served as a way of showing that we can respect the tastes and opinions of each other."
-    y "Al menos esto nos ha servido para demostrar que sabemos respetar los gustos y opiniones del otro."
+    y "Al menos esto nos ha servido para demostrar que sabemos respetar los gustos y opiniones de la otra persona."
 
 # game/dialogue/script-ch30-actives.rpy:6175
 translate spanish a38_5a59b450:
 
     # y "I-I mean..."
-    y "E-Es decir..."
+    y "E-Es que..."
 
 # game/dialogue/script-ch30-actives.rpy:6176
 translate spanish a38_a93d260e:
@@ -2943,7 +2943,7 @@ translate spanish a38_6866b9f4:
 translate spanish a38_90092a80:
 
     # y "Actually, I already have a specific one in mind."
-    y "De hecho, ya tengo uno en mente."
+    y "En realidad ya tengo uno en mente."
 
 # game/dialogue/script-ch30-actives.rpy:6192
 translate spanish a38_b0ddb9fd:
@@ -2967,7 +2967,7 @@ translate spanish a38_40768d3b:
 translate spanish a38_352ae050:
 
     # y "It's SCP 1281, {b}Harbinger{/b}. It seems to be quite popular amongst the SCP fans and some bigger YouTuber voice acted it on their channels. So I have high hopes for this one."
-    y "Es SCP-1281, {b}El Heraldo{/b}. Parece que gusta mucho a los seguidores de la Fundación y hasta algunos youtubers conocidos lo han narrado en sus canales, así que tengo las expectativas altas."
+    y "Es SCP-1281, {b}El Heraldo{/b}. Parece que gusta mucho a los seguidores de la Fundación y hasta algunos youtubers conocidos lo han narrado en sus canales, así que espero mucho de él."
 
 # game/dialogue/script-ch30-actives.rpy:6201
 translate spanish a38_08931afa:
@@ -3009,7 +3009,7 @@ translate spanish WaitSCP1281_f8f016dd:
 translate spanish DoneSCP1281_abbaf417:
 
     # y "Alright, I'm done. Just continue when you are ready for the review."
-    y "Listo, ya he terminado. Sigue cuando estés list[end_letter_gender] para comentarlo."
+    y "Lista, ya he terminado. Sigue cuando estés list[end_letter_gender] para comentarlo."
 
 # game/dialogue/script-ch30-actives.rpy:6250
 translate spanish DoneSCP1281_6da0ca3a:
@@ -3021,7 +3021,7 @@ translate spanish DoneSCP1281_6da0ca3a:
 translate spanish DoneSCP1281_69650fc6:
 
     # y "Would you like to make your judgement first?"
-    y "¿Quieres dar tú primero tu veredicto?"
+    y "¿Quieres dar tú primer[end_letter_gender] tu veredicto?"
 
 # game/dialogue/script-ch30-actives.rpy:6255
 translate spanish DoneSCP1281_9d5a8f3c:
@@ -3069,7 +3069,7 @@ translate spanish DoneSCP1281_cfce5ba8:
 translate spanish DoneSCP1281_d8b2abea:
 
     # y "Seeing this here on the SCP pages feels a bit like... stuffing cheese into a chocolate bar, if that makes any sense..."
-    y "Verlo aquí, entre los archivos de la Fundación, se siente un poco como... meter queso dentro de una tableta de chocolate, si me explico."
+    y "Verlo aquí, entre los archivos de la Fundación, es un poco como... meter queso dentro de una tableta de chocolate, ¿me explico?"
 
 # game/dialogue/script-ch30-actives.rpy:6272
 translate spanish DoneSCP1281_6ac01d01:
@@ -3099,7 +3099,7 @@ translate spanish DoneSCP1281_2352d48f:
 translate spanish DoneSCP1281_a0038bbb:
 
     # y "It's a metaphor... meaning it feels out of place..."
-    y "Es una metáfora... quiero decir que se nota fuera de lugar."
+    y "Es una metáfora... me refiero a que se nota fuera de lugar."
 
 # game/dialogue/script-ch30-actives.rpy:6288
 translate spanish DoneSCP1281_024e6bfb:
@@ -3225,7 +3225,7 @@ translate spanish DoneSCP4666_0a64aed9:
 translate spanish DoneSCP4666_d8cf6911:
 
     # y "It's not too outlandish if you think about it. Many SCPs are based on actual folklore."
-    y "No es tan descabellado si lo piensas. Muchos SCPs se inspiran en el folclore real."
+    y "No es tan descabellado si lo piensas. Muchos SCPs se inspiran en el folclore tradicional."
 
 # game/dialogue/script-ch30-actives.rpy:6355
 translate spanish DoneSCP4666_154d6fbd:
@@ -3381,7 +3381,7 @@ translate spanish a40_a66bee22:
 translate spanish a40_687a6847:
 
     # y "But more often than not those people who throw it into your face whenever they see an opportunity to do so are imposters."
-    y "pero la mayoría de las veces, quienes te lo restregan por la cara a la mínima oportunidad no son más que impostores."
+    y "pero la mayoría de las veces, quienes te lo restriegan por la cara a la mínima oportunidad no son más que impostores."
 
 # game/dialogue/script-ch30-actives.rpy:6427
 translate spanish a40_f564d942:
@@ -3417,7 +3417,7 @@ translate spanish a40_72b09c58:
 translate spanish a40_4267fdd8:
 
     # y "Keep a close eye on those you hold dear. Even if we don't notice people's internal struggles, the least we can do is to stand by their side."
-    y "Cuida de cerca a las personas que quieres. Aunque no alcancemos a ver las batallas internas que libran los demás, lo mínimo que podemos hacer es estar a su lado."
+    y "No pierdas de vista a las personas que quieres. Aunque no alcancemos a ver las batallas internas que libran los demás, lo mínimo que podemos hacer es estar a su lado."
 
 # game/dialogue/script-ch30-actives.rpy:6441
 translate spanish a40_958f1d8a:
@@ -3429,7 +3429,7 @@ translate spanish a40_958f1d8a:
 translate spanish a40_11cb0fa2:
 
     # y "Natsuki... she really got the short straw, didn't she? She didn't even get a proper death scene. There was this one part with her neck breaking, but she appeared after that again."
-    y "Natsuki... A ella le tocó la peor parte, ¿verdad? Ni siquiera tuvo una escena de muerte en condiciones. Estuvo aquel momento en que se le rompía el cuello, pero luego volvió a aparecer como si nada."
+    y "Natsuki... A ella le tocó la peor parte, ¿verdad? Ni siquiera tuvo una escena de muerte en condiciones. Hubo aquel momento en que se le rompía el cuello, pero luego volvió a aparecer como si nada."
 
 # game/dialogue/script-ch30-actives.rpy:6446
 translate spanish a40_84f46367:
@@ -3525,7 +3525,7 @@ translate spanish a40_87f9114c:
 translate spanish a40_06b691a0:
 
     # y "Yes, I figured you would ask about her. On first glance, she was the center of all the misery we had to endure. But was she really?"
-    y "Sí, me imaginaba que preguntarías por ella. A simple vista, fue el origen de toda la miseria que tuvimos que soportar. Pero ¿lo fue de verdad?"
+    y "Sí, me imaginaba que preguntarías por ella. A simple vista, fue el origen de toda la miseria que tuvimos que soportar. Pero, ¿lo fue de verdad?"
 
 # game/dialogue/script-ch30-actives.rpy:6477
 translate spanish a40_045dd6af:
@@ -3537,7 +3537,7 @@ translate spanish a40_045dd6af:
 translate spanish a40_cf2c6f1a:
 
     # y "Many say it was the realization that her world wasn't real, and her wish to break out of it. They say she wanted to get you not because she genuinely loved you, but because you would be her gateway to {b}anything{/b} real."
-    y "Muchos dicen que fue descubrir que su mundo no era real y su deseo de escapar de él. Dicen que no te quería por amor verdadero, sino porque eras su puerta hacia {b}cualquier cosa{/b} real."
+    y "Muchos dicen que fue descubrir que su mundo no era real y su deseo de escapar de él. Dicen que no te quería de verdad, sino porque eras su puerta hacia {b}cualquier cosa{/b} real."
 
 # game/dialogue/script-ch30-actives.rpy:6480
 translate spanish a40_476ad24f:
@@ -3561,7 +3561,7 @@ translate spanish a40_bd72cfe2:
 translate spanish a40_39fda996:
 
     # y "Before she founded the literature club she was already a staff member for the debate club. A high ranking one as well. Then she founded the literature club pretty much from scratch."
-    y "Antes de crear el club de literatura ya tenía un cargo importante en el club de debate, y luego levantó el club de literatura prácticamente de cero."
+    y "Antes de crear el club de literatura ya tenía un cargo importante en el club de debate, y luego levantó el club de literatura prácticamente desde cero."
 
 # game/dialogue/script-ch30-actives.rpy:6487
 translate spanish a40_6571188a:
@@ -3579,7 +3579,7 @@ translate spanish a40_ffdd669f:
 translate spanish a40_06b89db1:
 
     # y "And then she learned that it was all for nought. That her world was nothing but smokes and mirrors, and that all her work and accomplishments were in vain."
-    y "Y entonces descubrió que no servía para nada: que su mundo no era más que humo y espejos, y que todo su trabajo y sus logros habían sido en vano."
+    y "Y entonces descubrió que no servía para nada: que su mundo no era más que una ilusión, y que todo su trabajo y sus logros habían sido en vano."
 
 # game/dialogue/script-ch30-actives.rpy:6492
 translate spanish a40_605f0474:
@@ -3627,7 +3627,7 @@ translate spanish a40_cabac0f3:
 translate spanish a40_74b9592a:
 
     # y "Maybe there {b}is{/b} no reason. Maybe Monika had a point after all. When the world around you burns, perhaps all we can do is make the fire {b}so{/b} bright that even the stars may envy us."
-    y "Quizá no {b}haya{/b} ningún sentido. Quizá Monika tenía razón después de todo. Cuando el mundo arde a tu alrededor, tal vez lo único que nos quede sea avivar un fuego {b}tan{/b} brillante que hasta las estrellas nos envidien."
+    y "Quizá no {b}haya{/b} ningún sentido. Quizá Monika tenía razón, al fin y al cabo. Cuando el mundo arde a tu alrededor, quizá lo único que nos quede sea avivar un fuego {b}tan{/b} brillante que hasta las estrellas nos envidien."
 
 # game/dialogue/script-ch30-actives.rpy:6508
 translate spanish a40_f2d7ae3c:
@@ -3681,13 +3681,13 @@ translate spanish a40_088e3465:
 translate spanish a40_159db460:
 
     # y "In this poem, I spoke about curiosity. Sometimes I just feel so emotionally numb, so I had to indulge in more and more ecstasy to fill the void. A constant quest to seek an even grander height than before."
-    y "En ese poema hablaba de la curiosidad. A veces me siento tan anestesiada emocionalmente que necesitaba buscar un éxtasis cada vez mayor para llenar el vacío, una búsqueda constante de un pico más intenso que el anterior."
+    y "En ese poema hablaba de la curiosidad. A veces me sentía tan anestesiada emocionalmente que necesitaba buscar un éxtasis cada vez mayor para llenar el vacío, una búsqueda constante de un pico más intenso que el anterior."
 
 # game/dialogue/script-ch30-actives.rpy:6525
 translate spanish a40_298d9ef8:
 
     # y "Some would start taking drugs for this purpose, others would try extreme sports which is a far less destructive way, but I choose another path. A dark one indeed."
-    y "Unos recurren a las drogas para eso, otros a deportes extremos —que es bastante menos destructivo—, pero yo elegí otro camino. Uno muy oscuro."
+    y "Unos recurren a las drogas para eso, otros a deportes extremos, que es bastante menos destructivo, pero yo elegí otro camino. Uno muy oscuro."
 
 # game/dialogue/script-ch30-actives.rpy:6526
 translate spanish a40_08e64943:
@@ -3903,7 +3903,7 @@ translate spanish a41_239698e9:
 translate spanish a41_fea9d375:
 
     # y "The twist being she was dead from the start and just hadn't realized it."
-    y "El giro es que llevaba muerta desde el principio y simplemente no se había dado cuenta."
+    y "El giro es que llevaba muerta desde el principio y ni se había dado cuenta."
 
 # game/dialogue/script-ch30-actives.rpy:6623
 translate spanish a41_71a86863_1:
@@ -3945,7 +3945,7 @@ translate spanish a42_95abbd3c:
 translate spanish a42_03b424e4:
 
     # y "I suppose it takes more than a little arrogance to believe you can defy the laws of nature itself, but Victor apparently {i}never once{/i} takes a moment to consider the consequences of his actions."
-    y "Supongo que hace falta no poca arrogancia para creer que puedes desafiar las leyes de la propia naturaleza, pero es que Victor no se detiene {i}ni una sola vez{/i} a pensar en las consecuencias de sus actos."
+    y "Supongo que hace falta no poca arrogancia para creer que puedes desafiar las leyes de la propia naturaleza, pero es que Victor no se detiene ni una sola vez a pensar en las consecuencias de sus actos."
 
 # game/dialogue/script-ch30-actives.rpy:6650
 translate spanish a42_9ad30f04:
@@ -3963,7 +3963,7 @@ translate spanish a42_697a7d4f:
 translate spanish a42_978cd1fe:
 
     # y "Did you {i}see{/i} what she said about the way she manipulated everyone?"
-    y "¿{i}Viste{/i} lo que dijo sobre cómo nos manipuló a todas?"
+    y "¿Viste lo que dijo sobre cómo nos manipuló a todas?"
 
 # game/dialogue/script-ch30-actives.rpy:6655
 translate spanish a42_452ea68b:
@@ -3975,7 +3975,7 @@ translate spanish a42_452ea68b:
 translate spanish a42_11d6edd9:
 
     # y "I understand that Monika was desperate, but even after driving one member to suicide and watching me being pushed down the same path, she had {i}that little{/i} trouble telling herself it wasn't her fault?"
-    y "Entiendo que Monika estuviera desesperada, pero incluso tras empujar a una compañera al suicidio y ver cómo a mí me arrastraba por el mismo camino, ¿{i}tan poco{/i} le costó convencerse de que no era culpa suya?"
+    y "Entiendo que Monika estuviera desesperada, pero incluso tras empujar a una compañera al suicidio y ver cómo a mí me arrastraba por el mismo camino, ¿tan poco le costó convencerse de que no era culpa suya?"
 
 # game/dialogue/script-ch30-actives.rpy:6662
 translate spanish a42_efaa5614:

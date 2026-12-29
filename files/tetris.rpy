@@ -88,7 +88,7 @@ translate spanish tetris_0f5a488d:
 translate spanish tetris_da554607:
 
     # y "Uhuhuhu~!"
-    y "¡Je, je, je!"
+    y "¡Ju, ju, ju!"
 
 # game/tetris.rpy:44
 translate spanish tetris_f53782a9_1:
@@ -274,7 +274,7 @@ translate spanish tetris_fb99333e:
 translate spanish tetris_8218f152:
 
     # y "Uhuhuhu..."
-    y "Je, je, je..."
+    y "Ju, ju, ju..."
 
 # game/tetris.rpy:145
 translate spanish tetris_636c283e:
@@ -316,7 +316,7 @@ translate spanish tetris_840aa1fd:
 translate spanish tetris_ba0404f0:
 
     # y "Or maybe I would win you. Hehe. Either way, everyone wins!"
-    y "O quizá te gane yo a ti. Je, je. Sea como sea, ¡salimos ganando!"
+    y "O quizá te gane yo a ti. Ju, ju. Sea como sea, ¡salimos ganando!"
 
 # game/tetris.rpy:203
 translate spanish tetris_1996f8f8:
@@ -340,7 +340,7 @@ translate spanish tetris_1019ddde:
 translate spanish tetris_37747ad4:
 
     # y "Alright, let us see who will outdo the other!"
-    y "¡Venga, a ver quién supera a quién!"
+    y "Venga, ¡a ver quién supera a quién!"
 
 # game/tetris.rpy:233
 translate spanish tetris_95ca18db:
@@ -394,13 +394,13 @@ translate spanish tetris_d59f2c87:
 translate spanish tetris_bda238cc:
 
     # y "Maybe it might even become an all-nighter! Ehehe..."
-    y "¡Lo mismo hasta nos dan las tantas jugando! Je, je..."
+    y "¡Lo mismo hasta nos dan las tantas jugando! Ju, ju..."
 
 # game/tetris.rpy:264
 translate spanish tetris_4ff579fa:
 
     # y "Okay game on dear [player]!"
-    y "¡Vale, que empiece la partida, querid[end_letter_gender] [player]!"
+    y "Vale, ¡que empiece la partida, querid[end_letter_gender] [player]!"
 
 # game/tetris.rpy:270
 translate spanish tetris_e668cf05:
@@ -640,7 +640,7 @@ translate spanish custom_tetris_repeat_cccc3434:
 translate spanish custom_tetris_repeat_bdae0ec3:
 
     # y " Oh dear. Let me repeat steps again."
-    y "Vaya... Déjame que te lo vuelva a explicar."
+    y " Vaya... Déjame que te lo vuelva a explicar."
 
 # game/tetris.rpy:344
 translate spanish custom_tetris_repeat_audio_1f60ad8d:
@@ -676,13 +676,13 @@ translate spanish custom_tetris_repeat_audio_08c031ee:
 translate spanish custom_tetris_repeat_audio_94e079ff:
 
     # y "t-2f1.ogg for a double line clear."
-    y "t-2fl.ogg para una línea doble."
+    y "t-2fl.ogg para cuando completas dos líneas."
 
 # game/tetris.rpy:350
 translate spanish custom_tetris_repeat_audio_3080badb:
 
     # y "t-3fl.ogg for a triple line clear."
-    y "t-3fl.ogg para una línea triple."
+    y "t-3fl.ogg para cuando completas tres líneas."
 
 # game/tetris.rpy:351
 translate spanish custom_tetris_repeat_audio_f82f30a7:
@@ -910,7 +910,7 @@ translate spanish tetris_difficulty_20b96591:
 translate spanish tetris_difficulty_03257879:
 
     # y "Oh huhuhehehe... Really turning the dial up are you now, [player]?"
-    y "Ah, je, je, je... Así que quieres subir el nivel, ¿eh, [player]?"
+    y "Ah, ju, ju, ju... Así que quieres subir el nivel, ¿eh, [player]?"
 
 # game/tetris.rpy:500
 translate spanish tetris_difficulty_4d990962:
@@ -922,13 +922,13 @@ translate spanish tetris_difficulty_4d990962:
 translate spanish tetris_difficulty_93fbb8e0:
 
     # y "Well as people say nowadays, I guess, let these games begin!"
-    y "Bueno, como suele decirse hoy en día, supongo... ¡que comiencen los juegos!"
+    y "Bueno, como suele decirse hoy en día, supongo... ¡Que comiencen los juegos!"
 
 # game/tetris.rpy:503
 translate spanish tetris_difficulty_e6d78206:
 
     # y "O-oh but don't go too hard on yourself [player]... Eheheh."
-    y "A-Ah, pero no te exijas demasiado, [player]... Je, je."
+    y "A-Ah, pero no te exijas demasiado, [player]... Ju, ju."
 
 # game/tetris.rpy:508
 translate spanish tetris_difficulty_dd9b31ac:
@@ -964,7 +964,7 @@ translate spanish tetris_difficulty_fb9e922e:
 translate spanish tetris_difficulty_848416cf:
 
     # y "Ehehehehe... Well alright if you insist~"
-    y "Je, je, je... Bueno, vale, si insistes."
+    y "Ju, ju, ju... Bueno, vale, si insistes."
 
 # game/tetris.rpy:522
 translate spanish tetris_difficulty_7bedec12:
@@ -988,7 +988,7 @@ translate spanish tetris_difficulty_87e4cfd1:
 translate spanish tetris_difficulty_dd6e5642:
 
     # y "Whatever scars from this task you may carry I will bear with you!"
-    y "¡Cargaré contigo con cualquier cicatriz que te deje esta prueba!"
+    y "¡Compartiré contigo cualquier cicatriz que te deje esta prueba!"
 
 # game/tetris.rpy:530
 translate spanish tetris_difficulty_d1bfa4e4:
@@ -1000,7 +1000,7 @@ translate spanish tetris_difficulty_d1bfa4e4:
 translate spanish tetris_difficulty_02091b8a:
 
     # y "Show me, show them all what you are made of sweet [player]!!!"
-    y "¡Demuéstrame, demuéstrales a todos de qué pasta estás hech[end_letter_gender], mi dulce [player]!"
+    y "¡Demuéstrame, demuéstrales a todos de qué pasta estás hech[end_letter_gender], [player], cariño!"
 
 # game/tetris.rpy:537
 translate spanish tetris_difficulty_2cf3a26d:
@@ -1012,7 +1012,7 @@ translate spanish tetris_difficulty_2cf3a26d:
 translate spanish tetris_difficulty_487f9709:
 
     # y "I guess you just want to jest with me then..."
-    y "Supongo que solo quieres tomarte esto a broma conmigo..."
+    y "Supongo que solo quieres burlarte de mí..."
 
 # game/tetris.rpy:540
 translate spanish tetris_difficulty_a546faed:
@@ -1036,7 +1036,7 @@ translate spanish tetris_difficulty_d97d97a4:
 translate spanish tetris_difficulty_eb1db2ff:
 
     # y "...but I guess you like it that way don't you..."
-    y "... pero supongo que así es como te gusta, ¿verdad?"
+    y "Pero... pero supongo que así es como te gusta, ¿verdad?"
 
 # game/tetris.rpy:560
 translate spanish tetris_difficulty_a209d8a0:
@@ -1180,7 +1180,7 @@ translate spanish tetris_difficulty_4fe7a64a:
 translate spanish tetris_difficulty_6147cbf6:
 
     # y "Let's just get this over with. Medium it is."
-    y "Acabemos ya con esto. Media será."
+    y "Acabemos con esto de una vez. Pues media."
 
 # game/tetris.rpy:665
 translate spanish tetris_difficulty_2279d203:
@@ -1234,7 +1234,7 @@ translate spanish tetris_difficulty_4fe7a64a_1:
 translate spanish tetris_difficulty_6b814908:
 
     # y "Let's just get this over with. Hard it is."
-    y "Acabemos ya con esto. Difícil será."
+    y "Acabemos con esto de una vez. Pues difícil."
 
 # game/tetris.rpy:694
 translate spanish tetris_difficulty_2279d203_1:
@@ -1288,7 +1288,7 @@ translate spanish tetris_difficulty_4fe7a64a_2:
 translate spanish tetris_difficulty_1dade134:
 
     # y "Let's just get this over with. Disadvantaged it is."
-    y "Acabemos ya con esto. Desventaja será."
+    y "Acabemos con esto de una vez. Pues desventaja."
 
 # game/tetris.rpy:723
 translate spanish tetris_difficulty_2279d203_2:
@@ -1690,7 +1690,7 @@ translate spanish tetris_difficulty_a588282e:
 translate spanish tetris_difficulty_2f3c2cdd:
 
     # y "How about expert hmm? Seems like a fair competition don't you think?"
-    y "¿Qué tal experto, eh? Parece una partida justa, ¿no crees?"
+    y "¿Qué tal experto, eh? Parece una competición justa, ¿no crees?"
 
 # game/tetris.rpy:897
 translate spanish tetris_difficulty_a1b15c92:
@@ -1720,7 +1720,7 @@ translate spanish tetris_difficulty_a588282e_1:
 translate spanish tetris_difficulty_20c32cb4:
 
     # y "How about veteran hmm? Seems like a fair competition don't you think?"
-    y "¿Qué tal veterano, eh? Parece una partida justa, ¿no crees?"
+    y "¿Qué tal veterano, eh? Parece una competición justa, ¿no crees?"
 
 # game/tetris.rpy:910
 translate spanish tetris_difficulty_a1b15c92_1:
@@ -1756,7 +1756,7 @@ translate spanish tetris_rules_f895b000:
 translate spanish tetris_rules_caf83716:
 
     # y "...While the E key will use the piece which you are holding."
-    y "... y la tecla E saca la pieza que tengas guardada."
+    y "y la tecla E saca la pieza que tengas guardada."
 
 # game/tetris.rpy:924
 translate spanish tetris_rules_b0420706:
@@ -1786,7 +1786,7 @@ translate spanish tetris_rules_5e2deb57:
 translate spanish tetris_rules_d9a6e860:
 
     # y "I really hope I will be at least some of help for you, [player]."
-    y "Espero poder serte aunque sea un poco de ayuda, [player]."
+    y "Espero poder ayudarte aunque sea un poco, [player]."
 
 # game/tetris.rpy:951
 translate spanish tetris_rules_e1b4db28_1:
@@ -1810,7 +1810,7 @@ translate spanish tetris_rules_5e2deb57_1:
 translate spanish tetris_rules_d9a6e860_1:
 
     # y "I really hope I will be at least some of help for you, [player]."
-    y "Espero poder serte aunque sea un poco de ayuda, [player]."
+    y "Espero poder ayudarte aunque sea un poco, [player]."
 
 # game/tetris.rpy:970
 translate spanish tetris_over_ba72ef4d:
@@ -1834,7 +1834,7 @@ translate spanish tetris_over_301c5f0c:
 translate spanish tetris_over_c4208512:
 
     # y "Hehehe... Though I will admit part of me does want to try again and see if I score higher."
-    y "Je, je, je... Aunque reconozco que una parte de mí quiere volver a intentarlo para ver si consigo superarme."
+    y "Ju, ju, ju... Aunque reconozco que una parte de mí quiere volver a intentarlo para ver si consigo superarme."
 
 # game/tetris.rpy:976
 translate spanish tetris_over_59c9dcff:
@@ -1870,13 +1870,13 @@ translate spanish tetris_over_22167797:
 translate spanish tetris_over_a5959bb2:
 
     # y "Aheheh..."
-    y "Je, je..."
+    y "Ju, ju..."
 
 # game/tetris.rpy:1013
 translate spanish tetris_over_d229546b:
 
     # y "I mean I obviously think your skills are lovely... I-I just don't want to b-bore you too much with mine... I mean! It was a lovely time and I appreciated it very much."
-    y "O sea, obviamente me encanta lo bien que juegas... S-Solo que no quería a-aburrirte con mi nivel... ¡Es decir! Me lo he pasado genial y te lo agradezco muchísimo."
+    y "O sea, obviamente me encanta lo bien que juegas... S-Solo que no quería a-aburrirte con mi nivel... ¡A ver! Me lo he pasado genial y te lo agradezco muchísimo."
 
 # game/tetris.rpy:1016
 translate spanish tetris_over_991566b9:
@@ -2008,7 +2008,7 @@ translate spanish tetris_over_01e0e11f:
 translate spanish tetris_over_45b8cb60:
 
     # y "Forgive me, am I too dramatic? What I meant to say is.. I wish we were able to do more together than playing Tetris. Please don't read too much into it. "
-    y "Perdóname, ¿me estoy poniendo demasiado dramática? Lo que quería decir es que... ojalá pudiéramos hacer más cosas junt[end_letter_gender]s aparte de jugar al Tetris. No le des demasiadas vueltas, por favor. "
+    y "Perdóname, ¿me estoy poniendo demasiado dramática? Lo que quería decir es que... ojalá pudiéramos hacer más cosas junt[end_letter_gender]s aparte de jugar al Tetris. No le des demasiadas vueltas, por favor."
 
 # game/tetris.rpy:1080
 translate spanish tetris_over_7f39c68a:
@@ -2044,7 +2044,7 @@ translate spanish tetris_over_44a8ccc8:
 translate spanish tetris_over_cc49247e:
 
     # y "O-oh... You lost? Uhm... eheh."
-    y "A-Ah... ¿Has perdido? Mmm... je, je."
+    y "A-Ah... ¿Has perdido? Mmm... ju, ju."
 
 # game/tetris.rpy:1101
 translate spanish tetris_over_c9f442e1:
@@ -2056,7 +2056,7 @@ translate spanish tetris_over_c9f442e1:
 translate spanish tetris_over_5be46536:
 
     # y "I hope you did too... O-oh... I mean but... We can do something else if you'd like. I really hope you enjoyed it though. I-It means so much to me... Just time together like this."
-    y "Espero que tú también... A-Ah... O sea, que podemos hacer otra cosa si quieres. Aunque de verdad espero que te haya gustado. S-Significa muchísimo para mí... simplemente pasar el rato junt[end_letter_gender]s así."
+    y "Espero que tú también... A-Ah... O sea, que podemos hacer otra cosa si quieres. Aunque de verdad espero que te haya gustado. P-Para mí es muchísimo... pasar el rato junt[end_letter_gender]s así."
 
 # game/tetris.rpy:1103
 translate spanish tetris_over_bd199316:
@@ -2086,7 +2086,7 @@ translate spanish tetris_over_8d3f0d6b:
 translate spanish tetris_over_cd590754:
 
     # y "I am not exactly sure if this time together does count or whether it matters but... I am intrigued by this game of matching blocks and tiles."
-    y "No sé muy bien si este rato junt[end_letter_gender]s cuenta o si importa, pero... me intriga este juego de ir encajando bloques."
+    y "No sé muy bien si este rato que pasamos junt[end_letter_gender]s cuenta o si importa, pero... me intriga este juego de ir encajando bloques."
 
 # game/tetris.rpy:1114
 translate spanish tetris_over_1ff6200a:
@@ -2152,7 +2152,7 @@ translate spanish tetris_over_5ca5f31e:
 translate spanish tetris_over_07e07ece:
 
     # y "Looks like I won again uhuhuhu~"
-    y "Parece que he vuelto a ganar, je, je, je..."
+    y "Parece que he vuelto a ganar, ju, ju, ju..."
 
 # game/tetris.rpy:1134
 translate spanish tetris_over_4a117058:
@@ -2182,7 +2182,7 @@ translate spanish tetris_over_57d40d39:
 translate spanish tetris_over_28f1b7ae:
 
     # y "No one ELSE!... Just us uhuhuhehehe...~"
-    y "¡Nadie MÁS!... Solo nosotr[end_letter_gender]s, je, je, je..."
+    y "¡Nadie MÁS!... Solo nosotr[end_letter_gender]s, ju, ju, ju..."
 
 # game/tetris.rpy:1145
 translate spanish tetris_over_4b46c237:
@@ -2260,7 +2260,7 @@ translate spanish tetris_over_d87a386f:
 translate spanish tetris_over_f1431a58:
 
     # y "But fret not! There's always next time..."
-    y "¡Pero no te preocupes! Siempre habrá una próxima vez..."
+    y "Pero, ¡no te preocupes! Siempre habrá una próxima vez..."
 
 translate spanish strings:
 
