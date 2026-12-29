@@ -237,7 +237,7 @@ translate spanish always_talk_53804039:
 translate spanish always_talk_734f37b8:
 
     # y "Like some deranged masochist!"
-    y "¡Como una masoquista desquiciada!"
+    y "¡como una masoquista desquiciada!"
 
 # game/dialogue/script-ch30-actives.rpy:5207
 translate spanish always_talk_df7b7dda:

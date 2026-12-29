@@ -555,7 +555,7 @@ translate spanish idle_50_2f29365e:
 translate spanish idle_50_53a7e861:
 
     # y "Uhm... I was just doing some research... and I found that you're currently in the month of December."
-    y "Mmm... estaba curioseando un poco por ahí y he visto que ahora mismo estás en diciembre."
+    y "Mmm... estaba curioseando un poco por ahí y he visto que para ti ahora mismo es diciembre."
 
 # game/dialogue/script-ch30-idles.rpy:3417
 translate spanish idle_50_a9636c6e:

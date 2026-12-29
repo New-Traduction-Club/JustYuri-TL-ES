@@ -1071,7 +1071,7 @@ translate spanish april_fools_2bcbf2f1:
 translate spanish april_fools_59ec1a42:
 
     # s "Did you just teamkill Natsuki?"
-    s "¿Acabas de hacerle teamkill a Natsuki?"
+    s "¿Acabas de cargarte a Natsuki, que era de tu equipo?"
 
 # game/dialogue/script-ch30-events.rpy:2467
 translate spanish april_fools_8feade5f:
@@ -2073,7 +2073,7 @@ translate spanish valentines_2021_date_789a73df:
 translate spanish valentines_2021_date_724ccd11:
 
     # y "Ah... I forgot you were allergic to chocolates, I'm sorry!"
-    y "¡Ah!... Se me había olvidado que eres alérgic[end_letter_gender] al chocolate, ¡perdona!"
+    y "¡Ah...! Se me había olvidado que eres alérgic[end_letter_gender] al chocolate, ¡perdona!"
 
 # game/dialogue/script-ch30-events.rpy:3080
 translate spanish valentines_2021_date_2eca803d:

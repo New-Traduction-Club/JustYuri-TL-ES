@@ -2091,7 +2091,7 @@ translate spanish idle_89_29a93eea:
 translate spanish idle_89_c4b7b683:
 
     # y "When a man falls in love with the Samodiva, they will take the man as their lover, in which case the man will follow the Samodiva through the forest."
-    y "Cuando un hombre cae enamorado de una Samodiva, ella lo toma como amante y él la sigue bosque adentro,"
+    y "Cuando un hombre se enamora de una Samodiva, ella lo toma como amante y él la sigue bosque adentro,"
 
 # game/dialogue/script-ch30-idles.rpy:7276
 translate spanish idle_89_f8c88a39:

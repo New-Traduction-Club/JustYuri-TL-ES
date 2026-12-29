@@ -1498,7 +1498,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-insults.rpy:6
     old "You're so full of yourself... do you ever shut up?"
-    new "Te lo tienes muy creído... ¿es que no te callas nunca?"
+    new "Te lo tienes muy creído... ¿Es que no te callas nunca?"
 
     # game/dialogue/script-ch30-insults.rpy:7
     old "I honestly don't understand why the fandom loves you that much..."

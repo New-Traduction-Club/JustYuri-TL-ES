@@ -2121,7 +2121,7 @@ translate spanish poetry_2_1bfd225b:
 translate spanish poetry_2_acfcd2ea:
 
     # y "I find myself in a writer's block lately."
-    y "Últimamente sufro un bloqueo creativo terrible."
+    y "últimamente sufro un bloqueo creativo terrible."
 
 # game/dialogue/script-ch30-idles.rpy:5703
 translate spanish poetry_2_03b03821:

@@ -2824,7 +2824,7 @@ translate spanish idle_20_a968d269:
 translate spanish idle_21_fbf65078:
 
     # y "So [player] dear... Do you remember how I have been contemplating my existence here? Questioning my place?"
-    y "Oye, querid[end_letter_gender] [player]... ¿Recuerdas que he estado reflexionando sobre mi existencia aquí y buscando cuál es mi lugar?"
+    y "Oye, querid[end_letter_gender] [player]... ¿recuerdas que he estado reflexionando sobre mi existencia aquí y buscando cuál es mi lugar?"
 
 # game/dialogue/script-ch30-idles.rpy:1173
 translate spanish idle_21_74afccf4:
