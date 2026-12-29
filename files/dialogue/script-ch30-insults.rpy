@@ -592,7 +592,7 @@ translate spanish i5_23b5ee06:
 translate spanish i5_516cc801:
 
     # y "But in my defense, a lot of the things I made was due to Monika's manipulation!"
-    y "Pero, ¡en mi defensa, gran parte de lo que hice fue culpa de la manipulación de Monika!"
+    y "Pero, en mi defensa, ¡gran parte de lo que hice fue culpa de la manipulación de Monika!"
 
 # game/dialogue/script-ch30-insults.rpy:380
 translate spanish i5_cbaecfcb:
@@ -1372,7 +1372,7 @@ translate spanish notapologize_loop_921a099a:
 translate spanish notapologize_loop_454dc717:
 
     # y "Last time you said you wouldn't apologize, quite passionately... now I am supposed to believe that you just misclicked?"
-    y "La última vez dijiste con bastante contundencia que no te disculparías... ¿y ahora pretendes que me crea que le diste sin querer?"
+    y "La última vez dijiste con bastante contundencia que no te disculparías... ¿Y ahora pretendes que me crea que le diste sin querer?"
 
 # game/dialogue/script-ch30-insults.rpy:776
 translate spanish notapologize_loop_1a894a4d:

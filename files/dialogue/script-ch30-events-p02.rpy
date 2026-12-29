@@ -1857,7 +1857,7 @@ translate spanish valentines_2021_date_c7742a10:
 translate spanish valentines_2021_date_f1465fe7:
 
     # y "They say that the cacao bean inside can smell like anything from sweat to cooked cabbage, but it smells... earthly, with just a hint of spice... very odd."
-    y "Dicen que el grano de cacao del interior puede oler desde a sudor hasta a col cocida, pero a mí me huele... a tierra, con un puntito especiado. Muy curioso."
+    y "Dicen que el grano de cacao del interior puede oler a cualquier cosa, desde sudor hasta col cocida, pero a mí me huele... a tierra, con un puntito especiado. Muy curioso."
 
 # game/dialogue/script-ch30-events.rpy:2943
 translate spanish valentines_2021_date_ecd7fecc:

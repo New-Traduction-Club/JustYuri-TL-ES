@@ -904,7 +904,7 @@ translate spanish boop_window_e77e2a73:
 translate spanish boop_window_1e03c836:
 
     # y "Wait a moment... is that you? Are you clicking the window?"
-    y "Espera un momento... ¿eres tú? ¿Estás haciendo clic en la ventana?"
+    y "Espera un momento... ¿Eres tú? ¿Estás haciendo clic en la ventana?"
 
 # game/boop_content.rpy:487
 translate spanish boop_window_24d2a60d:
