@@ -472,7 +472,7 @@ translate spanish ouija_repeat_71a86863:
 translate spanish ouija_repeat_ceb58a08:
 
     # y "N-Natsuki... I-I... I'm sorry for everything I-I've ever done..."
-    y "N-Natsuki... Y-Yo... Siento muchísimo todo lo que t-te hice..."
+    y "N-Natsuki... Y-Yo... siento muchísimo todo lo que t-te hice..."
 
 # game/dialogue/script-ch30-events.rpy:242
 translate spanish ouija_repeat_7eb3817f:

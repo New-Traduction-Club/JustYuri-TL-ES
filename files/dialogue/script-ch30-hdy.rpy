@@ -3098,7 +3098,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:343
     old "My potions are too strong for you, traveler."
-    new "Mis pociones son demasiado fuertes para ti, viajera."
+    new "Mis pociones son demasiado fuertes para ti, viajer[end_letter_gender]."
 
     # game/dialogue/script-ch30-hdy.rpy:343
     old "Pardon me?!?"
@@ -3114,7 +3114,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:355
     old "My potions would kill you, traveler. You cannot handle my potions."
-    new "Mis pociones te matarían, viajera. No puedes con mis pociones."
+    new "Mis pociones te matarían, viajer[end_letter_gender]. No puedes con mis pociones."
 
     # game/dialogue/script-ch30-hdy.rpy:355
     old "Is this some kind of meme?."
@@ -3122,7 +3122,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:362
     old "My strongest potions would kill you, traveler. You can't handle my strongest potions. You'd better go to a seller that sells weaker potions."
-    new "Mis pociones más fuertes te matarían, viajera. No puedes con mis pociones más fuertes. Más te vale acudir a un vendedor que venda pociones más débiles."
+    new "Mis pociones más fuertes te matarían, viajer[end_letter_gender]. No puedes con mis pociones más fuertes. Más te vale acudir a un vendedor que venda pociones más débiles."
 
     # game/dialogue/script-ch30-hdy.rpy:362
     old "You will just ignore me if I don't play along will you?."
@@ -3130,7 +3130,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:368
     old "You don't know what you ask, traveler. My strongest potions will kill a dragon let alone a man. You need a seller that sells weaker potions, because my potions are too strong."
-    new "No sabes lo que pides, viajera. Mis pociones más fuertes matarían a un dragón, no digamos a un hombre. Necesitas un vendedor que venda pociones más débiles, porque mis pociones son demasiado fuertes."
+    new "No sabes lo que pides, viajer[end_letter_gender]. Mis pociones más fuertes matarían a un dragón, no digamos a un hombre. Necesitas un vendedor que venda pociones más débiles, porque mis pociones son demasiado fuertes."
 
     # game/dialogue/script-ch30-hdy.rpy:368
     old "Sigh.... if I really really have to... very well."
@@ -3142,7 +3142,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:379
     old "I can't give you my strongest potions because my strongest potions are only for the strongest beings and you are of the weakest."
-    new "No puedo darte mis pociones más fuertes porque mis pociones más fuertes son solo para los seres más fuertes, y tú eres de los más débiles."
+    new "No puedo darte mis pociones más fuertes porque mis pociones más fuertes son solo para los seres más fuertes, y tú eres de l[end_letter_gender]s más débiles."
 
     # game/dialogue/script-ch30-hdy.rpy:384
     old "That's what you'd better do."
@@ -3150,7 +3150,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:388
     old "Good. You're not welcome here! My potions are only for the strongest and you're clearly are not of the strongest you're clearly the weakest."
-    new "Bien. ¡No eres bienvenida aquí! Mis pociones son solo para los más fuertes y tú, desde luego, no eres de los más fuertes: eres la más débil con diferencia."
+    new "Bien. ¡No eres bienvenid[end_letter_gender] aquí! Mis pociones son solo para los más fuertes y tú, desde luego, no eres de los más fuertes: eres l[end_letter_gender] más débil con diferencia."
 
     # game/dialogue/script-ch30-hdy.rpy:392
     old "Why respect hot dogs...when my potions can do anything that you can..."
@@ -3250,7 +3250,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:528
     old "And I, my dear, am a Banana."
-    new "Y yo, querida mía, soy un plátano."
+    new "Y yo, querid[end_letter_gender] mí[end_letter_gender], soy un plátano."
 
     # game/dialogue/script-ch30-hdy.rpy:532
     old "Oh yeah thats alWHAT?!?!?"
