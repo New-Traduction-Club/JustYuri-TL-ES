@@ -483,7 +483,7 @@ translate spanish drones_49bcd0bb:
 translate spanish drones_ab18c6b1:
 
     # y "Are you surprised? I know I'm not the kind that spends a lot of time outside. But I'm not a vampire!"
-    y "¿Te sorprende? Ya sé que no soy de las que pasan mucho tiempo al aire libre, ¡pero tampoco soy una vampira!"
+    y "¿Te sorprende? Ya sé que no soy de las que pasan mucho tiempo al aire libre, pero, ¡tampoco soy una vampira!"
 
 # game/dialogue/script-ch30-idles.rpy:6665
 translate spanish drones_2dfc775b:
