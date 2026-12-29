@@ -3645,7 +3645,7 @@ translate spanish idle_75_89ec2680:
 translate spanish idle_75_8451d630:
 
     # y "Y-you know... your... {w} 'especially sensitive data?'"
-    y "Y-Ya sabes... ¿tus... {w} 'datos especialmente sensibles'?"
+    y "Y-Ya sabes... ¿tus... {w} 'datos muy sensibles'?"
 
 # game/dialogue/script-ch30-idles.rpy:4708
 translate spanish idle_75_6c131006:

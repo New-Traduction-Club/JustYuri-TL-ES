@@ -1671,7 +1671,7 @@ translate spanish sport_ac7eb81a:
 translate spanish sport_1c625b73:
 
     # y "You can get really good at something without needing other people. You'd feel a sense of accomplishment from doing something well on your own."
-    y "Puedes llegar a ser buenísim[end_letter_gender] en algo sin depender de nadie más, y esa sensación de logro por haberlo conseguido tú sol[end_letter_gender] tiene que ser increíble."
+    y "puedes llegar a ser buenísim[end_letter_gender] en algo sin depender de nadie más, y esa sensación de logro por haberlo conseguido tú sol[end_letter_gender] tiene que ser increíble."
 
 # game/dialogue/script-ch30-idles.rpy:5493
 translate spanish sport_f3168fbd:
@@ -1803,7 +1803,7 @@ translate spanish sport_8d951350:
 translate spanish sport_18bc42c6:
 
     # y "I was terrible when I first started writing poetry, you know?"
-    y "¿Sabes que yo era pésima cuando empecé a escribir poesía?"
+    y "¿sabes que yo era pésima cuando empecé a escribir poesía?"
 
 # game/dialogue/script-ch30-idles.rpy:5549
 translate spanish sport_889ae42d:
@@ -2337,7 +2337,7 @@ translate spanish noliteratureatall_2_5e5098a2:
 translate spanish noliteratureatall_2_2eb1fb89:
 
     # y "The first few volumes are very light hearted and... cutesy... as I expected them to be. I actually found it hard to stay invested but.. a promise is a promise, so I carried on."
-    y "Los primeros tomos son muy ligeros y... monos, tal y como me esperaba. La verdad es que me costó engancharme, pero una promesa es una promesa, así que seguí leyendo."
+    y "los primeros tomos son muy ligeros y... monos, tal y como me esperaba. La verdad es que me costó engancharme, pero una promesa es una promesa, así que seguí leyendo."
 
 # game/dialogue/script-ch30-idles.rpy:5802
 translate spanish noliteratureatall_2_3c1879f6:
@@ -2871,7 +2871,7 @@ translate spanish rp_5653fd2e:
 translate spanish rp_0d178b6a:
 
     # y "Many RP's are text-based. So that means we could try this together in the future."
-    y "Muchas partidas de rol son por texto, así que podríamos probar a jugar junt[end_letter_gender]s en el futuro."
+    y "muchas partidas de rol son por texto, así que podríamos probar a jugar junt[end_letter_gender]s en el futuro."
 
 # game/dialogue/script-ch30-idles.rpy:6030
 translate spanish rp_aca24d14:
@@ -3963,7 +3963,7 @@ translate spanish tcg_2_94b31205:
 translate spanish tcg_2_c33fbabb:
 
     # y "I'm always here, my [placeholder]."
-    y "Siempre estoy aquí, mi [placeholder]."
+    y "siempre estoy aquí, mi [placeholder]."
 
 # game/dialogue/script-ch30-idles.rpy:6459
 translate spanish tcg_2_9ff9fa43:

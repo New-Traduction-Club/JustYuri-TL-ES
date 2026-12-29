@@ -1077,7 +1077,7 @@ translate spanish idle_85_36d21feb_1:
 translate spanish idle_85_19a6bcdb:
 
     # y "You see, most fandoms tend to attract roleplayers. People who are so fascinated about a story or the characters in it that they want to become part of this universe in one way or another."
-    y "Verás, la mayoría de los fandoms suelen atraer a gente que hace rol. Personas a las que les fascina tanto una historia o sus personajes que quieren formar parte de ese universo de un modo u otro."
+    y "verás, la mayoría de los fandoms suelen atraer a gente que hace rol. Personas a las que les fascina tanto una historia o sus personajes que quieren formar parte de ese universo de un modo u otro."
 
 # game/dialogue/script-ch30-idles.rpy:6908
 translate spanish idle_85_7e65644d:
@@ -1983,7 +1983,7 @@ translate spanish idle_89_c17a7f6a:
 translate spanish idle_89_f30952ee:
 
     # y "The myths that I am going to show you are all a fascinating read. Believe me, you are not wasting your time."
-    y "Todos los mitos que te voy a enseñar son una lectura fascinante. Créeme, no vas a perder el tiempo."
+    y "todos los mitos que te voy a enseñar son una lectura fascinante. Créeme, no vas a perder el tiempo."
 
 # game/dialogue/script-ch30-idles.rpy:7248
 translate spanish idle_89_ff166708:

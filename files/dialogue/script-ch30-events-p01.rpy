@@ -2434,7 +2434,7 @@ translate spanish blackrosessane_7e0a28a1:
 translate spanish blackrosessane_70ebd0f8:
 
     # y "Why don't you just... you know what?"
-    y "¿Por qué no te limitas a... sabes qué?"
+    y "¿Por qué no te limitas a...? ¿Sabes qué?"
 
 # game/dialogue/script-ch30-events.rpy:1486
 translate spanish blackrosessane_801c52d0:

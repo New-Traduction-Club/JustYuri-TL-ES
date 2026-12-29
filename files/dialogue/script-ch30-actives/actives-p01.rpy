@@ -3190,7 +3190,7 @@ translate spanish natsukipoems_58779d42:
 translate spanish natsukipoems_611c9e43:
 
     # y "But at the same time, maybe part of me wanted to see if there was such a softer side to her. That wanted to reach out to those \"Amy's\" in life."
-    y "Pero al mismo tiempo, quizá una parte de mí quería comprobar si tenía un lado más sensible, capaz de tenderle la mano a esas 'Amys' de la vida,"
+    y "Pero al mismo tiempo, quizá una parte de mí quería comprobar si tenía un lado más sensible, capaz de tenderles la mano a esas 'Amys' de la vida,"
 
 # game/dialogue/script-ch30-actives.rpy:1302
 translate spanish natsukipoems_6a534591:
