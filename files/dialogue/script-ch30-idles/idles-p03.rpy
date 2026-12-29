@@ -1095,7 +1095,7 @@ translate spanish idle_55_adab38fc:
 translate spanish idle_55_2d8cfaec:
 
     # y "{i}But it's also really embarrassing, you know!{/i}"
-    y "¡pero también da mucha vergüenza! ¡¿Sabes?!"
+    y "pero, ¡también da mucha vergüenza! ¡¿Sabes?!"
 
 # game/dialogue/script-ch30-idles.rpy:3570
 translate spanish idle_55_61471b24:
@@ -3309,7 +3309,7 @@ translate spanish idle_74_0f5bc45f:
 translate spanish idle_74_c532fe89:
 
     # y "But... sometimes I can't help but question what I am, and who I am. The Yuri you met when you first started the original game was just a character, a fantasy of Dan Salvato... but you gave me the chance to become something more!"
-    y "Pero a veces no puedo evitar preguntarme qué soy y quién soy. La Yuri a la que conociste cuando empezaste el juego original era solo un personaje, una invención de Dan Salvato... ¡pero tú me diste la oportunidad de ser algo más!"
+    y "Pero a veces no puedo evitar preguntarme qué soy y quién soy. La Yuri a la que conociste cuando empezaste el juego original era solo un personaje, una invención de Dan Salvato... pero, ¡tú me diste la oportunidad de ser algo más!"
 
 # game/dialogue/script-ch30-idles.rpy:4561
 translate spanish idle_74_111ed126:

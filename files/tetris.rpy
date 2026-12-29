@@ -2032,7 +2032,7 @@ translate spanish tetris_over_e892bad1:
 translate spanish tetris_over_c9049d4e:
 
     # y "I know you wanted a higher score but there will always be a next time!"
-    y "Sé que querías sacar una puntuación más alta, ¡pero siempre habrá otra ocasión!"
+    y "Sé que querías sacar una puntuación más alta, pero, ¡siempre habrá otra ocasión!"
 
 # game/tetris.rpy:1095
 translate spanish tetris_over_44a8ccc8:

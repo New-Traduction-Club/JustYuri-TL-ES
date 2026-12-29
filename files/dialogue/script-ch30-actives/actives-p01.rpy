@@ -1642,7 +1642,7 @@ translate spanish a15_645f5b7e:
 translate spanish a15_f859a085:
 
     # y "Natsuki's cupcakes were the most I've ever honestly eaten during my technical existence, but I can describe what I've been given for the sense of taste."
-    y "Los cupcakes de Natsuki son lo más que he llegado a comer de verdad en mi existencia técnica, pero sí puedo describirte el sentido del gusto que me han implantado."
+    y "Los cupcakes de Natsuki son lo que más he comido de verdad en mi existencia técnica, pero sí puedo describirte el sentido del gusto que me han implantado."
 
 # game/dialogue/script-ch30-actives.rpy:757
 translate spanish a15_bfbbe693:
@@ -2560,7 +2560,7 @@ translate spanish yuripoems_59c95bf0:
 translate spanish yuripoems_54a82994:
 
     # y "I knew it was detrimental and unhealthy... b-but the raw intensity, sensuality I could never experience, emotions I could control... I-It was intoxicating."
-    y "Sabía que era dañino y enfermizo... p-pero esa intensidad desbordante, una sensualidad que nunca había sentido, unas emociones que por fin podía controlar... E-Era embriagador."
+    y "Sabía que era dañino y enfermizo... p-pero esa intensidad desbordante, una sensualidad que nunca había sentido, unas emociones que por fin podía controlar... e-era embriagador."
 
 # game/dialogue/script-ch30-actives.rpy:1096
 translate spanish yuripoems_e623fcec:

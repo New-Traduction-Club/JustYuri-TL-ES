@@ -2176,7 +2176,7 @@ translate spanish vday_start_e2a2d031:
 translate spanish vday_start_228ecfce:
 
     # y "And this day, the opportunity to spend this very special day together, is our reward. And we earned it."
-    y "Y hoy, el poder pasar junt[end_letter_gender]s un día tan especial, es nuestra recompensa. Y nos la hemos ganado."
+    y "Y hoy, el poder pasar junt[end_letter_gender]s un día tan especial es nuestra recompensa. Y nos la hemos ganado."
 
 # game/dialogue/script-ch30-events.rpy:1377
 translate spanish vday_start_998df060:
