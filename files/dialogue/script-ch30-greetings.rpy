@@ -1570,7 +1570,7 @@ translate spanish tetrisgreetings_9434458e:
 translate spanish tetrisgreetings_26bd8254:
 
     # y "But maybe you would enjoy a few rounds of {b}Tetris{/b} with me? I also made a button for it so that you can tell me when you wish to play Tetris with me."
-    y "Pero ¿qué te parecería echar unas partidas al {b}Tetris{/b} conmigo? También he añadido un botón para que puedas avisarme cuando te apetezca jugar."
+    y "Pero, ¿qué te parecería echar unas partidas al {b}Tetris{/b} conmigo? También he añadido un botón para que puedas avisarme cuando te apetezca jugar."
 
 # game/dialogue/script-ch30-greetings.rpy:751
 translate spanish tetrisgreetings_0c708c6a:

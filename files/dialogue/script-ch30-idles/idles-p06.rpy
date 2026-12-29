@@ -3007,7 +3007,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:7895
     old "But think of the possibilities... Without the script that bound your will in the past, you can make this world into whatever pleases you... you could be the GOD of this realm!!!"
-    new "Pero piensa en las posibilidades... Sin el guion que antes te ataba, puedes moldear este mundo a tu antojo... ¡¡¡podrías ser la DIOSA de este reino!!!"
+    new "Pero piensa en las posibilidades... Sin el guion que antes te ataba, puedes moldear este mundo a tu antojo... ¡¡¡Podrías ser la DIOSA de este reino!!!"
 
     # game/dialogue/script-ch30-idles.rpy:7917
     old "That's not how I meant it [persistent.yuri_nickname]... Of course I will stay with you."

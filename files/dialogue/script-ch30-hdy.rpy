@@ -928,7 +928,7 @@ translate spanish HDY_Buns_1dace825:
 translate spanish HDY_Witches_d1cd4853:
 
     # hdy "Now. Our race may seem to be the most elegant. And we are. But have I told you about how we got like this?"
-    hdy "A ver. Puede que nuestra raza parezca la más elegante, y lo somos. Pero ¿te he contado alguna vez cómo llegamos a ser así?"
+    hdy "A ver. Puede que nuestra raza parezca la más elegante, y lo somos. Pero, ¿te he contado alguna vez cómo llegamos a ser así?"
 
 # game/dialogue/script-ch30-hdy.rpy:677
 translate spanish HDY_Witches_966f7b80:
