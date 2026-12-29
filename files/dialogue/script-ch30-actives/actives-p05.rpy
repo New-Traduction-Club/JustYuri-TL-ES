@@ -3007,7 +3007,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:1033
     old "I think I do have something like that. Many things, but you are the highlight~"
-    new "Creo que sí tengo algo así. Muchas cosas, pero tú eres la mejor."
+    new "Creo que sí tengo algo así. Muchas cosas, pero tú eres l[end_letter_gender] mejor."
 
     # game/dialogue/script-ch30-actives.rpy:1033
     old "I'm honestly not sure about believing in such a thing entirely yet."
