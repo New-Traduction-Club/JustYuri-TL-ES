@@ -646,7 +646,7 @@ translate spanish intro_mods_cc5b59a4:
 translate spanish intro_mods_20482004:
 
     # y "Uncertainty... yes, I understand. Some emotions are difficult to articulate, to pin down with precise words."
-    y "Incertidumbre... sí, te entiendo. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
+    y "Incertidumbre... sí, te entiendo. Hay emociones que cuesta muchísimo explicar y poner en palabras."
 
 # game/dialogue/script-mods.rpy:338
 translate spanish intro_mods_06780021:
@@ -1558,7 +1558,7 @@ translate spanish startup_mods_cc5b59a4:
 translate spanish startup_mods_20482004:
 
     # y "Uncertainty... yes, I understand. Some emotions are difficult to articulate, to pin down with precise words."
-    y "Incertidumbre... sí, te entiendo. Hay emociones que cuestan muchísimo de explicar y de poner en palabras."
+    y "Incertidumbre... sí, te entiendo. Hay emociones que cuesta muchísimo explicar y poner en palabras."
 
 # game/dialogue/script-mods.rpy:798
 translate spanish startup_mods_06780021:

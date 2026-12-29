@@ -1017,7 +1017,7 @@ translate spanish lavender_choco_293dad74:
 translate spanish lavender_choco_69305043:
 
     # y "I love lavender as an essential oil! But in chocolate? How exotic!"
-    y "¡Me chifla la lavanda en aceite esencial, pero en chocolate! ¡Qué exótico!"
+    y "¡Me chifla la lavanda en aceite esencial! ¿Pero en chocolate? ¡Qué exótico!"
 
 # game/dialogue/script-ch30-actives.rpy:7252
 translate spanish lavender_choco_47690fb4:

@@ -2361,7 +2361,7 @@ translate spanish idle_40_947d296e:
 translate spanish idle_40_e63cd34b:
 
     # y "You would make for a wonderful leader, [player]. You are so intelligent and charismatic!"
-    y "Serías un gran referente, [player]. ¡Eres tan inteligente y tienes tanto carisma!"
+    y "Serías un[end_letter_gender] gran referente, [player]. ¡Eres tan inteligente y tienes tanto carisma!"
 
 # game/dialogue/script-ch30-idles.rpy:2537
 translate spanish idle_40_d25e34bf:
