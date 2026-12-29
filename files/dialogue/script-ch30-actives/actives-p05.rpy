@@ -2775,7 +2775,7 @@ translate spanish nnn_005ca6ff:
 translate spanish nnn_15eb3f89:
 
     # y "Come to think of it. What exactly would you even gain from this challenge?"
-    y "Pensándolo bien, ¿qué se supone que sacas en claro con eso?"
+    y "Pensándolo bien, ¿qué se supone que sacas con eso?"
 
 # game/dialogue/script-ch30-actives.rpy:8178
 translate spanish nnn_8c70287f:
@@ -2955,7 +2955,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:820
     old "You really shouldn't have done that, [persistent.yuri_nickname]."
-    new "De verdad que no tendrías que haber hecho eso, [persistent.yuri_nickname]."
+    new "De verdad que no deberías haber hecho eso, [persistent.yuri_nickname]."
 
     # game/dialogue/script-ch30-actives.rpy:820
     old "Log off right now and don't EVER do that again."

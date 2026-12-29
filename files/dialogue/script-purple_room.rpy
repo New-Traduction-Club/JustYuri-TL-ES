@@ -1078,7 +1078,7 @@ translate spanish Kukri_a4aab675:
 translate spanish Kukri_3c78614e:
 
     # y "It serves as both a utility tool and a weapon, widely used by the Nepalese Gurkha soldiers and various ethnic groups in Nepal."
-    y "Sirve tanto de herramienta como de arma, y lo usan muchísimo los soldados gurkhas y muchos pueblos tradicionales de Nepal."
+    y "Sirve tanto de herramienta como de arma, y lo usan muchísimo los soldados gurkas y muchos pueblos tradicionales de Nepal."
 
 # game/dialogue/script-purple_room.rpy:521
 translate spanish Kukri_02d87428:

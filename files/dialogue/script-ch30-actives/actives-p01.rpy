@@ -994,7 +994,7 @@ translate spanish a11_dc4f4204:
 translate spanish a11_4f0cc154:
 
     # y "This blade was often used by the famous Gurka warriors of Nepal. Often they are praised for their tenacity in close quarters combat with this blade being their favorite."
-    y "Lo solían usar los famosos guerreros gurkhas de Nepal, a los que siempre se elogia por su tenacidad en el combate cuerpo a cuerpo, y era su arma favorita."
+    y "Lo solían usar los famosos guerreros gurkas de Nepal, a los que siempre se elogia por su tenacidad en el combate cuerpo a cuerpo, y era su arma favorita."
 
 # game/dialogue/script-ch30-actives.rpy:506
 translate spanish a11_3060ff76:

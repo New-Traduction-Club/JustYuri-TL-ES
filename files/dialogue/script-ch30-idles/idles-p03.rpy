@@ -675,7 +675,7 @@ translate spanish idle_51_6aee4f60:
 translate spanish idle_51_58a5b05f:
 
     # y "SCP is a foundation with the motto: Secure, Contain, Protect; hence, the acronym used in its name."
-    y "SCP es una fundación cuyo lema es Seguridad, Contención, Protección, de ahí las siglas de su nombre."
+    y "SCP es una fundación cuyo lema es Asegurar, Contener, Proteger, de ahí las siglas de su nombre."
 
 # game/dialogue/script-ch30-idles.rpy:3449
 translate spanish idle_51_2d77c5f8:
@@ -1119,7 +1119,7 @@ translate spanish idle_55_6ea65a63:
 translate spanish idle_55_67319aaa:
 
     # y "{i}...But anyway, that's not the point!{/i}"
-    y "¡Pero bueno, ese no es el tema!"
+    y "Pero bueno, ¡ese no es el tema!"
 
 # game/dialogue/script-ch30-idles.rpy:3574
 translate spanish idle_55_8f1d645c:

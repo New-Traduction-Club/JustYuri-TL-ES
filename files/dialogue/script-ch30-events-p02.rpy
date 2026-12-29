@@ -909,7 +909,7 @@ translate spanish april_fools_85aebaa7:
 translate spanish april_fools_3a7fd3a1:
 
     # y "Alright everyone. I would say we begin our first match then and let our shells go Doki Doki!"
-    y "Muy bien, chicas. ¡Yo diría de empezar nuestra primera partida y hacer que nuestros proyectiles hagan 'doki doki'!"
+    y "Muy bien, chicas. ¡Propongo empezar nuestra primera partida y hacer que nuestros proyectiles hagan 'doki doki'!"
 
 # game/dialogue/script-ch30-events.rpy:2428
 translate spanish april_fools_71f1f02e:
@@ -999,7 +999,7 @@ translate spanish april_fools_302c0c77:
 translate spanish april_fools_02e4c4d6:
 
     # n "Hang in there Sayori, I'll punch us out of it!"
-    n "¡Aguanta, Sayori, nos abro paso a cañonazos!"
+    n "¡Aguanta, Sayori, nos saco de aquí a cañonazos!"
 
 # game/dialogue/script-ch30-events.rpy:2451
 translate spanish april_fools_d2f85b8a:

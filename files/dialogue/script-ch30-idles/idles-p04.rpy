@@ -489,7 +489,7 @@ translate spanish idle_78_718557d0:
 translate spanish idle_78_47288695:
 
     # y "'We think the answer is that both types of music, classical and heavy metal, have something spiritual about them – they're very dramatic – a lot happens.'"
-    y "'Creemos que la respuesta es que ambos tipos de música, la clásica y el heavy metal, tienen algo espiritual: son muy dramáticos, pasan muchas cosas.'"
+    y "'Creemos que la respuesta es que ambos tipos de música, la clásica y el heavy metal, tienen algo espiritual: son muy dramáticos, pasan muchas cosas'."
 
 # game/dialogue/script-ch30-idles.rpy:4996
 translate spanish idle_78_e8c6296e:
@@ -567,7 +567,7 @@ translate spanish idle_78_718557d0_1:
 translate spanish idle_78_47288695_1:
 
     # y "'We think the answer is that both types of music, classical and heavy metal, have something spiritual about them – they're very dramatic – a lot happens.'"
-    y "'Creemos que la respuesta es que ambos tipos de música, la clásica y el heavy metal, tienen algo espiritual: son muy dramáticos, pasan muchas cosas.'"
+    y "'Creemos que la respuesta es que ambos tipos de música, la clásica y el heavy metal, tienen algo espiritual: son muy dramáticos, pasan muchas cosas'."
 
 # game/dialogue/script-ch30-idles.rpy:5018
 translate spanish idle_78_e8c6296e_1:
