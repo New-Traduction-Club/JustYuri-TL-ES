@@ -2619,7 +2619,7 @@ translate spanish idle_42_f482df8d:
 translate spanish idle_42_a7a1fb63:
 
     # y "I-I'm sorry if that sounds so sudden, especially since we're both female, we can't really..."
-    y "P-Perdona si suena demasiado repentino, sobre todo siendo las dos mujeres, no podemos..."
+    y "P-Perdona si suena demasiado repentino, sobre todo porque, siendo las dos mujeres, no podemos..."
 
 # game/dialogue/script-ch30-idles.rpy:2678
 translate spanish idle_42_71a86863_2:

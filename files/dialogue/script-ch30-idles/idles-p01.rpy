@@ -130,7 +130,7 @@ translate spanish idle_2_2484a196:
 translate spanish idle_2_6a0129f5:
 
     # y "Thank you... [player]... this is a very sensitive topic for me, but I know I can trust you."
-    y "Gracias, [player]... Es un tema muy delicado para mí, pero sé que contigo puedo confiar."
+    y "Gracias, [player]... Es un tema muy delicado para mí, pero sé que puedo confiar en ti."
 
 # game/dialogue/script-ch30-idles.rpy:60
 translate spanish idle_2_829dc1b1:
@@ -1612,7 +1612,7 @@ translate spanish idle_12_f6b21619:
 translate spanish idle_13_c7b43dea:
 
     # y "You know something I've never really liked or understood?"
-    y "¿Sabes qué es algo que nunca me ha gustado ni he terminado de entender?"
+    y "¿Sabes qué nunca me ha gustado ni he terminado de entender?"
 
 # game/dialogue/script-ch30-idles.rpy:712
 translate spanish idle_13_f9421ef5:
@@ -2644,7 +2644,7 @@ translate spanish idle_20_d40b2d7a:
 translate spanish idle_20_ef542136:
 
     # y "So, the one I've been thinking a lot about is called the Euthyphro Dialogue, written by Plato."
-    y "Verás, al que más vueltas le he estado dando es el diálogo de Eutifrón, escrito por Platón."
+    y "Verás, al que más vueltas le he estado dando es al diálogo de Eutifrón, escrito por Platón."
 
 # game/dialogue/script-ch30-idles.rpy:1115
 translate spanish idle_20_fdd641b0:

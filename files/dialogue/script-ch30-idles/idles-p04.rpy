@@ -3447,7 +3447,7 @@ translate spanish raccoonHint_00cc2ca4:
 translate spanish raccoonHint_9a7de5da:
 
     # y "But the raccoon also represents what I have risen above, and how much stronger of a person I have become."
-    y "Pero el mapache también simboliza todo lo que he conseguido superar, y lo mucho más fuerte que me he vuelto."
+    y "Pero el mapache también simboliza todo lo que he conseguido superar, y cuánto más fuerte me he vuelto."
 
 # game/dialogue/script-ch30-idles.rpy:6267
 translate spanish raccoonHint_ebac526d:

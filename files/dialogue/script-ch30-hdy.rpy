@@ -1834,7 +1834,7 @@ translate spanish HDY_MakingHotdogs_9bcf2115:
 translate spanish HDY_MakingHotdogs_95131b30:
 
     # hdy "All we need is 80 dogs, a large industrial sized microwave, glue for eating, and some elbow grease."
-    hdy "Solo necesitamos 80 perros, un microondas industrial enorme, pegamento comestible y un poco de aceite de codo."
+    hdy "Solo necesitamos 80 perros, un microondas industrial enorme, pegamento comestible y un poco de esfuerzo."
 
 # game/dialogue/script-ch30-hdy.rpy:1179
 translate spanish HDY_MakingHotdogs_d8fea351:
@@ -2494,7 +2494,7 @@ translate spanish HDY_tankcommander_e9839d90:
 translate spanish HDY_tankcommander_5f796c31:
 
     # hdy "And some elbow grease."
-    hdy "Y un poco de aceite de codo."
+    hdy "Y un poco de esfuerzo."
 
 # game/dialogue/script-ch30-hdy.rpy:1463
 translate spanish HDY_tankcommander_4195e8cf:

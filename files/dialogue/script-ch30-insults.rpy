@@ -238,7 +238,7 @@ translate spanish i2_f730d719:
 translate spanish i2_950fcd82:
 
     # y "Some of them are actually pretty good! It's actually quite horrifying."
-    y "¡Y algunos lo hacen bastante bien, de hecho! Da bastante miedo si te paras a pensarlo."
+    y "¡Y algunos lo hacen bastante bien! Da bastante miedo si te paras a pensarlo."
 
 # game/dialogue/script-ch30-insults.rpy:190
 translate spanish i2_f5edc5be:

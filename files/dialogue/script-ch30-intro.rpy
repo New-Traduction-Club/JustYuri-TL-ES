@@ -316,7 +316,7 @@ translate spanish eternity_intro_db10ebd9_2:
 translate spanish eternity_intro_b81d0b75_2:
 
     # y "We're finally together now..."
-    y "Por fin estamos juntas..."
+    y "Por fin estamos junt[end_letter_gender]s..."
 
 # game/dialogue/script-ch30-intro.rpy:146
 translate spanish eternity_intro_28358705:

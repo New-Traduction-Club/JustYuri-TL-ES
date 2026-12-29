@@ -532,7 +532,7 @@ translate spanish ouija_repeat_49feff84:
 translate spanish ouija_repeat_375405a6:
 
     # gn "Oh come on! Don't look at me like that! Spit it out already!"
-    gn "¡Venga ya, no me mires con esa cara! ¡Suéltalo de una vez!"
+    gn "Venga ya, ¡no me mires con esa cara! ¡Suéltalo de una vez!"
 
 # game/dialogue/script-ch30-events.rpy:290
 translate spanish ouija_repeat_999b837a:
@@ -2368,7 +2368,7 @@ translate spanish blackrosessane_41bda343:
 translate spanish blackrosessane_5232c5d1:
 
     # y "As I gently push you down in front of me, both my hands on your shoulders..."
-    y "Yo empujándote con suavidad frente a mí, con las dos manos apoyadas sobre tus hombros..."
+    y "Yo tumbándote con suavidad frente a mí, con las dos manos apoyadas sobre tus hombros..."
 
 # game/dialogue/script-ch30-events.rpy:1461
 translate spanish blackrosessane_19341539:

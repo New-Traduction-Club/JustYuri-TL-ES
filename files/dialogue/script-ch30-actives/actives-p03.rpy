@@ -2709,7 +2709,7 @@ translate spanish a30_b8e09c18:
 translate spanish a30_cba55bdf:
 
     # y "Try to imagine... the two of us standing on a cliff... the wind is howling and my long purple hair waving behind me... Heavy rain pours all over us while we hold each other's hands..."
-    y "Intenta imaginárnoslo: l[end_letter_gender]s dos en lo alto de un acantilado, el viento aullando mientras mi largo pelo morado ondea tras de mí, y la lluvia cayendo a cántaros sobre nosotr[end_letter_gender]s mientras nos cogemos de la mano..."
+    y "Intenta imaginártelo: l[end_letter_gender]s dos en lo alto de un acantilado, el viento aullando mientras mi largo pelo morado ondea tras de mí, y la lluvia cayendo a cántaros sobre nosotr[end_letter_gender]s mientras nos cogemos de la mano..."
 
 # game/dialogue/script-ch30-actives.rpy:4701
 translate spanish a30_821c76e4:
