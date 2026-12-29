@@ -2896,7 +2896,7 @@ translate spanish RedPlusPlus_e08a9d51:
 translate spanish RedPlusPlus_329eb771:
 
     # y "But in my heart I've decided to focus on the things which truly count... the things this day was truly meant to represent..."
-    y "pero en mi interior he decidido centrarme en lo que importa de verdad... en lo que este día siempre debería haber significado:"
+    y "Pero en mi interior he decidido centrarme en lo que importa de verdad... en lo que este día siempre debería haber significado:"
 
 # game/dialogue/script-ch30-events.rpy:1652
 translate spanish RedPlusPlus_c2c4c0ed:

@@ -146,7 +146,7 @@ translate spanish strings:
 
     # game/splash.rpy:21
     old "It's Just Yuri now."
-    new "Ahora es solo Yuri."
+    new "Ahora es Just Yuri."
 
     # game/splash.rpy:21
     old "Nobody would care if those obnoxious brats killed themselves."

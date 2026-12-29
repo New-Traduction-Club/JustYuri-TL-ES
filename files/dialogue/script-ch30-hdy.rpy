@@ -574,7 +574,7 @@ translate spanish HDY_philosophy_99685035:
 translate spanish HDY_philosophy_430cfc7a:
 
     # hdy "So, the one I've been thinking a lot about is called the Bikini-Bottom Dialogue, written by Mr. Crabs."
-    hdy "Pues mira, en el que más he estado pensando últimamente se llama el Diálogo de Fondo de Bikini, escrito por el señor Cangrejo."
+    hdy "Pues mira, uno en el que he estado pensando mucho últimamente se llama el Diálogo de Fondo de Bikini, escrito por el señor Cangrejo."
 
 # game/dialogue/script-ch30-hdy.rpy:489
 translate spanish HDY_philosophy_b2aae33e:

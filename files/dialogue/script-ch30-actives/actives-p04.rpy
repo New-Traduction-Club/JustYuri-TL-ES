@@ -513,7 +513,7 @@ translate spanish remain_friends_5809252c:
 translate spanish remain_friends_87e66fe9:
 
     # y "The chances of that changing are slim to say the very least."
-    y "y las posibilidades de que eso cambie son mínimas, por decir algo."
+    y "y las posibilidades de que eso cambie son mínimas, por decirlo suavemente."
 
 # game/dialogue/script-ch30-actives.rpy:5324
 translate spanish remain_friends_68362246:
