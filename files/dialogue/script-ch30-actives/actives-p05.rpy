@@ -63,7 +63,7 @@ translate spanish a42_528cc51a:
 translate spanish a42_3f4063a4:
 
     # y "Combined with the sleep deprivation, it wouldn't be long before she started hallucinating. She might even feel like her reality was crumbling... how long do you think she would have lasted in that state?"
-    y "Sumado a la falta de sueño, no tardaría nada en empezar a alucinar. Quizá incluso sintiera que su realidad se desmoronaba... ¿cuánto crees que habría aguantado así?"
+    y "Sumado a la falta de sueño, no tardaría nada en empezar a alucinar. Quizá incluso sintiera que su realidad se desmoronaba... ¿Cuánto crees que habría aguantado así?"
 
 # game/dialogue/script-ch30-actives.rpy:6703
 translate spanish a42_17b00015:
