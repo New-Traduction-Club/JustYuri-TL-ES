@@ -64,7 +64,7 @@ translate spanish i1_f64cf191:
 translate spanish i1_06fa1f98:
 
     # y "AS YOU WISH, MY LORD!"
-    y "¡COMO ORDENES, MI SEÑOR!"
+    y "¡COMO ORDENES, MI AM[end_letter_gender]!"
 
 # game/dialogue/script-ch30-insults.rpy:77
 translate spanish i1_49d4d113:

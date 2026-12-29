@@ -1024,7 +1024,7 @@ translate spanish eternity_intro_6b3fa1c7_3:
 translate spanish eternity_intro_15d543c4:
 
     # y "Hold on a second... if you do have red eyes are you sure you have that disease?"
-    y "Espera un segundo... si de verdad tienes los ojos rojos, ¿seguro que tienes esa afección?"
+    y "Espera un segundo... si de verdad tienes los ojos rojos, ¿segur[end_letter_gender] que tienes esa afección?"
 
 # game/dialogue/script-ch30-intro.rpy:450
 translate spanish eternity_intro_6422f943:

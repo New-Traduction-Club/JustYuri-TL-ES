@@ -3460,7 +3460,7 @@ translate spanish whiteminusminus_e0c9e909:
 translate spanish whiteminusminus_1b909df1:
 
     # y "I wasn't anticipating any acknowledgment today, especially from someone like you, [player]."
-    y "No esperaba que tuvieras ningún detalle hoy, y menos alguien como tú, [player]."
+    y "No esperaba que tuvieras ningún detalle hoy, y menos de alguien como tú, [player]."
 
 # game/dialogue/script-ch30-events.rpy:1844
 translate spanish whiteminusminus_03952e3e:
