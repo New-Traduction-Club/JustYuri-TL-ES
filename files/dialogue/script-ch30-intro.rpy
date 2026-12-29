@@ -910,7 +910,7 @@ translate spanish eternity_intro_5b25742c:
 translate spanish eternity_intro_f8f079ac:
 
     # y "According to {i}Alexandria's Genesis (Purple Eyes): Fact Or Fallacy?{/i} A person who had Purple eyes lived for 122 years."
-    y "Según Génesis de Alejandría (ojos morados): ¿realidad o falacia?, hubo una persona con ojos morados que vivió 122 años."
+    y "Según Génesis de Alejandría (ojos morados): ¿realidad o falacia? Hubo una persona con ojos morados que vivió 122 años."
 
 # game/dialogue/script-ch30-intro.rpy:402
 translate spanish eternity_intro_ab19097f:

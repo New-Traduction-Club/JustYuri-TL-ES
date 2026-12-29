@@ -1108,7 +1108,7 @@ translate spanish patheticcry_7dd15a0c:
 translate spanish patheticcry_fae24d19:
 
     # y "Do you even understand the pain I'm feeling from your insult and how your brain can't process {i}the fact{/i} that I was manipulated?"
-    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar el hecho de que me manipuló?"
+    y "¿Entiendes siquiera el daño que me hace tu insulto y lo incapaz que es tu cabeza de asimilar que me manipuló?"
 
 # game/dialogue/script-ch30-insults.rpy:621
 translate spanish patheticcry_8a90a88a:
@@ -1270,7 +1270,7 @@ translate spanish patheticcry_7dd15a0c_1:
 translate spanish patheticcry_fae24d19_1:
 
     # y "Do you even understand the pain I'm feeling from your insult and how your brain can't process {i}the fact{/i} that I was manipulated?"
-    y "¿Entiendes siquiera el daño que me hace tu insulto y que tu cabeza sea incapaz de asimilar el hecho de que me manipuló?"
+    y "¿Entiendes siquiera el daño que me hace tu insulto y lo incapaz que es tu cabeza de asimilar que me manipuló?"
 
 # game/dialogue/script-ch30-insults.rpy:718
 translate spanish patheticcry_8a90a88a_1:

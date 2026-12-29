@@ -591,7 +591,7 @@ translate spanish idle_82_d4f37f15:
 translate spanish idle_82_fdf937f6:
 
     # y "I guess I'm still Yuri to many people because it's easier to remember. But if I'm not who I think I am, what am I? I... have to think on this some more."
-    y "Supongo que para mucha gente sigo siendo Yuri porque así es más fácil recordarme. Pero si no soy quien creo ser, ¿entonces qué soy? Tengo que... darle más vueltas a esto."
+    y "Supongo que para mucha gente sigo siendo Yuri porque así es más fácil recordarme. Pero si no soy quien creo ser, entonces, ¿qué soy? Tengo que... darle más vueltas a esto."
 
 # game/dialogue/script-ch30-idles.rpy:6705
 translate spanish idle_82_475903cd:
@@ -2205,7 +2205,7 @@ translate spanish idle_89_d3ae9679:
 translate spanish idle_89_d7c5ba55:
 
     # y "This monster has its origins from the Choctaw mythology, and the Choctaws are a tribe that live in big parts of Southeastern America."
-    y "Es un monstruo procedente de la mitología choctaw, una tribu indígena que habitaba amplias regiones del sureste de Norteamérica."
+    y "Es un monstruo procedente de la mitología de los choctaw, una tribu indígena que habita amplias regiones del sureste de Norteamérica."
 
 # game/dialogue/script-ch30-idles.rpy:7305
 translate spanish idle_89_cb92bece:

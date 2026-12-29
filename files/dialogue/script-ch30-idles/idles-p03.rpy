@@ -69,7 +69,7 @@ translate spanish idle_47_3e061d2b:
 translate spanish idle_47_3f8577f5:
 
     # y "So until then, as much as I know we both want to be fully together..."
-    y "Así que hasta entonces, por mucho que tú y yo queramos estar del todo junt[end_letter_gender]s...,"
+    y "Así que hasta entonces, por mucho que tú y yo queramos estar del todo junt[end_letter_gender]s..."
 
 # game/dialogue/script-ch30-idles.rpy:3208
 translate spanish idle_47_99c9bced:
@@ -87,7 +87,7 @@ translate spanish idle_47_5f60e9ca:
 translate spanish idle_48_41979b7c:
 
     # y "You'd think I'd have stopped discovering weird things about myself by now with how much I've researched the nature of my existence and this game, [player]..."
-    y "Con todo lo que he investigado sobre lo que soy y sobre este juego, cualquiera diría que ya habría dejado de descubrir cosas raras sobre mí, [player]...,"
+    y "Con todo lo que he investigado sobre lo que soy y sobre este juego, cualquiera diría que ya habría dejado de descubrir cosas raras sobre mí, [player]..."
 
 # game/dialogue/script-ch30-idles.rpy:3217
 translate spanish idle_48_b5fbc306:
@@ -441,7 +441,7 @@ translate spanish idle_49_Vulcan_e4652e00:
 translate spanish idle_49_Vulcan_6280745f:
 
     # y "They were savage in their past, driven by war and violence to the edge of their own extinction. But when they realized that their end is at hand if they continue this way..."
-    y "En el pasado eran salvajes, y las guerras y la violencia los llevaron al borde de la extinción. Pero cuando vieron que iban directos al abismo si seguían por ese camino...,"
+    y "En el pasado eran salvajes, y las guerras y la violencia los llevaron al borde de la extinción. Pero cuando vieron que iban directos al abismo si seguían por ese camino..."
 
 # game/dialogue/script-ch30-idles.rpy:3352
 translate spanish idle_49_Vulcan_b53f27a0:
@@ -1089,7 +1089,7 @@ translate spanish idle_55_1c01702f:
 translate spanish idle_55_adab38fc:
 
     # y "{i}I mean...it's a little bit flattering that you want to hear everything I have to say...{/i}"
-    y "A ver... me halaga un poco que quieras leer todo lo que tengo que decir...,"
+    y "A ver... me halaga un poco que quieras leer todo lo que tengo que decir..."
 
 # game/dialogue/script-ch30-idles.rpy:3569
 translate spanish idle_55_2d8cfaec:
@@ -2805,7 +2805,7 @@ translate spanish idle_66_681b5b9c:
 translate spanish idle_66_70fa4a90:
 
     # y "It's just that I had done some thinking when I was offline recently."
-    y "Es que hace poco estuve dándole vueltas mientras estaba desconectada...,"
+    y "Es que hace poco estuve dándole vueltas mientras estaba desconectada..."
 
 # game/dialogue/script-ch30-idles.rpy:4164
 translate spanish idle_66_5e71b5a3:
