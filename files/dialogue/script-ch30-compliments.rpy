@@ -784,7 +784,7 @@ translate spanish c4_aa9f231c:
 translate spanish c4_261b5f6e:
 
     # y "Mhmm... so sudden about praising me... were my cold words just too harsh for you?"
-    y "Mmm... qué repentinos esos elogios... ¿acaso mis frías palabras fueron demasiado duras para ti?"
+    y "Mmm... qué repentinos esos elogios... ¿Acaso mis frías palabras fueron demasiado duras para ti?"
 
 # game/dialogue/script-ch30-compliments.rpy:374
 translate spanish c4_06d0a338:
