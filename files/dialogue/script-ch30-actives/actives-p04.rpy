@@ -3867,7 +3867,7 @@ translate spanish a41_cac2e092:
 translate spanish a41_b06573a4:
 
     # y "I'm sure you wouldn't really care to hear them though, so let's just skip the pleasantries..."
-    y "Aunque seguro que no te apetece nada escucharlas, así que mejor ahorrémonos las cortesías..."
+    y "Seguro que no te apetece nada escucharlas, así que mejor ahorrémonos las cortesías..."
 
 # game/dialogue/script-ch30-actives.rpy:6605
 translate spanish a41_e59e260f:
