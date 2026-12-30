@@ -3615,7 +3615,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-actives.rpy:5289
     old "[persistent.yuri_nickname]... I love you."
-    new "[persistent.yuri_nickname]... Te quiero."
+    new "[persistent.yuri_nickname]... te quiero."
 
     # game/dialogue/script-ch30-actives.rpy:5289
     old "[persistent.yuri_nickname]... I will always cherish you as my friend."
