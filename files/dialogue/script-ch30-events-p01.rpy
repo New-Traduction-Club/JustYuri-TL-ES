@@ -1834,7 +1834,7 @@ translate spanish tea_e6f8f63c:
 translate spanish tea_b29e0128:
 
     # y "Oh wait wait, please don't get me wrong! I don't want to lower the value of your gift to me, far from it!"
-    y "¡Ah, espera, espera, no me malinterpretes! No quiero quitarle valor a tu regalo, ni mucho menos."
+    y "Ah, espera, espera, ¡no me malinterpretes! No quiero quitarle valor a tu regalo, ni mucho menos."
 
 # game/dialogue/script-ch30-events.rpy:1093
 translate spanish tea_100d296e_1:

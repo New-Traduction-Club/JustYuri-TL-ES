@@ -579,7 +579,7 @@ translate spanish idle_50_e0dc0298:
 translate spanish idle_50_7055aef8:
 
     # y "Then, of course, there is Hanukkah! It's a Jewish holiday that is celebrated for eight nights and days in November or December."
-    y "Y luego está Hanuká, por supuesto. Es una fiesta judía que se celebra durante ocho días y ocho noches en noviembre o diciembre."
+    y "Y luego está Janucá, por supuesto. Es una fiesta judía que se celebra durante ocho días y ocho noches en noviembre o diciembre."
 
 # game/dialogue/script-ch30-idles.rpy:3422
 translate spanish idle_50_09a8ecfd:
@@ -597,7 +597,7 @@ translate spanish idle_50_6caea6d7:
 translate spanish idle_50_87132200:
 
     # y "'Hanukkah' is Hebrew for 'dedication.' It's also often called the Festival of Lights!"
-    y "'Hanuká' significa 'dedicación' en hebreo, ¡y también se la conoce como la fiesta de las luces!"
+    y "'Janucá' significa 'dedicación' en hebreo, ¡y también se la conoce como la fiesta de las luces!"
 
 # game/dialogue/script-ch30-idles.rpy:3425
 translate spanish idle_50_a156284e:
@@ -1041,7 +1041,7 @@ translate spanish idle_55_74d74d8e:
 translate spanish idle_55_3528dc9c:
 
     # y "You obviously can't see this in the mod files because my new script files were compressed to 'scripts.rpa.'"
-    y "Claro, no puedes verlo en los archivos del mod porque mis nuevos archivos de guion están comprimidos en 'scripts.rpa'."
+    y "Claro, no puedes verlo en los archivos del mod porque mis nuevos archivos de script están comprimidos en 'scripts.rpa'."
 
 # game/dialogue/script-ch30-idles.rpy:3560
 translate spanish idle_55_f042af0a:
