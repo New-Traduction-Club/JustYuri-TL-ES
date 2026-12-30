@@ -3861,7 +3861,7 @@ translate spanish tcg_2_5e1f1c29:
 translate spanish tcg_2_ed06f323:
 
     # y "If you have some kind of exams in front of you, this might be very good fortune. In any case, tend to your studies today [player], it {b}will{/b} pay off!"
-    y "Si tienes algún examen a la vista, puede ser un muy buen presagio. En cualquier caso, dedícale tiempo hoy a los estudios, [player], ¡{b}merecerá{/b} la pena!"
+    y "Si tienes algún examen a la vista, puede ser un muy buen presagio. En cualquier caso, dedícales tiempo hoy a los estudios, [player], ¡{b}merecerá{/b} la pena!"
 
 # game/dialogue/script-ch30-idles.rpy:6419
 translate spanish tcg_2_25483b0f:

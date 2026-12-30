@@ -1563,7 +1563,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:14
     old "And one day it will come true. I'm certain of it!"
-    new "Y algún día se hará realidad. ¡Estoy segur[end_letter_gender]!"
+    new "Y algún día se hará realidad. ¡Estoy segura!"
 
     # game/dialogue/script-ch30-idles.rpy:14
     old "That's... a bit too fast for my taste.."
@@ -1583,7 +1583,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:53
     old "Please... can we change the topic? I'm not emotionally ready for this yet.."
-    new "Por favor... ¿podemos cambiar de tema? Aún no estoy preparad[end_letter_gender] emocionalmente para esto..."
+    new "Por favor... ¿podemos cambiar de tema? Aún no estoy preparada emocionalmente para esto..."
 
     # game/dialogue/script-ch30-idles.rpy:113
     old "I know you aren't a villain, [persistent.yuri_nickname]."
@@ -2803,7 +2803,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:6952
     old "Let them TRY to get their hands on me. I would punish them myself!"
-    new "¡Que INTENTEN ponerme un dedo encima! ¡Ya me encargaría yo mism[end_letter_gender] de darles su merecido!"
+    new "¡Que INTENTEN ponerme un dedo encima! ¡Ya me encargaría yo misma de darles su merecido!"
 
     # game/dialogue/script-ch30-idles.rpy:6972
     old "Try to think of it that way. Everyone involved knows that these aren't the real you."

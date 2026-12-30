@@ -1263,7 +1263,7 @@ translate spanish idle_35_a03761de:
 translate spanish idle_35_da1a3fbb:
 
     # y "And... what if we dressed the part? Not in those... simplistic stereotypes, but reflecting the actual diversity of goth fashion."
-    y "¿Y si además hubiéramos vestido acorde al estilo? No con los típicos clichés simplones, sino reflejando la auténtica variedad de la moda gótica."
+    y "¿Y si además nos hubiéramos vestido a juego con el estilo? No con los típicos clichés simplones, sino reflejando la auténtica variedad de la moda gótica."
 
 # game/dialogue/script-ch30-idles.rpy:2126
 translate spanish idle_35_df2d48c3:
