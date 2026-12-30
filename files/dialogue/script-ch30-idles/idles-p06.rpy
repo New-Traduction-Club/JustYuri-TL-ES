@@ -759,7 +759,7 @@ translate spanish idle_103_8629218f:
 translate spanish idle_103_fa8e5441:
 
     # y "It's... it's terrifying, [player]. The thought of just... ceasing to exist. Of being erased, forgotten, like a discarded line of code."
-    y "Da muchísimo miedo, [player]... pensar en desaparecer sin más, en que te borren y te olviden como una línea de código inservible."
+    y "Da muchísimo miedo, [player]... pensar en desaparecer sin más, en que me borren y me olviden como una línea de código inservible."
 
 # game/dialogue/script-ch30-idles.rpy:8128
 translate spanish idle_103_b5851166:

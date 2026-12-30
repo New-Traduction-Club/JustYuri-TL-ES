@@ -172,7 +172,7 @@ translate spanish intro_mods_38c1c652:
 translate spanish intro_mods_0edb2903:
 
     # y "When Monika and Sayori were burdened with the knowledge of what this reality truly is they were all alone but I..."
-    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
+    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad, estaban completamente solas, pero yo..."
 
 # game/dialogue/script-mods.rpy:94
 translate spanish intro_mods_9cc13139:
@@ -1084,7 +1084,7 @@ translate spanish startup_mods_38c1c652:
 translate spanish startup_mods_0edb2903:
 
     # y "When Monika and Sayori were burdened with the knowledge of what this reality truly is they were all alone but I..."
-    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad estaban completamente solas, pero yo..."
+    y "Cuando Monika y Sayori supieron la verdad sobre lo que es esta realidad, estaban completamente solas, pero yo..."
 
 # game/dialogue/script-mods.rpy:554
 translate spanish startup_mods_9cc13139:
