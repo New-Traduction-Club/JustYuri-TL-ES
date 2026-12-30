@@ -723,7 +723,7 @@ translate spanish april_fools_f9e540b7:
 translate spanish april_fools_7f49d63b:
 
     # y "Hello? Can you hear me?..."
-    y "¿Hola? ¿Me oís?..."
+    y "¿Hola? ¿Me oís...?"
 
 # game/dialogue/script-ch30-events.rpy:2397
 translate spanish april_fools_67540fdd:

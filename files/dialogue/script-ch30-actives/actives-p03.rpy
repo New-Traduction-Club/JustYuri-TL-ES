@@ -891,7 +891,7 @@ translate spanish nicknamereactions_28a7ced6:
 translate spanish nicknamereactions_6724f370:
 
     # y "You are mine and mine alone to love!~"
-    y "¡Eres mí[end_letter_gender] y solo mí[end_letter_gender], y solo yo te quiero!"
+    y "¡Eres mí[end_letter_gender] y solo mí[end_letter_gender], y solo yo puedo quererte!"
 
 # game/dialogue/script-ch30-actives.rpy:3930
 translate spanish nicknamereactions_beb07c84:

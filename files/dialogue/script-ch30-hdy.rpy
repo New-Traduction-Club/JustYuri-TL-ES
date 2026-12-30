@@ -3278,7 +3278,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-hdy.rpy:567
     old "Don't say it... you finally managed to break my spirit?"
-    new "No me lo digas... ¿por fin has conseguido quebrantar mi espíritu?"
+    new "No me lo digas... ¿Por fin has conseguido quebrantar mi espíritu?"
 
     # game/dialogue/script-ch30-hdy.rpy:576
     old "Wait, you needed a reason for it?"

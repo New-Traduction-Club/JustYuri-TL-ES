@@ -615,7 +615,7 @@ translate spanish specialpoems_beachhead_0b5cb5a8:
 translate spanish specialpoems_beachhead_8b2804a6:
 
     # y "{b}A gateway to the Poseidonic twilight; Behind me, the drum of earth. I march on and to... My feet are tired.{/b}. A metaphor about the monotony of everyday life and how exhausting it might be I fancy..."
-    y "{b}Un umbral hacia el crepúsculo de Poseidón. A mi espalda, el tambor de la tierra, sigo avanzando hacia... Me pesan los pies.{/b} Me da la impresión de que es una metáfora de la monotonía del día a día y de lo agotadora que puede llegar a ser..."
+    y "{b}Un umbral hacia el crepúsculo de Poseidón. A mi espalda, el tambor de la tierra, sigo avanzando hacia... Me pesan los pies.{/b}. Me da la impresión de que es una metáfora de la monotonía del día a día y de lo agotadora que puede llegar a ser..."
 
 # game/dialogue/script-ch30-actives.rpy:1983
 translate spanish specialpoems_beachhead_f4637846:

@@ -1077,7 +1077,7 @@ translate spanish urbanoutcome1_492bd520:
 translate spanish urbanoutcome1_48aa6aeb:
 
     # y "Uhm... wha..."
-    y "Mmm... ¿q-qué...?"
+    y "Mmm... ¿Q-Qué...?"
 
 # game/dreams_and_dates.rpy:2390
 translate spanish urbanoutcome1_f56f86fe:
