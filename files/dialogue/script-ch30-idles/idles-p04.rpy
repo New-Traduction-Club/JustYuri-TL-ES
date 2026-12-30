@@ -1203,7 +1203,7 @@ translate spanish gaming_2_67d3018e:
 translate spanish gaming_2_390fe711:
 
     # y "Maybe I just assumed the wrong premise here, since there {b}are{/b} games which attempt to provide storytelling."
-    y "Supongo que partí de una premisa errónea, solo porque {b}existen{/b} videojuegos que intentan contar una historia."
+    y "Supongo que partí de una premisa errónea, ya que {b}existen{/b} videojuegos que intentan contar una historia."
 
 # game/dialogue/script-ch30-idles.rpy:5301
 translate spanish gaming_2_07c37667:

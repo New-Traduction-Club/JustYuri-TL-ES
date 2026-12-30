@@ -586,7 +586,7 @@ translate spanish intro_mods_eb8a0140:
 translate spanish intro_mods_68386229:
 
     # y "Sometimes our actions, or the actions of others, are never completely understood, and that applies to our real and virtual lives as well."
-    y "A veces ni nosotros mismos terminamos de entender por qué hacemos lo que hacemos, y eso pasa tanto en el mundo real como aquí."
+    y "A veces ni nosotr[end_letter_gender]s mism[end_letter_gender]s terminamos de entender por qué hacemos lo que hacemos, y eso pasa tanto en el mundo real como aquí."
 
 # game/dialogue/script-mods.rpy:313
 translate spanish intro_mods_a0a41241:
@@ -742,7 +742,7 @@ translate spanish intro_mods_5cd21374:
 translate spanish intro_mods_e625d18c:
 
     # y "Honesty is always appreciated, [player]. Sometimes our motivations are unclear, even to ourselves."
-    y "Siempre agradezco que seas sincer[end_letter_gender], [player]. A veces ni nosotros mismos tenemos claros nuestros motivos."
+    y "Siempre agradezco que seas sincer[end_letter_gender], [player]. A veces ni nosotr[end_letter_gender]s mism[end_letter_gender]s tenemos claros nuestros motivos."
 
 # game/dialogue/script-mods.rpy:388
 translate spanish intro_mods_764696f7:
@@ -1498,7 +1498,7 @@ translate spanish startup_mods_eb8a0140:
 translate spanish startup_mods_68386229:
 
     # y "Sometimes our actions, or the actions of others, are never completely understood, and that applies to our real and virtual lives as well."
-    y "A veces ni nosotros mismos terminamos de entender por qué hacemos lo que hacemos, y eso pasa tanto en el mundo real como aquí."
+    y "A veces ni nosotr[end_letter_gender]s mism[end_letter_gender]s terminamos de entender por qué hacemos lo que hacemos, y eso pasa tanto en el mundo real como aquí."
 
 # game/dialogue/script-mods.rpy:773
 translate spanish startup_mods_a0a41241:
@@ -1654,7 +1654,7 @@ translate spanish startup_mods_5cd21374:
 translate spanish startup_mods_e625d18c:
 
     # y "Honesty is always appreciated, [player]. Sometimes our motivations are unclear, even to ourselves."
-    y "Siempre agradezco que seas sincer[end_letter_gender], [player]. A veces ni nosotros mismos tenemos claros nuestros motivos."
+    y "Siempre agradezco que seas sincer[end_letter_gender], [player]. A veces ni nosotr[end_letter_gender]s mism[end_letter_gender]s tenemos claros nuestros motivos."
 
 # game/dialogue/script-mods.rpy:848
 translate spanish startup_mods_764696f7:

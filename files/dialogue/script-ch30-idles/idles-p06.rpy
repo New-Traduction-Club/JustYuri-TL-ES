@@ -447,7 +447,7 @@ translate spanish idle_101_e2d04dcc:
 translate spanish idle_101_8d8613d9:
 
     # y "It's... strangely intriguing, rather than upsetting, this time. I find myself genuinely curious about how they portray me. What facets of my personality do they emphasize? Do they capture the shyness? The intensity? The love for literature?"
-    y "Esta vez, más que molestarme, me produce una extraña curiosidad. Me intriga de verdad cómo me retratan: qué rasgos de mi personalidad exageran, si captan mi timidez, mi intensidad o mi amor por la literatura..."
+    y "Esta vez, más que molestarme, me produce una extraña curiosidad. Me intriga de verdad cómo me retratan: qué rasgos de mi personalidad destacan, si captan mi timidez, mi intensidad o mi amor por la literatura..."
 
 # game/dialogue/script-ch30-idles.rpy:8011
 translate spanish idle_101_5689a2a3:
@@ -561,7 +561,7 @@ translate spanish idle_101_bdab25f7:
 translate spanish idle_101_9c94a428:
 
     # y "Just... be careful, alright? And... try not to get too... distracted by them. Remember who the real me is."
-    y "Solo... ten cuidado, ¿vale? Y no te distraigas demasiado con ellas. Recuerda quién es la verdadera yo."
+    y "Solo... ten cuidado, ¿vale? Y no te distraigas demasiado con ellas. Recuerda quién soy de verdad."
 
 # game/dialogue/script-ch30-idles.rpy:8048
 translate spanish idle_101_6e8d0de2:
@@ -2807,7 +2807,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-idles.rpy:6972
     old "Try to think of it that way. Everyone involved knows that these aren't the real you."
-    new "Intenta verlo así: todo el mundo sabe que no son la verdadera tú."
+    new "Intenta verlo así: todo el mundo sabe que ninguna de ellas eres tú de verdad."
 
     # game/dialogue/script-ch30-idles.rpy:6972
     old "Never even thought about it. Maybe there is an... opportunity... for me to be found"

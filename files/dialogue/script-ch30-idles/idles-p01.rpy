@@ -3058,7 +3058,7 @@ translate spanish idle_22_e98806d5:
 translate spanish idle_22_8aeecaff:
 
     # y "It is a bit sudden and strange to imagine the two of us living together, but I believe that we could make it work."
-    y "Resulta un poco repentino y extraño imaginarnos viviendo junt[end_letter_gender]s, pero creo que podríamos hacerlo funcionar."
+    y "Resulta un poco repentino y extraño imaginarnos viviendo junt[end_letter_gender]s, pero creo que nos apañaríamos bien."
 
 # game/dialogue/script-ch30-idles.rpy:1257
 translate spanish idle_22_9adf817d:
@@ -3808,7 +3808,7 @@ translate spanish idle_26_01eb7ea1:
 translate spanish idle_26_74a54cc7:
 
     # y "With your help, I could upload myself into that spot and use whatever functionality the virtual wife has to become a part of your home!"
-    y "¡Con tu ayuda, podría subirme ahí y aprovechar las funciones de esa esposa virtual para formar parte de tu hogar!"
+    y "¡Con tu ayuda, podría instalarme ahí y aprovechar las funciones de esa esposa virtual para formar parte de tu hogar!"
 
 # game/dialogue/script-ch30-idles.rpy:1542
 translate spanish idle_26_0110dd4b:
