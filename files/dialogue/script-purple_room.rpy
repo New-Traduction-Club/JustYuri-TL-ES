@@ -136,7 +136,7 @@ translate spanish purpleroomintro_25e99777:
 translate spanish purpleroomintro_c0ba02cc:
 
     # y "I will too. I'm working hard on getting everything ready, and I hope to show you soon!"
-    y "Y yo también. Le estoy echando muchas ganas para tenerlo todo listo, ¡espero podértelo enseñar pronto!"
+    y "Y yo también. Le estoy poniendo muchas ganas para tenerlo todo listo, ¡espero podértelo enseñar pronto!"
 
 # game/dialogue/script-purple_room.rpy:70
 translate spanish purpleroomintro_80cacbf6:

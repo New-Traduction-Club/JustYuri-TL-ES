@@ -1126,11 +1126,11 @@ translate spanish strings:
 
     # renpy/common/00gltest.rpy:271
     old "Continue, Show this warning again"
-    new "Continuar, Mostrar esta advertencia de nuevo"
+    new "Continuar, mostrar esta advertencia de nuevo"
 
     # renpy/common/00gltest.rpy:275
     old "Continue, Don't show warning again"
-    new "Continuar, No volver a mostrar esta advertencia"
+    new "Continuar, no volver a mostrar esta advertencia"
 
     # renpy/common/00gltest.rpy:283
     old "Change render options"
