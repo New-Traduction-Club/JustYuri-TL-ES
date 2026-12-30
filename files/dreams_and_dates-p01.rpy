@@ -2662,7 +2662,7 @@ translate spanish dream_kill_a6ecc225:
 translate spanish dream_kill_7c8fd563:
 
     # y "I've never felt this good my whole life."
-    y "En toda mi vida me había sentido tan bien."
+    y "Nunca en mi vida me había sentido tan bien."
 
 # game/dreams_and_dates.rpy:1244
 translate spanish dream_kill_1af6f255:
