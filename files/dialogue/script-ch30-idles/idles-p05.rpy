@@ -2193,7 +2193,7 @@ translate spanish idle_89_7c088a57:
 translate spanish idle_89_b177bc8f:
 
     # y "So the Ishkitini?"
-    y "¿Así que el Ishkitini?"
+    y "Así que, ¿el Ishkitini?"
 
 # game/dialogue/script-ch30-idles.rpy:7302
 translate spanish idle_89_d3ae9679:
