@@ -2196,7 +2196,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-intro.rpy:619
     old "Hey, I'm sure I'd drive anyone crazy like that either way!"
-    new "Oye, ¡seguro que volvería loc[end_letter_gender] a cualquiera de todas formas!"
+    new "Oye, ¡seguro que volvería loco a cualquiera de todas formas!"
 
     # game/dialogue/script-ch30-intro.rpy:619
     old "Yuri, what's all this?"
