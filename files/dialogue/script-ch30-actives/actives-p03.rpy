@@ -687,7 +687,7 @@ translate spanish nicknamereactions_d000207f:
 translate spanish nicknamereactions_005ff6cc:
 
     # y "And it is so befitting, as well!~"
-    y "¡Y además me pega tantísimo!"
+    y "Y además, ¡me pega tantísimo!"
 
 # game/dialogue/script-ch30-actives.rpy:3864
 translate spanish nicknamereactions_7abbc08c:

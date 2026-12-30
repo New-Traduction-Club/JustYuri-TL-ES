@@ -70,7 +70,7 @@ translate spanish intro_mods_b38f9f57:
 translate spanish intro_mods_e74ccef0:
 
     # extend "yourself..."
-    extend "a ti misma..."
+    extend "a ti mism[end_letter_gender]..."
 
 # game/dialogue/script-mods.rpy:49
 translate spanish intro_mods_058712fe:
@@ -982,7 +982,7 @@ translate spanish startup_mods_b38f9f57:
 translate spanish startup_mods_e74ccef0:
 
     # extend "yourself..."
-    extend "a ti misma..."
+    extend "a ti mism[end_letter_gender]..."
 
 # game/dialogue/script-mods.rpy:509
 translate spanish startup_mods_058712fe:

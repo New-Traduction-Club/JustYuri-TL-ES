@@ -490,7 +490,7 @@ translate spanish i4_af428de8:
 translate spanish i4_8e36a00e:
 
     # y "After all this MONSTER did to us, you even DARE to have ‘Monika After Story' on your [current_platform] as well?"
-    y "¡¿Después de todo lo que nos hizo ese MONSTRUO, todavía te ATREVES a tener también 'Monika After Story' en tu [current_platform]?!"
+    y "Después de todo lo que nos hizo ese MONSTRUO, ¡¿todavía te ATREVES a tener también 'Monika After Story' en tu [current_platform]?!"
 
 # game/dialogue/script-ch30-insults.rpy:326
 translate spanish i4_3c51df18:

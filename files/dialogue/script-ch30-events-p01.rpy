@@ -40,7 +40,7 @@ translate spanish ouija_32d81528:
 translate spanish ouija_f5f5dc97:
 
     # y "The topics which make you question reality...{w=1.0} Secret orders like the Illuminati for example, or the concept of SCPs, I probably told you about it already."
-    y "Esos temas que te hacen dudar de la realidad...{w=1.0} Órdenes secretas como los Illuminati, por ejemplo, o todo el concepto de los SCP, del que seguro que ya te he hablado."
+    y "Esos temas que te hacen dudar de la realidad...{w=1.0} órdenes secretas como los Illuminati, por ejemplo, o todo el concepto de los SCP, del que seguro que ya te he hablado."
 
 # game/dialogue/script-ch30-events.rpy:15
 translate spanish ouija_a4cff478:

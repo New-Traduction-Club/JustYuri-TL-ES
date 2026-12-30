@@ -1240,7 +1240,7 @@ translate spanish birthday_yes_67bf93d2:
 translate spanish birthday_yes_03d82cfa:
 
     # y "The only thing I truly desire and I cannot have it!"
-    y "¡Lo único que deseo de verdad y no puedo tenerlo!"
+    y "¡Lo único que deseo de verdad y no puedo tener!"
 
 # game/dialogue/script-ch30-greetings.rpy:590
 translate spanish birthday_yes_6561f8b9:

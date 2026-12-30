@@ -2541,7 +2541,7 @@ translate spanish fantsci_2_cac925f6:
 translate spanish fantsci_2_9b948ae9:
 
     # y "I have to admit, I'm having a lot of fun with this... any requests for another try?"
-    y "He de admitir que me lo estoy pasando en grande... ¿alguna petición para otro intento?"
+    y "He de admitir que me lo estoy pasando en grande... ¿Alguna petición para otro intento?"
 
 # game/dialogue/script-ch30-idles.rpy:5893
 translate spanish fantsci_2_468f9139:

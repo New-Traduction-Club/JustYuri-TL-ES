@@ -1450,7 +1450,7 @@ translate spanish HDY_dababy_d9b81257:
 translate spanish HDY_dababy_c60f5827:
 
     # hdy "Lets goooooo!"
-    hdy "¡Let's gooo!"
+    hdy "¡Vamooos!"
 
 # game/dialogue/script-ch30-hdy.rpy:921
 translate spanish HDY_jevil_265637b6:
